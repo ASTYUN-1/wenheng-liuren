@@ -1,0 +1,384 @@
+{
+  "original_manifest_sha256": "88b94c1ff2a30cc55069997a9528303e1034f04651537ce0a15fd2cff007cd70",
+  "local_calendar_sha256": {
+    "crypto-js.js": "280ce967f7e0d1401da7701dd146582c47a43ea87e823f009fccb0fa39136d14",
+    "lrpp.js": "6e760e8a6cc6b39554da2a770e6f2afe2dc7ef83e2933c5df5390afe595ad721"
+  },
+  "files": {
+    "内核/六壬理法研究/13-学用联想/用端/会纂余章.mjs": {
+      "group": "room",
+      "original_sha256": "91c6280080ebb124250ad600e793e64e810bd289d80eb3d5bbfd95acfed8812d",
+      "public_sha256": "91c6280080ebb124250ad600e793e64e810bd289d80eb3d5bbfd95acfed8812d"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/会纂余章.json": {
+      "group": "room",
+      "original_sha256": "a9b937ed143b465932fdc03d0e1383251f49019966030d1f09cb1a096088bed2",
+      "public_sha256": "a9b937ed143b465932fdc03d0e1383251f49019966030d1f09cb1a096088bed2"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/会纂财讼.mjs": {
+      "group": "room",
+      "original_sha256": "533bae475a573589dca003bd851dd2fd9ffb087f7a1dc7d46e7dec2c84f86e00",
+      "public_sha256": "533bae475a573589dca003bd851dd2fd9ffb087f7a1dc7d46e7dec2c84f86e00"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/会纂财讼.json": {
+      "group": "room",
+      "original_sha256": "09a100b4ed3acac44a63510ead742f8ab640a6361cd8bcd1b4481d5eb3a97d18",
+      "public_sha256": "09a100b4ed3acac44a63510ead742f8ab640a6361cd8bcd1b4481d5eb3a97d18"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/会纂天时.mjs": {
+      "group": "room",
+      "original_sha256": "1caeff0fc659dc1edeb1333fa39a2766a83552ab4128575547f4539b54174e6e",
+      "public_sha256": "1caeff0fc659dc1edeb1333fa39a2766a83552ab4128575547f4539b54174e6e"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/会纂天时.json": {
+      "group": "room",
+      "original_sha256": "a765c8812d7beac76a931df8881656f9be63f86087780322121ac6d55f89019e",
+      "public_sha256": "a765c8812d7beac76a931df8881656f9be63f86087780322121ac6d55f89019e"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/会纂六章.mjs": {
+      "group": "room",
+      "original_sha256": "b2ca11d6a8eb9f3d08a7c6b1101b00f8d8bcc8d752ab131789d0c4b417ea6fac",
+      "public_sha256": "b2ca11d6a8eb9f3d08a7c6b1101b00f8d8bcc8d752ab131789d0c4b417ea6fac"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/会纂六章.json": {
+      "group": "room",
+      "original_sha256": "5a9e07d8e8f016f1cc6835421f6adc3b68f8ddebfd4ce2cf6262047c9a56bee6",
+      "public_sha256": "5a9e07d8e8f016f1cc6835421f6adc3b68f8ddebfd4ce2cf6262047c9a56bee6"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/查用.mjs": {
+      "group": "room",
+      "original_sha256": "328ab520e8b585fc6e25ab5356264b2f0fa4fe6e90256deb86663956dd285b3e",
+      "public_sha256": "328ab520e8b585fc6e25ab5356264b2f0fa4fe6e90256deb86663956dd285b3e"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/查用.json": {
+      "group": "room",
+      "original_sha256": "f52c1588d6778152c65eac2df02bab345be246b107843255af137b283aabdac0",
+      "public_sha256": "f52c1588d6778152c65eac2df02bab345be246b107843255af137b283aabdac0"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/北海课经.mjs": {
+      "group": "room",
+      "original_sha256": "c1b5895056c2537eb42987c6c9055295284f07bb66a2805d8180146e6a2c90ae",
+      "public_sha256": "c1b5895056c2537eb42987c6c9055295284f07bb66a2805d8180146e6a2c90ae"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/北海课经.json": {
+      "group": "room",
+      "original_sha256": "9745af1df41cef66bfd7771e81f99698b35da6509306368a93d2be437475f22f",
+      "public_sha256": "9745af1df41cef66bfd7771e81f99698b35da6509306368a93d2be437475f22f"
+    },
+    "内核/tools/liuren-basic-state-view.mjs": {
+      "group": "room",
+      "original_sha256": "32665c18f019edb8dc9235206243727ba965ca701bb2e7fedd90a16d5e43bb75",
+      "public_sha256": "32665c18f019edb8dc9235206243727ba965ca701bb2e7fedd90a16d5e43bb75"
+    },
+    "内核/tools/liuren-deterministic.mjs": {
+      "group": "room",
+      "original_sha256": "4ca28555418abef8213c078147ab56ef6ae81bfa6d49ef9b92f2a3e5d6668d78",
+      "public_sha256": "4ca28555418abef8213c078147ab56ef6ae81bfa6d49ef9b92f2a3e5d6668d78"
+    },
+    "内核/tools/liuren-symbol-relations.mjs": {
+      "group": "room",
+      "original_sha256": "8b21f1c79d7c8fbda05d3dfa1dc85496124df930bff63314ef17846decd081bd",
+      "public_sha256": "8b21f1c79d7c8fbda05d3dfa1dc85496124df930bff63314ef17846decd081bd"
+    },
+    "内核/tools/liuren-direct/legacy-engine-manifest.json": {
+      "group": "room",
+      "original_sha256": "cfe78c737c4ffc54af22e92f7a8f3a0982c8700304d9fc461d7f6be9f73a1a44",
+      "public_sha256": "cfe78c737c4ffc54af22e92f7a8f3a0982c8700304d9fc461d7f6be9f73a1a44"
+    },
+    "内核/android-custom/src/branch-relations.mjs": {
+      "group": "room",
+      "original_sha256": "b0b48b7c4795aa852cf1c52206dd338f0f875e9d5b33772a8d9483b9a45b26a3",
+      "public_sha256": "b0b48b7c4795aa852cf1c52206dd338f0f875e9d5b33772a8d9483b9a45b26a3"
+    },
+    "内核/六壬理法研究/08-研究工具/结构.mjs": {
+      "group": "room",
+      "original_sha256": "defeced7ec33445f3e5a552372904fea5498b2210455634657041270a8d31c8b",
+      "public_sha256": "defeced7ec33445f3e5a552372904fea5498b2210455634657041270a8d31c8b"
+    },
+    "内核/六壬理法研究/09-旺衰与全局/07-六位结构/六位.mjs": {
+      "group": "room",
+      "original_sha256": "dbce6ed379c625a28fec9f710ccf4ed0f0ea204395a8f28899c3b7afec870b5e",
+      "public_sha256": "dbce6ed379c625a28fec9f710ccf4ed0f0ea204395a8f28899c3b7afec870b5e"
+    },
+    "内核/六壬理法研究/02-盘面结构/取传-孟仲季.json": {
+      "group": "room",
+      "original_sha256": "36b47982a89d6bbedfcbe19978d4b7be52fd33eff47e138a2363bb0a594719c4",
+      "public_sha256": "36b47982a89d6bbedfcbe19978d4b7be52fd33eff47e138a2363bb0a594719c4"
+    },
+    "内核/六壬理法研究/02-盘面结构/取传-深度.json": {
+      "group": "room",
+      "original_sha256": "2c788ab1d82b9cc3fdee53d0d1d03bd610494303ccdc952de5a0c2f44e8c42ce",
+      "public_sha256": "2c788ab1d82b9cc3fdee53d0d1d03bd610494303ccdc952de5a0c2f44e8c42ce"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/graph.mjs": {
+      "group": "room",
+      "original_sha256": "eaefcd868f7e5da38be8c3999ca8095c06df9ca288b956f21bf8d1f7f6985e99",
+      "public_sha256": "eaefcd868f7e5da38be8c3999ca8095c06df9ca288b956f21bf8d1f7f6985e99"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/关系作用.mjs": {
+      "group": "room",
+      "original_sha256": "8d4acccaf96de78a558ab6733cf97e819212ea6cbc4b76759f07f3bffad25514",
+      "public_sha256": "8d4acccaf96de78a558ab6733cf97e819212ea6cbc4b76759f07f3bffad25514"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/辨用.mjs": {
+      "group": "room",
+      "original_sha256": "4b0ed00a60f392ff1103227759da3c775dde12c9ede5841e8a0351cc2f9722cd",
+      "public_sha256": "4b0ed00a60f392ff1103227759da3c775dde12c9ede5841e8a0351cc2f9722cd"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/旁通.mjs": {
+      "group": "room",
+      "original_sha256": "35ffccdc70a6cefa6746cff5c6871c5bce68e375cf7be568621baf362a5d54e6",
+      "public_sha256": "35ffccdc70a6cefa6746cff5c6871c5bce68e375cf7be568621baf362a5d54e6"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/旁通对读.json": {
+      "group": "room",
+      "original_sha256": "c47f0a8b5361c0000e4ad0152ebfaad7a785d53272060ddb3b7b39aaaaef4307",
+      "public_sha256": "c47f0a8b5361c0000e4ad0152ebfaad7a785d53272060ddb3b7b39aaaaef4307"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/移位.mjs": {
+      "group": "room",
+      "original_sha256": "90d5a21a90579821aa20a2873b960f4d770ef667c62afca0c2479c783cddfad4",
+      "public_sha256": "90d5a21a90579821aa20a2873b960f4d770ef667c62afca0c2479c783cddfad4"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/拆证.mjs": {
+      "group": "room",
+      "original_sha256": "ee1f76b30be307514f85ed9a24a2503016c5b823e38d57e3e494162757b1ac2b",
+      "public_sha256": "ee1f76b30be307514f85ed9a24a2503016c5b823e38d57e3e494162757b1ac2b"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/翻面.mjs": {
+      "group": "room",
+      "original_sha256": "1857eea124648e96845a8c6b3be85f4519600ce0cac6115eab8308942957027e",
+      "public_sha256": "1857eea124648e96845a8c6b3be85f4519600ce0cac6115eab8308942957027e"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/理法.mjs": {
+      "group": "room",
+      "original_sha256": "9bd5a4f3f552621e331cdf7f7bb30713508291ca059e57da19fcd1b81c85ed03",
+      "public_sha256": "9bd5a4f3f552621e331cdf7f7bb30713508291ca059e57da19fcd1b81c85ed03"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/理法关联.json": {
+      "group": "room",
+      "original_sha256": "5bbdfe25ddf0001a5f4421abc599eaf80b4e12d94615ee4e63cf147fc3d55822",
+      "public_sha256": "5bbdfe25ddf0001a5f4421abc599eaf80b4e12d94615ee4e63cf147fc3d55822"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/壬归.mjs": {
+      "group": "room",
+      "original_sha256": "dbcacbf57b6e433681306536aee1681d2271d09312aa26c74992cb2d5e4cf9f7",
+      "public_sha256": "dbcacbf57b6e433681306536aee1681d2271d09312aa26c74992cb2d5e4cf9f7"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/提纲.mjs": {
+      "group": "room",
+      "original_sha256": "bf5ff5c674b52ad8e1df5cf2c84e2787cc915344d6af3b0b9201b24ed56f2df5",
+      "public_sha256": "bf5ff5c674b52ad8e1df5cf2c84e2787cc915344d6af3b0b9201b24ed56f2df5"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/取类.mjs": {
+      "group": "room",
+      "original_sha256": "f08e77710be475359cab8c6f9c999cd50740bf1f3643182b45a54c30f3785ac3",
+      "public_sha256": "f08e77710be475359cab8c6f9c999cd50740bf1f3643182b45a54c30f3785ac3"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/单义投影.json": {
+      "group": "room",
+      "original_sha256": "a75eec31728199d81945001eb7845dcf5b31367eae55bb9da6c3d80d681d996b",
+      "public_sha256": "a75eec31728199d81945001eb7845dcf5b31367eae55bb9da6c3d80d681d996b"
+    },
+    "内核/六壬理法研究/13-学用联想/用端/同象复核.json": {
+      "group": "room",
+      "original_sha256": "65c576a031f21505f2346372df824e6eac4d259cb15e45d3f81d8aa28aa39663",
+      "public_sha256": "65c576a031f21505f2346372df824e6eac4d259cb15e45d3f81d8aa28aa39663"
+    },
+    "AGENTS.md": {
+      "group": "room",
+      "original_sha256": "6f4e818b1d9767521e92b44a7fa3770a23fa83d644d9d41049c8b7e4d08e3f7e",
+      "public_sha256": "6f4e818b1d9767521e92b44a7fa3770a23fa83d644d9d41049c8b7e4d08e3f7e"
+    },
+    "给我看的.md": {
+      "group": "room",
+      "original_sha256": "2d383bca5de7d719e7b96bb6f3f65365ec230758198b63c6b45bc953bf8e7962",
+      "public_sha256": "2d383bca5de7d719e7b96bb6f3f65365ec230758198b63c6b45bc953bf8e7962"
+    },
+    "操作.md": {
+      "group": "room",
+      "original_sha256": "465bb3d0db69749e9ae64d4ffc92d19bd3489c34dd43f7ceae6b1351e5d38bdc",
+      "public_sha256": "465bb3d0db69749e9ae64d4ffc92d19bd3489c34dd43f7ceae6b1351e5d38bdc"
+    },
+    "解课.mjs": {
+      "group": "room",
+      "original_sha256": "a0c9018a54c1b6b8344159c222d468187385750e47d974c99e213b9f6576f638",
+      "public_sha256": "a0c9018a54c1b6b8344159c222d468187385750e47d974c99e213b9f6576f638"
+    },
+    "分占试断.md": {
+      "group": "room",
+      "original_sha256": "932711048e3a6cb41ffab045399309d5b13a3956cb345134b4b3f10b5955c0cd",
+      "public_sha256": "932711048e3a6cb41ffab045399309d5b13a3956cb345134b4b3f10b5955c0cd"
+    },
+    "应期与取数.md": {
+      "group": "room",
+      "original_sha256": "c81b3ea9506253118fa5a384ed03cfcfa4194aef0b28f05bea26778d942d45c2",
+      "public_sha256": "c81b3ea9506253118fa5a384ed03cfcfa4194aef0b28f05bea26778d942d45c2"
+    },
+    "从读课到下断.md": {
+      "group": "room",
+      "original_sha256": "c4da56f312410ddb3e11576c5a667bc0e45f96c3a499fc250cf995107a281cf1",
+      "public_sha256": "c4da56f312410ddb3e11576c5a667bc0e45f96c3a499fc250cf995107a281cf1"
+    },
+    "旁通给AI.md": {
+      "group": "room",
+      "original_sha256": "a1503be9ae408bd79c72f1280c1941f583796e9bcf43216cf9f271ddf6d95aac",
+      "public_sha256": "a1503be9ae408bd79c72f1280c1941f583796e9bcf43216cf9f271ddf6d95aac"
+    },
+    "内核/六壬理法研究/15-取象与作用/用端/本象.json": {
+      "group": "room",
+      "original_sha256": "31106943c2533e547ed9dc45e24cd91549aac8be53f7b78a8c4a6d1e8a8b494f",
+      "public_sha256": "31106943c2533e547ed9dc45e24cd91549aac8be53f7b78a8c4a6d1e8a8b494f"
+    },
+    "内核/六壬理法研究/09-旺衰与全局/08-全局观察/全局.mjs": {
+      "group": "room",
+      "original_sha256": "6c46b208bbd1d99332c41e268f3353755d949d69280144fe36bdcea48c43cac9",
+      "public_sha256": "10d3f13818cb9930346fa4e5459b9f42e63a2e5d0b6d92df4d991ea5cd1a5a33"
+    },
+    "模式.json": {
+      "group": "room",
+      "original_sha256": "a55b67ccd125aab529ac1e321f96a179d916e36ac824fa9306d72efc5857a553",
+      "public_sha256": "a55b67ccd125aab529ac1e321f96a179d916e36ac824fa9306d72efc5857a553"
+    },
+    "内核/六壬理法研究/09-旺衰与全局/08-全局观察/余气.mjs": {
+      "group": "dependency",
+      "original_sha256": "a6798035519b752017544eea21335b8c187147e691d18132f82c7270f9aff4fa",
+      "public_sha256": "a6798035519b752017544eea21335b8c187147e691d18132f82c7270f9aff4fa"
+    },
+    "内核/android-custom/src/phone-almanac.js": {
+      "group": "dependency",
+      "original_sha256": "2dc28bf65f979f8bee6ff521d19ce4aafc494c31b0d0bbe7113518e2872d34cb",
+      "public_sha256": "2dc28bf65f979f8bee6ff521d19ce4aafc494c31b0d0bbe7113518e2872d34cb"
+    },
+    "内核/tools/liuren-base-index-profile.json": {
+      "group": "dependency",
+      "original_sha256": "5ce43e376591417b08186e22cf9998f83ae2a76fd32ec2f910a12228a100308c",
+      "public_sha256": "5ce43e376591417b08186e22cf9998f83ae2a76fd32ec2f910a12228a100308c"
+    },
+    "内核/tools/liuren-basic-states.mjs": {
+      "group": "dependency",
+      "original_sha256": "036bdb17c7f9b0521a4b7b16c88818636de78b262864af13328789dede919421",
+      "public_sha256": "036bdb17c7f9b0521a4b7b16c88818636de78b262864af13328789dede919421"
+    },
+    "内核/tools/liuren-bifa-basic-rules.json": {
+      "group": "dependency",
+      "original_sha256": "dbe39e69368f447b90aa8dc12ddddff47dbb8cc47b3bc8cde26b2948c413c4b7",
+      "public_sha256": "ddcaa83b4d5246b3bf046469d887b994575f06a1b47749890fb7f4fb9322b28a"
+    },
+    "内核/tools/liuren-bifa-basic.mjs": {
+      "group": "dependency",
+      "original_sha256": "6b1d2d2d8b1961d95844ee7f734dc17f9fbccb16c61e68dd20dbe25dc87bac3d",
+      "public_sha256": "69388e543c2189dc082b58fa62db6233d29bc977853783a62ed54ec3ea2b42cf"
+    },
+    "内核/tools/liuren-bifa-statements.json": {
+      "group": "dependency",
+      "original_sha256": "774f48ba1f08e8b6656e481c541918ab578fc6b4d80f108b5a29e4d456a73cd6",
+      "public_sha256": "774f48ba1f08e8b6656e481c541918ab578fc6b4d80f108b5a29e4d456a73cd6"
+    },
+    "内核/tools/liuren-bifa-view.mjs": {
+      "group": "dependency",
+      "original_sha256": "870f779b0e4505500407993e4cfe4c1f9ebe55f67fbcf26c0dc912d6313f97fe",
+      "public_sha256": "870f779b0e4505500407993e4cfe4c1f9ebe55f67fbcf26c0dc912d6313f97fe"
+    },
+    "内核/tools/liuren-chart-view.mjs": {
+      "group": "dependency",
+      "original_sha256": "5952a47c0a97a00ad74d7b462f13e22fcd3580b0a63fd77b6341299774de8d32",
+      "public_sha256": "5952a47c0a97a00ad74d7b462f13e22fcd3580b0a63fd77b6341299774de8d32"
+    },
+    "内核/tools/liuren-direct/chart.mjs": {
+      "group": "dependency",
+      "original_sha256": "6bd32435bff02552f9b9e89610e713e214b34e4b25ed7100becad69b5fc20918",
+      "public_sha256": "6bd32435bff02552f9b9e89610e713e214b34e4b25ed7100becad69b5fc20918"
+    },
+    "内核/tools/liuren-direct/legacy-engine-worker.mjs": {
+      "group": "dependency",
+      "original_sha256": "6607ca017fcaf58167e2fd04a0f3c97409be82a4b90dab7d4c288e1180543ee5",
+      "public_sha256": "6607ca017fcaf58167e2fd04a0f3c97409be82a4b90dab7d4c288e1180543ee5"
+    },
+    "内核/tools/liuren-direct.mjs": {
+      "group": "dependency",
+      "original_sha256": "88ab6f97b179a23d3a537604face6716d63b73d85ed6f9949636db5deb32d7f0",
+      "public_sha256": "88ab6f97b179a23d3a537604face6716d63b73d85ed6f9949636db5deb32d7f0"
+    },
+    "内核/tools/liuren-engine-shensha.mjs": {
+      "group": "dependency",
+      "original_sha256": "4d6473697e0684c56bd469c991e4f424b45bf259fd63262ab64108f2855bf9dd",
+      "public_sha256": "4d6473697e0684c56bd469c991e4f424b45bf259fd63262ab64108f2855bf9dd"
+    },
+    "内核/tools/liuren-local-strength-profile.json": {
+      "group": "dependency",
+      "original_sha256": "335f043784df24ec6a415653c1ca7e76ea454517999f769bd56fd77fe86d67cc",
+      "public_sha256": "335f043784df24ec6a415653c1ca7e76ea454517999f769bd56fd77fe86d67cc"
+    },
+    "内核/tools/liuren-palace-strength.mjs": {
+      "group": "dependency",
+      "original_sha256": "7469e2d2f6dfd51e29cd7e4cfeec2b8f6ad7a2a36e9a013f767355aae5141c96",
+      "public_sha256": "7469e2d2f6dfd51e29cd7e4cfeec2b8f6ad7a2a36e9a013f767355aae5141c96"
+    },
+    "内核/tools/liuren-resolved-chart.mjs": {
+      "group": "dependency",
+      "original_sha256": "7c6135ad8e6d5ff9edbee3a5f4cfd122af7098237e1c4c809a0219a9b579ba59",
+      "public_sha256": "7c6135ad8e6d5ff9edbee3a5f4cfd122af7098237e1c4c809a0219a9b579ba59"
+    },
+    "内核/tools/liuren-shensha.mjs": {
+      "group": "dependency",
+      "original_sha256": "7f7d6a0e1baa877d72e1bc0aa6c21da198006d2a82074f6695851960b526d087",
+      "public_sha256": "7f7d6a0e1baa877d72e1bc0aa6c21da198006d2a82074f6695851960b526d087"
+    },
+    "内核/tools/liuren-strength-engine.mjs": {
+      "group": "dependency",
+      "original_sha256": "f2aaeeb796fc7b9d063b911deab1fcadb50fc042d3502affe61bb57ebe44bc8d",
+      "public_sha256": "f2aaeeb796fc7b9d063b911deab1fcadb50fc042d3502affe61bb57ebe44bc8d"
+    },
+    "内核/tools/liuren-strength-interpretation.mjs": {
+      "group": "dependency",
+      "original_sha256": "a1d6b82901822c23ffe125870f44dc62ce0ccf81d2d157321baf98d62474337c",
+      "public_sha256": "a1d6b82901822c23ffe125870f44dc62ce0ccf81d2d157321baf98d62474337c"
+    },
+    "内核/tools/liuren-strength-profile.json": {
+      "group": "dependency",
+      "original_sha256": "e2e43e3e6a16532460fc52c5bbfb3f820ede51a39c56b04e3079150466225749",
+      "public_sha256": "e2e43e3e6a16532460fc52c5bbfb3f820ede51a39c56b04e3079150466225749"
+    },
+    "内核/tools/liuren-strength-receipt.mjs": {
+      "group": "dependency",
+      "original_sha256": "8d17cdb03c9aef842946d715bfb3ba2f98f0f8c4ba1b0087a1423d061f6ab8ae",
+      "public_sha256": "8d17cdb03c9aef842946d715bfb3ba2f98f0f8c4ba1b0087a1423d061f6ab8ae"
+    },
+    "内核/tools/liuren-strength-rules.mjs": {
+      "group": "dependency",
+      "original_sha256": "2b3a5fa5627db6bbf4d002e85b9fbeba24ddf330d0f7ee9b7af0ce5f61cbf8c4",
+      "public_sha256": "2b3a5fa5627db6bbf4d002e85b9fbeba24ddf330d0f7ee9b7af0ce5f61cbf8c4"
+    },
+    "内核/tools/liuren-strength-scope.mjs": {
+      "group": "dependency",
+      "original_sha256": "f36809bc7f84a386b3b8569b156a98703f07488033cd48a5ec386bd2eeeef342",
+      "public_sha256": "f36809bc7f84a386b3b8569b156a98703f07488033cd48a5ec386bd2eeeef342"
+    },
+    "内核/tools/liuren-tool-transport.mjs": {
+      "group": "dependency",
+      "original_sha256": "e5c29481d93cca560d295a49b4f59e971de9396d0f5f27a6a4ea144c96aa76fa",
+      "public_sha256": "e5c29481d93cca560d295a49b4f59e971de9396d0f5f27a6a4ea144c96aa76fa"
+    },
+    "内核/tools/liuren-year-life.mjs": {
+      "group": "dependency",
+      "original_sha256": "70d5dc2b81b447db5c135a87cf8430db3e5a4870ac6748ef0db675dafe903b12",
+      "public_sha256": "70d5dc2b81b447db5c135a87cf8430db3e5a4870ac6748ef0db675dafe903b12"
+    },
+    "内核/.opencode/liuren-active.json": {
+      "group": "dependency",
+      "original_sha256": "01486d063f61ba81816c91b03989bed5fd1c90ee11c2710dffd9a8d808bbd9b0",
+      "public_sha256": "01486d063f61ba81816c91b03989bed5fd1c90ee11c2710dffd9a8d808bbd9b0"
+    },
+    "内核/runtime/liuren/20261115-class-selection-62/manifest.json": {
+      "group": "dependency",
+      "original_sha256": "df3ade0c00ff285ede87f9e6533350d768205c8c719c5c2b3b70667ef8c5cbb3",
+      "public_sha256": "02c0dd0542c32c4296a265b98d65ef50cd444bd29c6a09d7ebe0056b43011a29"
+    },
+    "内核/runtime/liuren/20261115-class-selection-62/references/shensha-policy.json": {
+      "group": "dependency",
+      "original_sha256": "689b27f8f2d1e9e5ef4d9afef4aef0893476a374c24baa906f745e2207775e80",
+      "public_sha256": "689b27f8f2d1e9e5ef4d9afef4aef0893476a374c24baa906f745e2207775e80"
+    }
+  }
+}

@@ -2,7 +2,38 @@
 
 在仓库根目录执行。开发和测试使用 Python 3.11 以上及 Node.js 24。Windows 若拦截 npm 的 PowerShell 入口，可用 `npm.cmd`。
 
-## 公开文件
+## 原版解课室
+
+只用简盘和无盘查阅时，使用 Node.js 24 即可。完整用法见[解课室](../room/)。核对公开文件和运行示例可分别执行以下命令。
+
+```sh
+python -X utf8 scripts/prepare.py --version room --check
+node examples/room.mjs
+node --test tests/room.test.mjs
+```
+
+如要按四柱或时间起课，请使用自己有权在本机运行的可信副本。先把下面的路径换成本机目录。只接手填四柱时使用第一条，正时起课用第二条。两条可以重复运行。
+
+```sh
+python -X utf8 scripts/prepare.py --version room --engine "/path/to/排盘工具魔改"
+python -X utf8 scripts/prepare.py --version room --engine "/path/to/排盘工具魔改" --calendar "/path/to/JS"
+```
+
+| 参数 | 所选目录直接包含 | 接入位置 |
+| --- | --- | --- |
+| `--engine` | [清单](../room/内核/tools/liuren-direct/legacy-engine-manifest.json)中的 `index.html`、`index.js` 和 `js/` 下的六个脚本 | `room/内核/排盘工具魔改/` |
+| `--calendar` | `crypto-js.js` 与 `lrpp.js`，指纹见 [SOURCE.json](../room/SOURCE.json) 的 `local_calendar_sha256` | `room/内核/android-custom/stage/assets/data/JS/` |
+
+加 `--check` 会先校验指定的文件和已有目标，不复制。脚本只接入列出的文件，发现版本不同会停止。请保留原校验值，不要把这些目录提交到仓库。没有符合版本的文件时，可用已核实的简盘。
+
+接入后可在 PowerShell 7 或 Bash 里分别试手柱和正时。第二条示例用北京时间，核对四柱应得到丙午、庚子、辛酉、癸巳。
+
+```sh
+echo '{"request":{"mode":"manual-pillars","pillars":{"year":"甲子","month_branch":"酉","day":"辛巳","hour_branch":"子"},"month_general":"卯","settings":{"zhouye":"昼贵"}}}' | node room/解课.mjs 看盘
+echo '{"request":{"datetime":"2026-12-13T10:26"}}' | node room/解课.mjs 看盘
+```
+
+## 第 55 版与第 63 版
 
 ```sh
 python -X utf8 scripts/prepare.py --check

@@ -2,7 +2,7 @@
   "name": "wenheng-liuren",
   "private": true,
   "license": "MIT",
-  "description": "问衡六壬历史研判工作流，55 版和 63 版动态认知候选",
+  "description": "问衡六壬原版解课室、55 版独立裁决和 63 版动态认知候选",
   "engines": {
     "node": ">=24"
   },

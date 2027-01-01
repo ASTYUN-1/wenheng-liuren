@@ -1,0 +1,368 @@
+{
+  "schema": "liuren-source-audit-evidence-v1",
+  "scope": "已核连续原文快照；采用/排除状态见U规则，不以书证等同效果验证",
+  "source_scope": [
+    "书籍库/北海闲人/六壬金针_修正版.md",
+    "书籍库/北海闲人/北海闲人 《大六门括囊赋》略疏.txt",
+    "书籍库/北海闲人/北海闲人-大六门64课经精讲解注.txt",
+    "书籍库/北海闲人/北海闲人-神将释.txt",
+    "书籍库/北海闲人/北海闲人大六壬指南问答〔完全版〕.txt",
+    "书籍库/北海闲人/北海闲人，特训班讲义.txt",
+    "书籍库/北海闲人/毕法赋全解-正式整理本.md",
+    "书籍库/北海闲人/理法简易.txt",
+    "书籍库/现代著作/献给六壬天一群的六壬笔记-2023年.txt",
+    "书籍库/经典古籍/佚名/壬归.txt",
+    "书籍库/经典古籍/唐宋/六壬一字诀玉连环-宋-徐汶滨.txt"
+  ],
+  "status": "source_passages_checked",
+  "professional_rules_modified": true,
+  "independent_predictive_validation_increment": 0,
+  "evidence": [
+    {
+      "id": "SG01",
+      "path": "书籍库/经典古籍/佚名/壬归.txt",
+      "encoding": "utf-8-sig",
+      "line_start": 877,
+      "line_end": 883,
+      "omitted_quote_sha256": "597722429b82e2c020d960eae1325927cea1cd0e793173d7cfef39681c0aa507",
+      "sha256": "8d73a7545db29361db47fc65887f8238a4634c4449f52028ee35cabc093d3335",
+      "topic": "岁月为君长、气力最大；启行占法原段"
+    },
+    {
+      "id": "SG02",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "line_start": 5175,
+      "line_end": 5185,
+      "omitted_quote_sha256": "fe3a68ad89ff0096a0f82a59cf331c7a4ed5f89e282018c7ad22f17f3b5780b4",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "topic": "转引壬归同源文字及北海权柄解释，不另计独立来源"
+    },
+    {
+      "id": "SG03",
+      "path": "书籍库/北海闲人/毕法赋全解-正式整理本.md",
+      "encoding": "utf-8-sig",
+      "line_start": 320,
+      "line_end": 328,
+      "omitted_quote_sha256": "64654460ffaa62e1be1d350e28579b14a648de5d1985cd56f84e35f03eb74fba",
+      "sha256": "bbf276518dedf76bf282129b9a6521a98d7b664b86d64ea28538e47a72211bd6",
+      "topic": "北海解释月建为令、掌权、力量大；原载占例"
+    },
+    {
+      "id": "SG04",
+      "path": "书籍库/北海闲人/六壬金针_修正版.md",
+      "encoding": "utf-8-sig",
+      "line_start": 1982,
+      "line_end": 1990,
+      "omitted_quote_sha256": "6a8cf7fcb44b79643bdd51fdbbe3ff106a733a3e0b65a5152083dc379d65376e",
+      "sha256": "8b6fd57f39d24c3b99bb86660363a8870c75bcb3dbe5cc292ffd7c76713db168",
+      "topic": "岁月尊荣、日时卑幼；本地OCR修正版，有疑字"
+    },
+    {
+      "id": "SG05",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "line_start": 3539,
+      "line_end": 3549,
+      "omitted_quote_sha256": "cf02ec70a1124c166c71a9a738ae3f5ef379f27a73d4f2bdb198579cab18fc84",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "topic": "岁月日时的财量及速缓差别"
+    },
+    {
+      "id": "SG06",
+      "path": "书籍库/北海闲人/毕法赋全解-正式整理本.md",
+      "encoding": "utf-8-sig",
+      "line_start": 4474,
+      "line_end": 4479,
+      "omitted_quote_sha256": "8f661a6ce5c1ba0647d97925e264fdd42991486c0d2cd8d94949bae9cce2c207",
+      "sha256": "bbf276518dedf76bf282129b9a6521a98d7b664b86d64ea28538e47a72211bd6",
+      "topic": "太岁到日时的远近及时间长短"
+    },
+    {
+      "id": "SG07",
+      "path": "书籍库/现代著作/献给六壬天一群的六壬笔记-2023年.txt",
+      "encoding": "utf-8-sig",
+      "line_start": 129,
+      "line_end": 163,
+      "omitted_quote_sha256": "5eef9224d09c193d58c2d68369fcb7ad479554accfd7c65b262a981249a32c12",
+      "sha256": "ad936a9da5bd32a803e911b341c1c350ead8ac7f0be2eaa28a3f45722541dc4d",
+      "topic": "笔记四纲排序、月令权柄"
+    },
+    {
+      "id": "SG08",
+      "path": "书籍库/现代著作/献给六壬天一群的六壬笔记-2023年.txt",
+      "encoding": "utf-8-sig",
+      "line_start": 455,
+      "line_end": 461,
+      "omitted_quote_sha256": "a2b57df4fd6372d323776d118ac4e55bd28d48b7f001b262343157539745ae87",
+      "sha256": "ad936a9da5bd32a803e911b341c1c350ead8ac7f0be2eaa28a3f45722541dc4d",
+      "topic": "堂下何人状告本官为论刑比喻，不是本段具体案例"
+    },
+    {
+      "id": "SG09",
+      "path": "书籍库/经典古籍/唐宋/六壬一字诀玉连环-宋-徐汶滨.txt",
+      "encoding": "utf-8-sig",
+      "line_start": 29,
+      "line_end": 40,
+      "omitted_quote_sha256": "00e17425779ead376af7e0e59e54da17610d64ff636cb287317f4fb8721582a1",
+      "sha256": "bbd2191f3afd51192c6a0d72bbfd94afffa903ae3c08618a6a1c70a52d4314eb",
+      "topic": "八门及先锋的先兆含义"
+    },
+    {
+      "id": "SG10",
+      "path": "书籍库/经典古籍/唐宋/六壬一字诀玉连环-宋-徐汶滨.txt",
+      "encoding": "utf-8-sig",
+      "line_start": 387,
+      "line_end": 408,
+      "omitted_quote_sha256": "460d2e425e0ae3590e9a384ea8eeef57d9ad80cda88012ea276b722d3e22a1e9",
+      "sha256": "bbd2191f3afd51192c6a0d72bbfd94afffa903ae3c08618a6a1c70a52d4314eb",
+      "topic": "秋木死旺金鬼克且救火死；春木旺金无气救火相；原载对照论断"
+    },
+    {
+      "id": "SG11",
+      "path": "书籍库/经典古籍/唐宋/六壬一字诀玉连环-宋-徐汶滨.txt",
+      "encoding": "utf-8-sig",
+      "line_start": 223,
+      "line_end": 233,
+      "omitted_quote_sha256": "2cf9ccd4f07598efefd3d9c6d815386e51baacf15964a41b829d95f5935e56c5",
+      "sha256": "bbd2191f3afd51192c6a0d72bbfd94afffa903ae3c08618a6a1c70a52d4314eb",
+      "topic": "秋旺虎鬼带刑，次年正月制救；旺衰随时间变化"
+    },
+    {
+      "id": "SG12",
+      "path": "书籍库/经典古籍/佚名/壬归.txt",
+      "encoding": "utf-8-sig",
+      "line_start": 110,
+      "line_end": 116,
+      "omitted_quote_sha256": "4b0ba64a7ad42f79dd42d867e2049ddcd5e2ef86a636927fe1c2b0d77e698488",
+      "sha256": "8d73a7545db29361db47fc65887f8238a4634c4449f52028ee35cabc093d3335",
+      "topic": "旺气所胜、建侯，区分用自身得旺与用被旺气所克"
+    },
+    {
+      "id": "SG13",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "line_start": 813,
+      "line_end": 819,
+      "omitted_quote_sha256": "791783f5db668a139a76323a3b86e85ddd2fb0b9d3ba5d611dafe7087dd638d9",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "topic": "月建仍为空亡及临生临合连续原文"
+    },
+    {
+      "id": "SG14",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "line_start": 5495,
+      "line_end": 5501,
+      "omitted_quote_sha256": "c6df008aa76274e3254c68c2384a82fd6230dfb31c575821569835dc9a9fbd4e",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "topic": "北海不认可生扶或岁月填实即不空，并要求课体总气势"
+    },
+    {
+      "id": "SG15",
+      "path": "书籍库/北海闲人/六壬金针_修正版.md",
+      "encoding": "utf-8-sig",
+      "line_start": 981,
+      "line_end": 995,
+      "omitted_quote_sha256": "b85271c1b4bd028c1895fe8d4a5adab7c6a3197697d23757114557ed6d3d8da0",
+      "sha256": "8b6fd57f39d24c3b99bb86660363a8870c75bcb3dbe5cc292ffd7c76713db168",
+      "topic": "空义由整体气势、占类解释，作者明确不以单独旺衰定不空"
+    },
+    {
+      "id": "SG16",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "line_start": 693,
+      "line_end": 699,
+      "omitted_quote_sha256": "13a7167a4076655274dc0151bd3688b001ab9361109238b35016deabe23230ad",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "topic": "实际生扶位置，与月令旺衰来源分开"
+    },
+    {
+      "id": "SG17",
+      "path": "书籍库/经典古籍/佚名/壬归.txt",
+      "encoding": "utf-8-sig",
+      "line_start": 449,
+      "line_end": 455,
+      "omitted_quote_sha256": "0a6fa52faf1a73ad30bf3e90dbc50e7837bf86c826a71bbf4a9dc4dce1a5e809",
+      "sha256": "8d73a7545db29361db47fc65887f8238a4634c4449f52028ee35cabc093d3335",
+      "topic": "力量由气地，岁月取类须乘时得地生合"
+    },
+    {
+      "id": "SG18",
+      "path": "书籍库/北海闲人/北海闲人-大六门64课经精讲解注.txt",
+      "encoding": "gb18030",
+      "line_start": 873,
+      "line_end": 890,
+      "omitted_quote_sha256": "e408cdd0a1827cb2391989a3361ad97be7a26b6d9d3275b674233a9166421748",
+      "sha256": "22f2fb47cc2650dae0d369342e73941fdcc744b0807290ae4bafe8543cc70cdf",
+      "topic": "时泰课岁月尊贵有力及条件；本地gb18030文本"
+    },
+    {
+      "id": "SP01",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "line_mode": "universal",
+      "line_start": 803,
+      "line_end": 819,
+      "omitted_quote_sha256": "a95745427502551ef531159c088eaac389e543c6032f4549f1c57d4c6b9961e6",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "topic": "衰得生扶、直接临生临合及官鬼停害",
+      "source_identity": "本地整理/讲解或注解电子文本，依段落分层；非预测效果证据"
+    },
+    {
+      "id": "SP02",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "line_mode": "universal",
+      "line_start": 821,
+      "line_end": 849,
+      "omitted_quote_sha256": "6e485b5245f1c6f5a457a84b4f97b28292a01275763a77df5459d6400cbef941",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "topic": "生克刑合并行与所乘将条件，原文强语保留",
+      "source_identity": "本地整理/讲解或注解电子文本，依段落分层；非预测效果证据"
+    },
+    {
+      "id": "SP03",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "line_mode": "universal",
+      "line_start": 4913,
+      "line_end": 4923,
+      "omitted_quote_sha256": "4e5de13dda14f5ab3978b04fbdfce0bc7b59fc9941ced0d70afd86e79c46214e",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "topic": "喜旺恶衰、官鬼权威比喻、鬼禁日及仕庶条件",
+      "source_identity": "本地整理/讲解或注解电子文本，依段落分层；非预测效果证据"
+    },
+    {
+      "id": "SP04",
+      "path": "书籍库/北海闲人/毕法赋全解-正式整理本.md",
+      "encoding": "utf-8-sig",
+      "line_mode": "universal",
+      "line_start": 1235,
+      "line_end": 1245,
+      "omitted_quote_sha256": "447611c7a388e7a453634068a01094bea0faaac0d053ab6b547c4a94450456a5",
+      "sha256": "bbf276518dedf76bf282129b9a6521a98d7b664b86d64ea28538e47a72211bd6",
+      "topic": "旺鬼当时时限与喜旺恶衰",
+      "source_identity": "本地整理/讲解或注解电子文本，依段落分层；非预测效果证据"
+    },
+    {
+      "id": "SP05",
+      "path": "书籍库/北海闲人/毕法赋全解-正式整理本.md",
+      "encoding": "utf-8-sig",
+      "line_mode": "universal",
+      "line_start": 1261,
+      "line_end": 1273,
+      "omitted_quote_sha256": "f31ed0e5a9f0708578fa0c5118365a4da684efd2bf969566b65c391a1572c548",
+      "sha256": "bbf276518dedf76bf282129b9a6521a98d7b664b86d64ea28538e47a72211bd6",
+      "topic": "财贪荣与取者旺衰",
+      "source_identity": "本地整理/讲解或注解电子文本，依段落分层；非预测效果证据"
+    },
+    {
+      "id": "SP06",
+      "path": "书籍库/神煞资料/413711725175564精校大六壬指南(珍藏全本).txt",
+      "encoding": "utf-8-sig",
+      "line_mode": "universal",
+      "line_start": 5131,
+      "line_end": 5133,
+      "omitted_quote_sha256": "13f1fc5b94982564737cb29e6c410f179280eb17160aff9fb323131a611c1014",
+      "sha256": "16b5c104551cb118aebe2651e4d1fdfb88945f464d3db933a6a21145e8f181bc",
+      "topic": "庄按区分五行长生与十干长生，身份为注解",
+      "source_identity": "本地整理/讲解或注解电子文本，依段落分层；非预测效果证据"
+    },
+    {
+      "id": "CL01",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "line_mode": "universal",
+      "line_start": 815,
+      "line_end": 819,
+      "omitted_quote_sha256": "e1c6f70d6609b20bd049237d3502fce8ca11bf0fba025cc6916d854ead5ae113",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "source_identity": "北海本地整理文本；原句与本轮执行解释分列，非预测效果证据"
+    },
+    {
+      "id": "CL02",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "line_mode": "universal",
+      "line_start": 6053,
+      "line_end": 6059,
+      "omitted_quote_sha256": "636c45a11c3b707ca52f42bd8decd0bcf7174b04e350d06311b051818efe8099",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "source_identity": "北海本地整理文本；原句与本轮执行解释分列，非预测效果证据"
+    },
+    {
+      "id": "CL03",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "line_mode": "universal",
+      "line_start": 1393,
+      "line_end": 1395,
+      "omitted_quote_sha256": "0338d1fc426d0a4192505eff2e7a70bec1ecfb1f620eb8ba35f160c6b87b5688",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "source_identity": "北海本地整理文本；原句与本轮执行解释分列，非预测效果证据"
+    },
+    {
+      "id": "CL04",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "line_mode": "universal",
+      "line_start": 2709,
+      "line_end": 2715,
+      "omitted_quote_sha256": "e6dd5f857dab478918dda79de17cdaeaa01bd04990b716a0327e8287102d364d",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "source_identity": "北海本地整理文本；原句与本轮执行解释分列，非预测效果证据"
+    },
+    {
+      "id": "CL05",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "line_mode": "universal",
+      "line_start": 3437,
+      "line_end": 3447,
+      "omitted_quote_sha256": "e4f8b2d3a40d51888186ca242ff7becd6ee7826433b14ebf1a614b370241c568",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "source_identity": "北海本地整理文本；原句与本轮执行解释分列，非预测效果证据"
+    },
+    {
+      "id": "CL06",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "line_mode": "universal",
+      "line_start": 3479,
+      "line_end": 3487,
+      "omitted_quote_sha256": "91fdc7892dfda6b5bd13968c436463361b844da57a1ecf8033c7d2d8da914706",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "source_identity": "北海本地整理文本；原句与本轮执行解释分列，非预测效果证据"
+    },
+    {
+      "id": "CL07",
+      "path": "书籍库/北海闲人/毕法赋全解-正式整理本.md",
+      "encoding": "utf-8-sig",
+      "line_mode": "universal",
+      "line_start": 1463,
+      "line_end": 1467,
+      "omitted_quote_sha256": "8fff1c8f1f26d74ad708941a8049049752e481651a06403058f08bb9dadb4a3d",
+      "sha256": "bbf276518dedf76bf282129b9a6521a98d7b664b86d64ea28538e47a72211bd6",
+      "source_identity": "北海本地整理文本；原句与本轮执行解释分列，非预测效果证据"
+    },
+    {
+      "id": "CL08",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "line_mode": "universal",
+      "line_start": 983,
+      "line_end": 989,
+      "omitted_quote_sha256": "9211e150f87cf31d6d91e17c01a8b0fed69f2d9be4bfe3046267923ad7ecab8f",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "source_identity": "北海本地整理文本；原句与本轮执行解释分列，非预测效果证据"
+    }
+  ],
+  "limitations": [
+    "本地转录文本，未对影印原件逐页校勘。",
+    "北海转引壬归不能当作独立第二来源。",
+    "原载案例断语不自动等于独立核验现实反馈。",
+    "天一群四纲统一大小排序与壬归岁月气力最大存在字面分歧，未证明可以统一。"
+  ]
+}

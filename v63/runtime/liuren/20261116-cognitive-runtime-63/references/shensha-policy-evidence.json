@@ -1,0 +1,38 @@
+{
+  "schema": "liuren-shensha-policy-evidence-v1",
+  "line_numbering": "decode utf-8-sig, split LF, rstrip CR; matches rg",
+  "SP-01": {
+    "alias": "QZ",
+    "path": "书籍库/神煞资料/413711725175564精校大六壬指南(珍藏全本).txt",
+    "sha256": "16b5c104551cb118aebe2651e4d1fdfb88945f464d3db933a6a21145e8f181bc",
+    "line_start": 2263,
+    "line_end": 2289,
+    "omitted_quote_sha256": "4a5a10c3b33d1158a163cd4a65c5548162d0d7872e49505aa8060d791fc3bc5b"
+  },
+  "additional": [
+    {
+      "alias": "QZ",
+      "path": "书籍库/神煞资料/413711725175564精校大六壬指南(珍藏全本).txt",
+      "sha256": "16b5c104551cb118aebe2651e4d1fdfb88945f464d3db933a6a21145e8f181bc",
+      "line_start": 2127,
+      "line_end": 2150,
+      "omitted_quote_sha256": "ff690cc5360830f632d83cb10ca35d2c5c3179fd6c5390c0fdfba1842bdd2ed5"
+    },
+    {
+      "alias": "ZJ",
+      "path": "书籍库/神煞资料/注解大六壬指南.txt",
+      "sha256": "fc9e09a113f6c142fa2ebf531f937f77dbeee5503898222d8c0ca4c60d2fce8c",
+      "line_start": 2855,
+      "line_end": 2867,
+      "omitted_quote_sha256": "dafd76f8dc58a392605c90b4d52e8f40d5eeb8c2540be019df5825815012bc1f"
+    }
+  ],
+  "local_convention": {
+    "LOCAL-BLADE": "沿用用户已经确认的阳刃重点、羊刃次要及两表分算；完整古籍证据缺口明确保留"
+  },
+  "choices": {
+    "死符": "笔记未详；指南岁干法优先于大全岁支法。固定择前者，异法不并用",
+    "月界": "项目统一采用月建节月；不得冒称原书月界已全部考证",
+    "帘幕": "本盘已核贵人设置下取相反昼夜贵；与所乘贵人天将分开"
+  }
+}

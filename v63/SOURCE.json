@@ -1,0 +1,1348 @@
+{
+  "release": "20261116-cognitive-runtime-63",
+  "methodVersion": "dd755cf643fb4b2a2dd1cadc114336e8ace1612a9de6f61b5dd9a25533bc261c",
+  "original_runtime_files": 155,
+  "original_bound_sources": 83,
+  "files": {
+    "runtime/liuren/20261116-cognitive-runtime-63/adjudication-revision-map.json": {
+      "original_sha256": "4728c2eece95eff534c692f445c90cb1ad5dad116d049ec9fdbd347c808455d7",
+      "public_sha256": "4728c2eece95eff534c692f445c90cb1ad5dad116d049ec9fdbd347c808455d7",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/analysis-routing-revision.json": {
+      "original_sha256": "57e9e6a167bcecad05a1f18c8ba817f114d0216b9a1a3260e4bc3b867200881d",
+      "public_sha256": "57e9e6a167bcecad05a1f18c8ba817f114d0216b9a1a3260e4bc3b867200881d",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/candidate-evidence-notice.md": {
+      "original_sha256": "37eb7709edfaf08cf844d86473352da7c78df41c49fca253078dbe1cd3543cf8",
+      "public_sha256": "37eb7709edfaf08cf844d86473352da7c78df41c49fca253078dbe1cd3543cf8",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/compute-interface-revision.json": {
+      "original_sha256": "47a69c8c3c37c2eb699535aaf72ebd6d1291a83cba321f8c60254637d2d73efa",
+      "public_sha256": "47a69c8c3c37c2eb699535aaf72ebd6d1291a83cba321f8c60254637d2d73efa",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/coverage.json": {
+      "original_sha256": "a369af29dfe8cf80c10d4003e4eeb4b2f1c381bf00bab24eb3ae2e9a7039c3c2",
+      "public_sha256": "a369af29dfe8cf80c10d4003e4eeb4b2f1c381bf00bab24eb3ae2e9a7039c3c2",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/details/risk.md": {
+      "original_sha256": "bc55f0489490f0011b66de00f074b1ea1eb71d6fe712e9cc8acd44baa8310858",
+      "public_sha256": "bc55f0489490f0011b66de00f074b1ea1eb71d6fe712e9cc8acd44baa8310858",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/details/shensha-tradition.md": {
+      "original_sha256": "20b9a8cb392b32939fd609de9d907e5b0d8dea4b73c10cc21f3e2adfa376c3f2",
+      "public_sha256": "20b9a8cb392b32939fd609de9d907e5b0d8dea4b73c10cc21f3e2adfa376c3f2",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/deterministic-foundation-revision.json": {
+      "original_sha256": "c5eff8ba6e18a8518e0e6397dd8b236b234d2daa7f74bece400108b82e1c45bc",
+      "public_sha256": "c5eff8ba6e18a8518e0e6397dd8b236b234d2daa7f74bece400108b82e1c45bc",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/agriculture.md": {
+      "original_sha256": "eddfe7787e2b363d654ddfed0a0457cc8c1374e5fdb4c52b7a0702025fbe28e2",
+      "public_sha256": "eddfe7787e2b363d654ddfed0a0457cc8c1374e5fdb4c52b7a0702025fbe28e2",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/classical-conflict.md": {
+      "original_sha256": "54b3bd6e5eb850523ab13030a5e7ed6c2110a7639e8a2e5390d87ebde6574afb",
+      "public_sha256": "54b3bd6e5eb850523ab13030a5e7ed6c2110a7639e8a2e5390d87ebde6574afb",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/exam.md": {
+      "original_sha256": "86e0d25e4b8138eebd9bd2e667ead10778b93ff60f5ae6a537813926c8e3e4ea",
+      "public_sha256": "86e0d25e4b8138eebd9bd2e667ead10778b93ff60f5ae6a537813926c8e3e4ea",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/finance.md": {
+      "original_sha256": "70e2fac40d86f8b6616ec8323c095219675e91bba54487d4dd94d8ededd8e106",
+      "public_sha256": "70e2fac40d86f8b6616ec8323c095219675e91bba54487d4dd94d8ededd8e106",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/home.md": {
+      "original_sha256": "ec9cb16fff5bea92561d1222a00fb9a9039caab1f2c169a7650be5fed9a51b25",
+      "public_sha256": "ec9cb16fff5bea92561d1222a00fb9a9039caab1f2c169a7650be5fed9a51b25",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/illness.md": {
+      "original_sha256": "f3aedb44e08723074e15aa861e39e809f221d8b473f5b87285d09c8815678c6f",
+      "public_sha256": "f3aedb44e08723074e15aa861e39e809f221d8b473f5b87285d09c8815678c6f",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/interpersonal.md": {
+      "original_sha256": "d2923c3fff9c22612628f8da4750ccf6d957a2606a12015f5c018347ee4e9910",
+      "public_sha256": "d2923c3fff9c22612628f8da4750ccf6d957a2606a12015f5c018347ee4e9910",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/litigation.md": {
+      "original_sha256": "f3b319e78932d88277840c44422e50f9b762ff5254ebc0371e72ed6b9428f744",
+      "public_sha256": "f3b319e78932d88277840c44422e50f9b762ff5254ebc0371e72ed6b9428f744",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/long-period.md": {
+      "original_sha256": "178c6d9df8819fca967f41714ea91c82bad7d6df4a8ce105d50c692aa9e7c3ff",
+      "public_sha256": "178c6d9df8819fca967f41714ea91c82bad7d6df4a8ce105d50c692aa9e7c3ff",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/lost-person-object.md": {
+      "original_sha256": "f566f9e343da13e49f002c08e80f00ed585a73c7971d5e4785ba152e1c219470",
+      "public_sha256": "f566f9e343da13e49f002c08e80f00ed585a73c7971d5e4785ba152e1c219470",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/period-outlook.md": {
+      "original_sha256": "a5612f103695f9366e48c8cc3c006c11c84f106cd4ca5ad64c2ccefc1693436f",
+      "public_sha256": "a5612f103695f9366e48c8cc3c006c11c84f106cd4ca5ad64c2ccefc1693436f",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/pregnancy.md": {
+      "original_sha256": "036d81dbb9364bef319838986b2b4e49ec99c16380f8a4e4b2b05b794d3911c0",
+      "public_sha256": "036d81dbb9364bef319838986b2b4e49ec99c16380f8a4e4b2b05b794d3911c0",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/promotion-salary.md": {
+      "original_sha256": "6559bd640b84aa0d282141bbd5333a7ef03c81ee9ec545e980092d3b3b6c2237",
+      "public_sha256": "6559bd640b84aa0d282141bbd5333a7ef03c81ee9ec545e980092d3b3b6c2237",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/recruitment.md": {
+      "original_sha256": "a830bc7c4a80dd92a1703521851dc5d244da8db99e2b8dcdbaacae002c3ed4cf",
+      "public_sha256": "a830bc7c4a80dd92a1703521851dc5d244da8db99e2b8dcdbaacae002c3ed4cf",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/relationship.md": {
+      "original_sha256": "c1d557bf557a69a1be6eabfa7c077cd3de788b144d04d7c4e1a2b41d347c54f6",
+      "public_sha256": "c1d557bf557a69a1be6eabfa7c077cd3de788b144d04d7c4e1a2b41d347c54f6",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/travel.md": {
+      "original_sha256": "331aed9f8fcc5eb345350ad97f9d087b12376a392449c19b0b82ee2adeb14a6a",
+      "public_sha256": "331aed9f8fcc5eb345350ad97f9d087b12376a392449c19b0b82ee2adeb14a6a",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/domains/weather.md": {
+      "original_sha256": "fdc63862c562e440c3c008bb3ce1489a871e477680b87e4fb423e6d16ad736c9",
+      "public_sha256": "fdc63862c562e440c3c008bb3ce1489a871e477680b87e4fb423e6d16ad736c9",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/entry.md": {
+      "original_sha256": "5b075a392de4d6a2b3eabdd5d4f767944c4841f9e483918163a0fc441d85bac2",
+      "public_sha256": "5b075a392de4d6a2b3eabdd5d4f767944c4841f9e483918163a0fc441d85bac2",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/event-positioning-revision.json": {
+      "original_sha256": "4b2747d5505d163dc0ba92f414bae626064b75a914ccb98a99bb6985dd30abfe",
+      "public_sha256": "4b2747d5505d163dc0ba92f414bae626064b75a914ccb98a99bb6985dd30abfe",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/experiment.json": {
+      "original_sha256": "e5211aa550d6dbb446feeb6e5b36a379c84654c4a971b3e11405299c77aacf39",
+      "public_sha256": "e5211aa550d6dbb446feeb6e5b36a379c84654c4a971b3e11405299c77aacf39",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/integration-map.json": {
+      "original_sha256": "7711abfb9ad8a62124b8a93f527fa12df7df42fc08776cc733eb76401cca17a0",
+      "public_sha256": "7711abfb9ad8a62124b8a93f527fa12df7df42fc08776cc733eb76401cca17a0",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/loader-contract.json": {
+      "original_sha256": "8acefe50478d1f5b8df252492a7ae5e99e6aaf8a1c8bbdc7c86056b6b89fa242",
+      "public_sha256": "8acefe50478d1f5b8df252492a7ae5e99e6aaf8a1c8bbdc7c86056b6b89fa242",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/mapping-preservation.json": {
+      "original_sha256": "bcd3969e7f4232d9390e3f3bb273800dcd2cd79c40c3fdbe17b35ccaa9e9083f",
+      "public_sha256": "bcd3969e7f4232d9390e3f3bb273800dcd2cd79c40c3fdbe17b35ccaa9e9083f",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/mapping-source-map.json": {
+      "original_sha256": "4f4598c7e82ed2a95e63efa21c4c3f5c69d3e2e4123a60c3e689cdaf79f05e63",
+      "public_sha256": "4f4598c7e82ed2a95e63efa21c4c3f5c69d3e2e4123a60c3e689cdaf79f05e63",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/methods/adjudication.md": {
+      "original_sha256": "67290d3d1e34a2fe95d0d58802ba7e6d736e650ae8915678bb6576fb48a0d376",
+      "public_sha256": "67290d3d1e34a2fe95d0d58802ba7e6d736e650ae8915678bb6576fb48a0d376",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/methods/class-mapping.md": {
+      "original_sha256": "dab915353734661cbab47073b7e7cd3dafe4a595f95088c7a96fbfb243c2bb56",
+      "public_sha256": "dab915353734661cbab47073b7e7cd3dafe4a595f95088c7a96fbfb243c2bb56",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/methods/evidence.md": {
+      "original_sha256": "578704d5a1be39e4c1d15cbc3be8142cf5c9f55fccfe2e9f196336dfb6954821",
+      "public_sha256": "578704d5a1be39e4c1d15cbc3be8142cf5c9f55fccfe2e9f196336dfb6954821",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/methods/liqi.md": {
+      "original_sha256": "8b016186ef016157c9f88f8c209291ee014d5a90fc4f3f89f97826894e6672d8",
+      "public_sha256": "8b016186ef016157c9f88f8c209291ee014d5a90fc4f3f89f97826894e6672d8",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/methods/movement.md": {
+      "original_sha256": "b0c3b2b93badcf59839d19a9937fa81d8cede83db04b9130b1ca7f8f51cba5b0",
+      "public_sha256": "b0c3b2b93badcf59839d19a9937fa81d8cede83db04b9130b1ca7f8f51cba5b0",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/methods/positioning.md": {
+      "original_sha256": "d6c9dca26dca19ed9c2f7ffeebaa604ad988341dd7865082755720df658c1684",
+      "public_sha256": "d6c9dca26dca19ed9c2f7ffeebaa604ad988341dd7865082755720df658c1684",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/methods/quantity.md": {
+      "original_sha256": "c7f80698acdbccb96901f2d0cfc1eb66d641ad64a15ec7ace0db4d2fa2493409",
+      "public_sha256": "c7f80698acdbccb96901f2d0cfc1eb66d641ad64a15ec7ace0db4d2fa2493409",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/methods/relations.md": {
+      "original_sha256": "81e977172203e63b1d2db5b2023b3fdd4379c8fd62025af2aef3ec46826867d2",
+      "public_sha256": "81e977172203e63b1d2db5b2023b3fdd4379c8fd62025af2aef3ec46826867d2",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/methods/report.md": {
+      "original_sha256": "85b8f97bc435f919ae4f3f598b3b2eb5342a73299ca5232d307f3c445f3561ea",
+      "public_sha256": "85b8f97bc435f919ae4f3f598b3b2eb5342a73299ca5232d307f3c445f3561ea",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/methods/shenjiang-use.md": {
+      "original_sha256": "1ae7123f805a240eb0d784926f947b7ecfbaab09de5a2de5bdb4490ef8476a7d",
+      "public_sha256": "1ae7123f805a240eb0d784926f947b7ecfbaab09de5a2de5bdb4490ef8476a7d",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/methods/structure.md": {
+      "original_sha256": "ae1c4f4cbf57483adfff539a298207b4337c2f741fdafa3e9c6cba36eecb291a",
+      "public_sha256": "ae1c4f4cbf57483adfff539a298207b4337c2f741fdafa3e9c6cba36eecb291a",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/methods/timing.md": {
+      "original_sha256": "0d84bdc5aba53d9a143f5df6bee696c72e8caf131d11d4e4927e37edd77b2a53",
+      "public_sha256": "18373d7d7afdc3e6227e7920e46df7ea44b7e2d9476914cc6bbffe2c667062e3",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/methods/void.md": {
+      "original_sha256": "539924e2bed7b7a5e9917e6ba17ff5cdc094a04e642d6a02c91f03ab55796666",
+      "public_sha256": "539924e2bed7b7a5e9917e6ba17ff5cdc094a04e642d6a02c91f03ab55796666",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/methods/workflow-contract.md": {
+      "original_sha256": "90752d0b2257843747c19393733e16793b701594e3d98866ed297cd6a5a03c37",
+      "public_sha256": "90752d0b2257843747c19393733e16793b701594e3d98866ed297cd6a5a03c37",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/migration.json": {
+      "original_sha256": "b67327364eee93997f1266e04ac5005be63cd4c8704817a471deca17fa14566a",
+      "public_sha256": "b67327364eee93997f1266e04ac5005be63cd4c8704817a471deca17fa14566a",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/natural-positioning-revision.json": {
+      "original_sha256": "b3a15013be08491533a85d457b428f4198c3cf45ca29c864020dbbcbcc03f9bb",
+      "public_sha256": "b3a15013be08491533a85d457b428f4198c3cf45ca29c864020dbbcbcc03f9bb",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/no-retrieval-revision.json": {
+      "original_sha256": "efdd2315ee0ae96cd3531054340270f75479f6d0f35b3689359ba341c8282992",
+      "public_sha256": "efdd2315ee0ae96cd3531054340270f75479f6d0f35b3689359ba341c8282992",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/packet-repair-revision.json": {
+      "original_sha256": "01c746ba02d4b61debdaceb26edcb6936bc83e60d8bf3318a9d0a201931a1409",
+      "public_sha256": "01c746ba02d4b61debdaceb26edcb6936bc83e60d8bf3318a9d0a201931a1409",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/procedures/common.md": {
+      "original_sha256": "c8553994110279d0d7ee64d6f56dfbbfbd73240e89fbe00d72e272398b31bb61",
+      "public_sha256": "c8553994110279d0d7ee64d6f56dfbbfbd73240e89fbe00d72e272398b31bb61",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/procedures/liuren-cases.md": {
+      "original_sha256": "c8d04fc0b0404cc1d3a11605c6c8b5630bd67ab24ddd1c631349713b13f9d6b2",
+      "public_sha256": "c8d04fc0b0404cc1d3a11605c6c8b5630bd67ab24ddd1c631349713b13f9d6b2",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/procedures/liuren-extract.md": {
+      "original_sha256": "b84de307df14746dc25e10a0d47128c5f4843dd49ea437d0792d37ea4fdc8c95",
+      "public_sha256": "b84de307df14746dc25e10a0d47128c5f4843dd49ea437d0792d37ea4fdc8c95",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/reading-route.json": {
+      "original_sha256": "ff4e2cd3788bc818d1ccba8d4307d5f92b51af3b661c5bdf55b4b09df62fa131",
+      "public_sha256": "ff4e2cd3788bc818d1ccba8d4307d5f92b51af3b661c5bdf55b4b09df62fa131",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/receipt-handoff-revision.json": {
+      "original_sha256": "b2c21de25878337df9d6e9774e6c782f1746dd8b852cb8aa9fc6f6708321610e",
+      "public_sha256": "107f603a3bcfb4ebef6116c8cb5a695ca86c132bb7f5f2a6ef8f7330bc8a91df",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/adjudication-method-conditions.md": {
+      "original_sha256": "cbd8cc3cbaf92c43843b4fcb59c1b433fb916bb3f47412793f16db98448fedd0",
+      "public_sha256": "cbd8cc3cbaf92c43843b4fcb59c1b433fb916bb3f47412793f16db98448fedd0",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/adjudicator-book-basis.md": {
+      "original_sha256": "629f50ba5b49a864f052839081240f0c9ea9fa5c8780e7cd723a79ddde9e2f8c",
+      "public_sha256": "629f50ba5b49a864f052839081240f0c9ea9fa5c8780e7cd723a79ddde9e2f8c",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/adjudicator-book-evidence.json": {
+      "original_sha256": "bb56d110ecee98ee6f21e9d8dfa9ff59bf08139807e3c87744afb7391f1db60f",
+      "public_sha256": "c626dbfaf72906285162ac9502d189f0eaa9c51c0ab83b5dbbc61314a2da9304",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/adjudicator-contract.md": {
+      "original_sha256": "3bdcca3e6ee152629cd106d710ad6053b3f113f6acf045a64916907717c41b19",
+      "public_sha256": "3bdcca3e6ee152629cd106d710ad6053b3f113f6acf045a64916907717c41b19",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/adjudicator-evidence-guide.md": {
+      "original_sha256": "629f50ba5b49a864f052839081240f0c9ea9fa5c8780e7cd723a79ddde9e2f8c",
+      "public_sha256": "629f50ba5b49a864f052839081240f0c9ea9fa5c8780e7cd723a79ddde9e2f8c",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/adjudicator-prompt.md": {
+      "original_sha256": "f606b75df8c04b8bd8ff4f87dad9b8234423384ec1a77bc572a68be7e25c739c",
+      "public_sha256": "f606b75df8c04b8bd8ff4f87dad9b8234423384ec1a77bc572a68be7e25c739c",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/analysis-workflow-evidence.json": {
+      "original_sha256": "dcd833fb57a4a4e5dbae8ac4eb4d138bae3c9e6bd5638b4a200a8582aeadc062",
+      "public_sha256": "4f43c46a7ceb4af253cebc9d1b08878b577d832889891964ea0cba14f276efb2",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/analysis-workflow.md": {
+      "original_sha256": "59343d874c9fb57b18406950cbeb8060fe5339c08a7f5d1b8d12c8b027d588cf",
+      "public_sha256": "426c01e01fbe8d7df4b529046e77f42c3f6153ecdd6c1a99c9a9032fb58021d4",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/bashajiubao.md": {
+      "original_sha256": "a99fba4c307c13e51e726416b2d179d5072b28f8448652a627bc2922a0c1c067",
+      "public_sha256": "a99fba4c307c13e51e726416b2d179d5072b28f8448652a627bc2922a0c1c067",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/beihai-extend-sop.md": {
+      "original_sha256": "074f94facf492c38312dfc997842ccc2c04f27576ba1e57462c345a25d275528",
+      "public_sha256": "074f94facf492c38312dfc997842ccc2c04f27576ba1e57462c345a25d275528",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/bifa-basic-evidence.json": {
+      "original_sha256": "dbe39e69368f447b90aa8dc12ddddff47dbb8cc47b3bc8cde26b2948c413c4b7",
+      "public_sha256": "ddcaa83b4d5246b3bf046469d887b994575f06a1b47749890fb7f4fb9322b28a",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/bifa-basic.md": {
+      "original_sha256": "d16627afcb86e731626b399745e1398de78ce8d105e9f86b64a29fa2b412768c",
+      "public_sha256": "d16627afcb86e731626b399745e1398de78ce8d105e9f86b64a29fa2b412768c",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/bifa-guide.json": {
+      "original_sha256": "680ba528cf6be5581ff189481d37b0315a418ae7ac4d41cef71029e8829cd5c3",
+      "public_sha256": "504c367fdcdcfe8d08d29771ff81afb732c1bf27dd8794122f34f17ef6828bc9",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/bifa-statements.json": {
+      "original_sha256": "774f48ba1f08e8b6656e481c541918ab578fc6b4d80f108b5a29e4d456a73cd6",
+      "public_sha256": "774f48ba1f08e8b6656e481c541918ab578fc6b4d80f108b5a29e4d456a73cd6",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/bifa.md": {
+      "original_sha256": "85d2b27530d7ef940eb8131a02308e1e2641f1a9bb957807a5df478139d3d7f2",
+      "public_sha256": "85d2b27530d7ef940eb8131a02308e1e2641f1a9bb957807a5df478139d3d7f2",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/blade-methods.md": {
+      "original_sha256": "ee706a9c2e87e02710263cb642ebd53bdece273de6434d07f95cbe5f8876694f",
+      "public_sha256": "ee706a9c2e87e02710263cb642ebd53bdece273de6434d07f95cbe5f8876694f",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/book-annotation-evidence.json": {
+      "original_sha256": "f468345077a841516907d4626478e75ecfc82fc67dac12af83f132f8fe49e525",
+      "public_sha256": "d12e93283f80ca182bab2928f6dcaf9a0ef8b2e271e0f614107277ad53344ae6",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/book-logic.md": {
+      "original_sha256": "733243a7c4d992ba96834968702d1684eb5bfa8199b195bcbae97c67386e70d8",
+      "public_sha256": "733243a7c4d992ba96834968702d1684eb5bfa8199b195bcbae97c67386e70d8",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/case-retrieval-v2.md": {
+      "original_sha256": "981444d599730f160b86b520366741a11216b12fdfc2bd3b2e1e0c8e11543a84",
+      "public_sha256": "981444d599730f160b86b520366741a11216b12fdfc2bd3b2e1e0c8e11543a84",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/class-selection-trial.md": {
+      "original_sha256": "01229f7d0750bc9d8b2d8562b62e22bc53ffdd0eff10cbc0ca0cec42fadb423b",
+      "public_sha256": "01229f7d0750bc9d8b2d8562b62e22bc53ffdd0eff10cbc0ca0cec42fadb423b",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/classification-evidence.json": {
+      "original_sha256": "ce83a536c95decc3968e4fa25ed0fb92eec5fd64bc532fa6f75457222b5ac68e",
+      "public_sha256": "a9d9682be462495ff236e0874abe46beb388a0f5956442e6bee29f16e17fb90d",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/classification-priority.md": {
+      "original_sha256": "c67422e27238485f089bb6981084b3b9ad4bf59a783d01da84136eabb7b0d0ea",
+      "public_sha256": "c67422e27238485f089bb6981084b3b9ad4bf59a783d01da84136eabb7b0d0ea",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/cognitive-professional.md": {
+      "original_sha256": "c7e3daf0f97f111d948ececa8d4cd35544246f4121c69bd7dc63944dd7f53228",
+      "public_sha256": "c7e3daf0f97f111d948ececa8d4cd35544246f4121c69bd7dc63944dd7f53228",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/confirmed-judgment-policy.md": {
+      "original_sha256": "68138dbe962b270ec43b032c0378783cec616bf5628c6776efbaf57f1b1f6647",
+      "public_sha256": "68138dbe962b270ec43b032c0378783cec616bf5628c6776efbaf57f1b1f6647",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/confirmed-policy-evidence.json": {
+      "original_sha256": "d2049fcea9d7971fb383bfa970a9d38f7a7602258b01ab4ddbcabfd4ee07b16c",
+      "public_sha256": "56649f4210490f35ff93cfd85ef954585a32e53226a4ccf79beaf0c6722b427e",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/confirmed-policy-register.json": {
+      "original_sha256": "aa92d80f7aa80e3248e112af8c1f1032862ab8f6f98c1f648f9d17425b89d145",
+      "public_sha256": "aa92d80f7aa80e3248e112af8c1f1032862ab8f6f98c1f648f9d17425b89d145",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/confirmed-policy-supplements.md": {
+      "original_sha256": "0f81706eb59fb73dbf50e53710b39bbdfbdc9b838410af6a2a3358b0a27fc73b",
+      "public_sha256": "9fee5802f6eb11201df9fb03031b34b8df1ed173c88a0cbf1d443399ee7dfdaa",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/consistency-audit.md": {
+      "original_sha256": "d5b54d68216aea259c6e44180122879702b21271102121bf56fd88fa9b8222ff",
+      "public_sha256": "d5b54d68216aea259c6e44180122879702b21271102121bf56fd88fa9b8222ff",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/core-revision-provenance.md": {
+      "original_sha256": "fbb1f5e3fb3372eaca48c5713c5df0e30f42a001e44b9c26432d8c0f4a0ec846",
+      "public_sha256": "fbb1f5e3fb3372eaca48c5713c5df0e30f42a001e44b9c26432d8c0f4a0ec846",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/daliuren-paipan.md": {
+      "original_sha256": "6850ef52430d0ce619eeeddf68ce01362290749d1ec2a5407b6828187af20127",
+      "public_sha256": "6850ef52430d0ce619eeeddf68ce01362290749d1ec2a5407b6828187af20127",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/daliuren-shensha.md": {
+      "original_sha256": "6c279ba67877c0a56f38123bdb211c0d9e678c4bfb7b004af3af3f0065d4c887",
+      "public_sha256": "6c279ba67877c0a56f38123bdb211c0d9e678c4bfb7b004af3af3f0065d4c887",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/deterministic-policy.json": {
+      "original_sha256": "210316d018f2eeb2ecb8912a490ffeecf3261fae70e2a4b596d8b47b857b7af4",
+      "public_sha256": "210316d018f2eeb2ecb8912a490ffeecf3261fae70e2a4b596d8b47b857b7af4",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/deterministic-tools.md": {
+      "original_sha256": "0265160cd0bb45545646fc76ecfc05b4325e0497d472802e2f0b880f39156431",
+      "public_sha256": "0265160cd0bb45545646fc76ecfc05b4325e0497d472802e2f0b880f39156431",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/direct-answer.md": {
+      "original_sha256": "0884332a6eeb60ac8dc3600ab7763518698b6d2e1180b640428c62c0b32583f9",
+      "public_sha256": "0884332a6eeb60ac8dc3600ab7763518698b6d2e1180b640428c62c0b32583f9",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/engine-shensha-output.md": {
+      "original_sha256": "0005e7cd0e3d57a7fef0741ac6b246ce7653dcdfd3fb128f1657ce739170969e",
+      "public_sha256": "0005e7cd0e3d57a7fef0741ac6b246ce7653dcdfd3fb128f1657ce739170969e",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/event-positioning-policy.json": {
+      "original_sha256": "f5fce70c17b7fa1920e040f1d12bde8a27c2cb4cccff9955bf4b4f78daf047d3",
+      "public_sha256": "f5fce70c17b7fa1920e040f1d12bde8a27c2cb4cccff9955bf4b4f78daf047d3",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/experience-retrieval-v2.md": {
+      "original_sha256": "213fe063420d1a9c000d27ff1b02e6794b5d838f3ed4be4704fc42a6e6aedc78",
+      "public_sha256": "213fe063420d1a9c000d27ff1b02e6794b5d838f3ed4be4704fc42a6e6aedc78",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/expert-adjudication-sources.json": {
+      "original_sha256": "6ea08376c19fada04658a349be1563678c3c42be1c1b28028461efe70c73a7e3",
+      "public_sha256": "d7fa4a2d22f1fc7321d7d0864e5fba2bee242d821c4828bcb27608b5ccd1bf50",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/expert-adjudication.md": {
+      "original_sha256": "6b0a0d30528edb7dfc589dfee0f69b3c19cb481642ba46ba516f05d0859c71fd",
+      "public_sha256": "6b0a0d30528edb7dfc589dfee0f69b3c19cb481642ba46ba516f05d0859c71fd",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/jiang-symbols.md": {
+      "original_sha256": "3b24fb83f4fb48eba107c5eee81a527967fa20cc87169ffbb7ba856faed46a5b",
+      "public_sha256": "3b24fb83f4fb48eba107c5eee81a527967fa20cc87169ffbb7ba856faed46a5b",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/judgment-core.md": {
+      "original_sha256": "b8be07fac837d8033f0c083081015ee557b6d01dfc4aa68fa8e93402ebf9c0b8",
+      "public_sha256": "b8be07fac837d8033f0c083081015ee557b6d01dfc4aa68fa8e93402ebf9c0b8",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/keti-quanbiao.md": {
+      "original_sha256": "1503eb9230d84c92fc6f7bc073dc630a019da21ae5386491907b3811c30feb21",
+      "public_sha256": "afb2e297974d923e01c84ea07874f5b5f731a31a90f23ae8a0910373e6e7f9b6",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/kundun.md": {
+      "original_sha256": "597c8ed04db78e89ed4c5f6e0689a2d56887d8251761f306601badbd0b1fcfc3",
+      "public_sha256": "f4ea55358cde65a33690e6d6e21df67bba644a627eea8672235e7e8a0940704e",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/liqi-source-map.json": {
+      "original_sha256": "6e5e56675eec7f10eb51fd4899e47b211edb61d3ea9d4600c40262f96c5310c1",
+      "public_sha256": "519703b5f16804ae827ed7d15e14c4d5aa2e45464931697b22bb298808c84e3c",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/liqi-sources.md": {
+      "original_sha256": "b71ddaddd870a98513e95640eedb443080f1c080cbb990af4a0607bebf007a1c",
+      "public_sha256": "79b2af158294796c3be1b3be697fe21ed06968d11c74f6ffae782ee19609e7f4",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/mapping-provenance.md": {
+      "original_sha256": "2cd5b4b101a6bdae14bfb257086a8c31a4ed785465a1d7c30e412ef8dbe40e89",
+      "public_sha256": "2cd5b4b101a6bdae14bfb257086a8c31a4ed785465a1d7c30e412ef8dbe40e89",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/nianming.md": {
+      "original_sha256": "5e69414eed3aed8e3e726a983b63637a91203ba057317e2693ac2214601be5fc",
+      "public_sha256": "4891e54f11db6221a4e120ebacb1572e937cdcbd1fddf2df1c33f5568471cbd3",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/pending-conflicts.md": {
+      "original_sha256": "755c96c32563518c5d187be280a9531dd7909263ea1b9a16e5afc162cd7a5a02",
+      "public_sha256": "a82f99ead0f83244b2cbca08a58e475b005f748ca25fb2a684b575d197bcaa56",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/quantity-correction-evidence.json": {
+      "original_sha256": "f28e71273cb3fc5f0162c0c5c83ded9adfbb8938e1f5d3ee9114d4a5d146c344",
+      "public_sha256": "443fe8b5b4b43b068a570e5264406a296f0419f8a0ab0d291ef257913fd00fdc",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/quantity-correction.md": {
+      "original_sha256": "661b54740c1124ad22f0d77d28596449670d231bee265af700616f0f64b497ff",
+      "public_sha256": "661b54740c1124ad22f0d77d28596449670d231bee265af700616f0f64b497ff",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/quantity-rank-evidence.json": {
+      "original_sha256": "b29eb5553d473bd3faba625f508246d66f02b5358a616ced0d8ff50dc4093d3d",
+      "public_sha256": "89aa9c76dd688b5d9d8826dfe4b5329c6fee36d958fd0d817bb14c3fe8f7a836",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/quantity-rank.md": {
+      "original_sha256": "44644d271054e77f3b4d71b8c69809fc2d2ed2a792e4e1c173d827385202fef5",
+      "public_sha256": "44644d271054e77f3b4d71b8c69809fc2d2ed2a792e4e1c173d827385202fef5",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/quantity-sources.md": {
+      "original_sha256": "03171b9517c19b94784f014806ddd3b190317573db985718553da3ad487cba7c",
+      "public_sha256": "03171b9517c19b94784f014806ddd3b190317573db985718553da3ad487cba7c",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/quantity-strength.md": {
+      "original_sha256": "89cf003d429338e203ca94173b299b0b85c16bdb5399b75f4a9b8bb5196d900f",
+      "public_sha256": "89cf003d429338e203ca94173b299b0b85c16bdb5399b75f4a9b8bb5196d900f",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/rule-semantics.md": {
+      "original_sha256": "92ee0c7f12a2e2f8d54e4cd55b220a867daa411129faaec838cbced54026682e",
+      "public_sha256": "92ee0c7f12a2e2f8d54e4cd55b220a867daa411129faaec838cbced54026682e",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shen-symbols.md": {
+      "original_sha256": "6f9d565e437ce8455effad4ba3331656ee8716de22adb6928f06a5c4ad797469",
+      "public_sha256": "6f9d565e437ce8455effad4ba3331656ee8716de22adb6928f06a5c4ad797469",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shensha-authority-conflicts.md": {
+      "original_sha256": "e86fa3596b1ae41787b53638343c9e6cbadf67d8270d56227618700ebfbee7ee",
+      "public_sha256": "e86fa3596b1ae41787b53638343c9e6cbadf67d8270d56227618700ebfbee7ee",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shensha-authority-evidence.json": {
+      "original_sha256": "6f8c5daeb00eafb5ae758018aed10081e2cb9f9e6260462b8d68aff2c974f38f",
+      "public_sha256": "f5eb77c576fe83eabbd6632651f2e6ea8891e58ca5fcd01330ae05f99bcbdc43",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shensha-authority-review.md": {
+      "original_sha256": "1a8e2eac5b489241568906bb44b3be829d72511b50ba1bc63217a8ed8eef4a01",
+      "public_sha256": "1a8e2eac5b489241568906bb44b3be829d72511b50ba1bc63217a8ed8eef4a01",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shensha-engine-index.md": {
+      "original_sha256": "d031866154a288c821f1f18668bd4f93718c1dcf4b1c5ed00f0fc6805e8b5da4",
+      "public_sha256": "d031866154a288c821f1f18668bd4f93718c1dcf4b1c5ed00f0fc6805e8b5da4",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shensha-field-meanings.md": {
+      "original_sha256": "9a1c26dc8f564a15d4d02f3e0ace3c13afd00cdb5436d1c0cefb76fab60660fe",
+      "public_sha256": "d23c802cfdc2bae64021e0d6c52f327e81214bcdbae7597dfade58338b991281",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shensha-focus.md": {
+      "original_sha256": "4063f73c369fedbd88b81cc197d7e76c53cfd66dae7c19ec6c0d4b39b8bc5a8e",
+      "public_sha256": "4063f73c369fedbd88b81cc197d7e76c53cfd66dae7c19ec6c0d4b39b8bc5a8e",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shensha-meaning-source-map.json": {
+      "original_sha256": "93509df7a164072ccf76495a0ce6d95e03cc47bc8591f1bd778e199afe363452",
+      "public_sha256": "e1839f5c2f87d0cbc33e29548e28b35222ced99c64e5663b00a3e35411f38d3f",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shensha-meaning-sources.md": {
+      "original_sha256": "127da4527d5404f5bbf8e0d12404053c01a36be37842aa88772da50279741630",
+      "public_sha256": "a01d886e33b1f1a54750b68ffe0e072de1782743fe64d809600f06f9a0c29b86",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shensha-meanings.md": {
+      "original_sha256": "c056fe137c96f625d1acdb07f5447a37de9b1e7ce4ca3e59b67bde2b203ce112",
+      "public_sha256": "c056fe137c96f625d1acdb07f5447a37de9b1e7ce4ca3e59b67bde2b203ce112",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shensha-other-meanings.md": {
+      "original_sha256": "9eeabb5744ae32bf450ece4d8943bf0234978ccee3e475cdebe2b5119c77ffee",
+      "public_sha256": "9eeabb5744ae32bf450ece4d8943bf0234978ccee3e475cdebe2b5119c77ffee",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shensha-policy-evidence.json": {
+      "original_sha256": "aa8b06df24f8ff781984b613f0b947c6c7915aeea13b7e64fe0b62ef281d3a07",
+      "public_sha256": "257fdfeeb3dc1f68935af0d319c22e75071a1f57ab10085547833cec3a69125d",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shensha-policy.json": {
+      "original_sha256": "2cd86f965ed0735733ae9a840be911d214e5cd028bece199ca9123d4a08a2226",
+      "public_sha256": "2cd86f965ed0735733ae9a840be911d214e5cd028bece199ca9123d4a08a2226",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shensha-source-map.json": {
+      "original_sha256": "d86011d49d3e831c919e54781bdc0338256d718f98181a5535edd69dfe1c8a33",
+      "public_sha256": "c723645b742248678134a44644cd88f41bd2ae0f4c67d2db870445ffa02c43c2",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shensha-sources.md": {
+      "original_sha256": "589a023bcdc079ef096a47cde09233d3f89b7ce865af05024dbc23de069118ad",
+      "public_sha256": "fa07cb3075a53157156dc188b7ff5466d0bebb8c415a74fae9207cbb1f42f7a0",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/shensha-use.md": {
+      "original_sha256": "a63278afa0aad0763737b1032153e81b7e52a54e5f9b5ade6b66f8b00b888484",
+      "public_sha256": "a63278afa0aad0763737b1032153e81b7e52a54e5f9b5ade6b66f8b00b888484",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/strength-quantity-evidence.json": {
+      "original_sha256": "2c8df603e2a1fa6002ebf6e3e438b4586f8a96eb9dee07e402f27d5282abde72",
+      "public_sha256": "3ae8c4918f1ef241783f301d7f78a2de06451037be43a4ce2345d04e3a1099f4",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/agriculture.md": {
+      "original_sha256": "879fa58987c4335f8ee8179aa4ddb176fe45d0062f2eb80b26406a1ff81a21d4",
+      "public_sha256": "879fa58987c4335f8ee8179aa4ddb176fe45d0062f2eb80b26406a1ff81a21d4",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/classical-conflict.md": {
+      "original_sha256": "68f923895376f8a25767629e5d10e5b52853290fb5bb3f8e09ec91557ae1627d",
+      "public_sha256": "68f923895376f8a25767629e5d10e5b52853290fb5bb3f8e09ec91557ae1627d",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/exam.md": {
+      "original_sha256": "9ae378c04bd61d24d72ca9ba16c3ec620221a3e9902f61b5b9a28cde4c198c41",
+      "public_sha256": "9ae378c04bd61d24d72ca9ba16c3ec620221a3e9902f61b5b9a28cde4c198c41",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/finance.md": {
+      "original_sha256": "210766bf5b6257e82126675392adbdd19ddf77455a591ae81e6e64009c9e8b67",
+      "public_sha256": "210766bf5b6257e82126675392adbdd19ddf77455a591ae81e6e64009c9e8b67",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/home.md": {
+      "original_sha256": "ca820982f9d2218b0763294702af3a53dbf07ea9460e03207a196e248e38a236",
+      "public_sha256": "ca820982f9d2218b0763294702af3a53dbf07ea9460e03207a196e248e38a236",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/illness.md": {
+      "original_sha256": "9a821cdf73c5625499e3611c98c911f59bf13494810a493303997d7252603e3c",
+      "public_sha256": "9a821cdf73c5625499e3611c98c911f59bf13494810a493303997d7252603e3c",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/interpersonal.md": {
+      "original_sha256": "ea18e39e5bf58fdc3a0fffef0c11ca5b0846415bcf87a9790e264dd3d1609b04",
+      "public_sha256": "ea18e39e5bf58fdc3a0fffef0c11ca5b0846415bcf87a9790e264dd3d1609b04",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/litigation.md": {
+      "original_sha256": "932445e12d7e9343acbc9a4233a36a3ffe03f74880aa8830a6fe3f2d56881ff3",
+      "public_sha256": "932445e12d7e9343acbc9a4233a36a3ffe03f74880aa8830a6fe3f2d56881ff3",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/long-period.md": {
+      "original_sha256": "53d18b6beb2ddcb41f8ecd4fe9eb86ebd61ab2770b32d20f0c36ea55e027074f",
+      "public_sha256": "53d18b6beb2ddcb41f8ecd4fe9eb86ebd61ab2770b32d20f0c36ea55e027074f",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/lost-person-object.md": {
+      "original_sha256": "8c898d0c7642ec49f27ee9b99e58e1003966a4b0e4b94e38d479470f684c9f33",
+      "public_sha256": "8c898d0c7642ec49f27ee9b99e58e1003966a4b0e4b94e38d479470f684c9f33",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/period-outlook.md": {
+      "original_sha256": "59d57368258313bd92760dcc7ba50185d97a5409ce96d4ad22720dfdf355374c",
+      "public_sha256": "59d57368258313bd92760dcc7ba50185d97a5409ce96d4ad22720dfdf355374c",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/pregnancy.md": {
+      "original_sha256": "6474a9ecff24a3e56c68fc57d6389f70d493f586e0065bc51ebc074ee67d71ed",
+      "public_sha256": "6474a9ecff24a3e56c68fc57d6389f70d493f586e0065bc51ebc074ee67d71ed",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/promotion-salary.md": {
+      "original_sha256": "94f5c614c848e9c3af1395d0a8dd7319ffaa55b647d4d75e7007f1c0918b57cb",
+      "public_sha256": "94f5c614c848e9c3af1395d0a8dd7319ffaa55b647d4d75e7007f1c0918b57cb",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/recruitment.md": {
+      "original_sha256": "a01cea3d7ab93e898cfc67360d97c0914327839d4f944ca2b2467f855eaba286",
+      "public_sha256": "a01cea3d7ab93e898cfc67360d97c0914327839d4f944ca2b2467f855eaba286",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/relationship.md": {
+      "original_sha256": "e186e09ce053d8a5c28fa376dbda900bea797c45f3f8d2976235527de8549814",
+      "public_sha256": "e186e09ce053d8a5c28fa376dbda900bea797c45f3f8d2976235527de8549814",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/travel.md": {
+      "original_sha256": "ee935657755c5f42c4b86a3c9d83aef11584e6444b6397faac09c7abda2fb20a",
+      "public_sha256": "ee935657755c5f42c4b86a3c9d83aef11584e6444b6397faac09c7abda2fb20a",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/trial-domains/weather.md": {
+      "original_sha256": "17202bf6bacbfe7f274ec2b2b7a4470be41f5174d57cad859d235ad32568d2e9",
+      "public_sha256": "17202bf6bacbfe7f274ec2b2b7a4470be41f5174d57cad859d235ad32568d2e9",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/void-class-applications.md": {
+      "original_sha256": "ddd8d5e2a5938380ebae37ae907549e19325f4338048aa840c2e98f6c1988b02",
+      "public_sha256": "ddd8d5e2a5938380ebae37ae907549e19325f4338048aa840c2e98f6c1988b02",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/references/void-method-conditions.md": {
+      "original_sha256": "cd9799a04fb3df32ee38ff8007023b81210698c76e64ea468d51928533ce2daa",
+      "public_sha256": "cd9799a04fb3df32ee38ff8007023b81210698c76e64ea468d51928533ce2daa",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/schema-compat-revision.json": {
+      "original_sha256": "f45fef7e209dfb60f80aea2de7714af4e9b8381da0155d5e943257c0c10926fc",
+      "public_sha256": "f45fef7e209dfb60f80aea2de7714af4e9b8381da0155d5e943257c0c10926fc",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/seed-receipt.json": {
+      "original_sha256": "142cebf455649e8af99bb1f778aba4b287f689dea612393edb5b2874fd3564da",
+      "public_sha256": "142cebf455649e8af99bb1f778aba4b287f689dea612393edb5b2874fd3564da",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/source-read-map.json": {
+      "original_sha256": "2a981f2baedce3a25e0d121cd4563f2e8c05f373f6ce37d78701db066b85c8e9",
+      "public_sha256": "2a981f2baedce3a25e0d121cd4563f2e8c05f373f6ce37d78701db066b85c8e9",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/workflow-boundaries-revision.json": {
+      "original_sha256": "a40e27db8afefc9fb8549383a4fbebfd2274d3466089fd6a456bcec04313f135",
+      "public_sha256": "a40e27db8afefc9fb8549383a4fbebfd2274d3466089fd6a456bcec04313f135",
+      "group": "runtime"
+    },
+    "runtime/liuren/20261116-cognitive-runtime-63/manifest.json": {
+      "original_sha256": "fdb0783d873e3462bd8f95f7413a18781fc27dc74e7093a6a3291aa456a858da",
+      "public_sha256": "fdb0783d873e3462bd8f95f7413a18781fc27dc74e7093a6a3291aa456a858da",
+      "group": "runtime"
+    },
+    ".opencode/liuren-active.json": {
+      "original_sha256": "c80c5284a2debc2569649e460f77decc8ac81f9b4f68eae923ff53d1b0c527b0",
+      "public_sha256": "c80c5284a2debc2569649e460f77decc8ac81f9b4f68eae923ff53d1b0c527b0",
+      "group": "support"
+    },
+    ".opencode/oh-my-opencode-slim.jsonc": {
+      "original_sha256": "28b75584a39281be5a47895273dd387dc9f8256d6a484d4576d498d28b302564",
+      "public_sha256": "28b75584a39281be5a47895273dd387dc9f8256d6a484d4576d498d28b302564",
+      "group": "binding"
+    },
+    ".opencode/package.json": {
+      "original_sha256": "5c9a30456576bfed97d6c33daab9cbd167dd29ee7ca91f4c9ad40c3b31781e8d",
+      "public_sha256": "5c9a30456576bfed97d6c33daab9cbd167dd29ee7ca91f4c9ad40c3b31781e8d",
+      "group": "support"
+    },
+    ".opencode/plugins/liuren-adjudication.ts": {
+      "original_sha256": "ea21f383db6728d4305b487e67284a91669793984b46b6aa44419cebad62b2a1",
+      "public_sha256": "ea21f383db6728d4305b487e67284a91669793984b46b6aa44419cebad62b2a1",
+      "group": "binding"
+    },
+    ".opencode/skills/liuren/daliuren/SKILL.md": {
+      "original_sha256": "51ddef1429e744598edb72147294831a16ca21c898bb3148508371625cb32daf",
+      "public_sha256": "51ddef1429e744598edb72147294831a16ca21c898bb3148508371625cb32daf",
+      "group": "support"
+    },
+    ".opencode/skills/liuren/liuren-cases/SKILL.md": {
+      "original_sha256": "6604f2f08d6ff373adad172021e434f5e6c812d9fc609c4453e757c207d43973",
+      "public_sha256": "6604f2f08d6ff373adad172021e434f5e6c812d9fc609c4453e757c207d43973",
+      "group": "support"
+    },
+    ".opencode/skills/liuren/liuren-extract/SKILL.md": {
+      "original_sha256": "96f796c13e468a36a4214eeb56147f2a475c0952856706255568d398dbeee142",
+      "public_sha256": "96f796c13e468a36a4214eeb56147f2a475c0952856706255568d398dbeee142",
+      "group": "support"
+    },
+    ".opencode/tools/liuren_chart.ts": {
+      "original_sha256": "707b8ca102a7c82f4f623c0b7406fa86c13adb51781534429deaca5010275aae",
+      "public_sha256": "707b8ca102a7c82f4f623c0b7406fa86c13adb51781534429deaca5010275aae",
+      "group": "binding"
+    },
+    ".opencode/tools/liuren_materials.ts": {
+      "original_sha256": "0b6dbf7f37e0b8dfe399e79043f90ef791827568d01237df030fad1680724970",
+      "public_sha256": "0b6dbf7f37e0b8dfe399e79043f90ef791827568d01237df030fad1680724970",
+      "group": "binding"
+    },
+    "docs/大六壬63动态运行与宿主边界.md": {
+      "original_sha256": "aef09d3c1811b5a152c7f96ad74c9cf0fcae1f92c375806a1338f84c29b7f695",
+      "public_sha256": "aef09d3c1811b5a152c7f96ad74c9cf0fcae1f92c375806a1338f84c29b7f695",
+      "group": "support"
+    },
+    "docs/本机六壬完整研判流程.md": {
+      "original_sha256": "cae8c16bb686092bc8ce68829b4648461af2f0215a9f81152b7dbec6c907b936",
+      "public_sha256": "cae8c16bb686092bc8ce68829b4648461af2f0215a9f81152b7dbec6c907b936",
+      "group": "support"
+    },
+    "docs/本机六壬直接排盘.md": {
+      "original_sha256": "81d5d7802f1c430b195776b243ccef2492299fe609944492a9903f23fc26070b",
+      "public_sha256": "81d5d7802f1c430b195776b243ccef2492299fe609944492a9903f23fc26070b",
+      "group": "support"
+    },
+    "docs/本机六壬稳定运行指南.md": {
+      "original_sha256": "c0b8625b513923ef1a6a7e8ecc8d78bf74bb590aa63c91a1993de3babcf90780",
+      "public_sha256": "c0b8625b513923ef1a6a7e8ecc8d78bf74bb590aa63c91a1993de3babcf90780",
+      "group": "binding"
+    },
+    "docs/本机六壬资料检索范围.md": {
+      "original_sha256": "963b430232859377057577cad0d548c9b282c8bffc3dd59dbad67e32420a365d",
+      "public_sha256": "963b430232859377057577cad0d548c9b282c8bffc3dd59dbad67e32420a365d",
+      "group": "support"
+    },
+    "docs/本机六壬高效执行.md": {
+      "original_sha256": "7b0aa33e19961d42f08b36049d138be113e1d1a96295940692cd2f63292e0a2b",
+      "public_sha256": "7b0aa33e19961d42f08b36049d138be113e1d1a96295940692cd2f63292e0a2b",
+      "group": "support"
+    },
+    "integrations/codex/daliuren-codex/SKILL.md": {
+      "original_sha256": "bb9cdb96f71dfd1a66c902aca3dd7e7e9e2b272105548ad07dbff01af49af702",
+      "public_sha256": "3c13fd63b208d35ae05bf4b7c935142f12a4edfca7dc9696b184a38a1e92df5d",
+      "group": "binding"
+    },
+    "integrations/codex/daliuren-codex/references/host.md": {
+      "original_sha256": "64b09a24a81a74681623de426b531e0c8580896fd0926e61f7591b8959b63afd",
+      "public_sha256": "cea0dde1f4608bb14370bfceb8fc393aaec9735f94ae2fc734dff9824d1a9ef2",
+      "group": "binding"
+    },
+    "knowledge/liuren-book-index/20261112/catalog.json": {
+      "original_sha256": "9ecc44897be385f80b0ca1f70a3749605d420b1a81a14ba5ded8252c591625d2",
+      "public_sha256": "9b9813669b30f12809038f7e66c478c68c35c8c429fd8d9bebbfc9aa0a8b8c5c",
+      "group": "support"
+    },
+    "opencode.example.json": {
+      "original_sha256": "9c6a37501bf7cc6673624553b874c353ee64433383a1964bbbae6413055bf930",
+      "public_sha256": "118a86c061efda4bacc78e5c9b8f275300e9d9af8e7ede495bc8054993a392ae",
+      "group": "binding"
+    },
+    "tests/cognitive-runtime/context-budget.test.mjs": {
+      "original_sha256": "26bed4d8be485a9d39098267f7fcc2c98cea48b9ca2b21e208057adb34a5b254",
+      "public_sha256": "26bed4d8be485a9d39098267f7fcc2c98cea48b9ca2b21e208057adb34a5b254",
+      "group": "support"
+    },
+    "tests/cognitive-runtime/runtime.test.mjs": {
+      "original_sha256": "64a27aa001d7bc098d908ed32a149cd60728b307508fb539572c34996e111934",
+      "public_sha256": "c74a87cd57da8a8cb9d661234366795638d134f5c218ada08d093c27f0f579d6",
+      "group": "support"
+    },
+    "tests/liuren-cognitive-professional/ai-view.test.mjs": {
+      "original_sha256": "9807a809795a16012ecf605d64de0c1e26532df990a0a468469c7198b15164e6",
+      "public_sha256": "9807a809795a16012ecf605d64de0c1e26532df990a0a468469c7198b15164e6",
+      "group": "support"
+    },
+    "tests/liuren-cognitive-professional/professional.test.mjs": {
+      "original_sha256": "b0c401af872843ff9573d10fc22b0245cf4e2500d74337685fc306ac216536b2",
+      "public_sha256": "b0c401af872843ff9573d10fc22b0245cf4e2500d74337685fc306ac216536b2",
+      "group": "support"
+    },
+    "tools/case_retrieval.py": {
+      "original_sha256": "96bbaf309ee3b1db2e091c93fd5a11d958fab9c812003b1f7f31db953792cab5",
+      "public_sha256": "96bbaf309ee3b1db2e091c93fd5a11d958fab9c812003b1f7f31db953792cab5",
+      "group": "binding"
+    },
+    "tools/cognitive-runtime/README.md": {
+      "original_sha256": "f0d1a9e500f1fee90fd4b688f32ee42d4f735d8160bdde7069a4a6b37ba4c66f",
+      "public_sha256": "f0d1a9e500f1fee90fd4b688f32ee42d4f735d8160bdde7069a4a6b37ba4c66f",
+      "group": "support"
+    },
+    "tools/cognitive-runtime/cli.mjs": {
+      "original_sha256": "3bcc8257fdcc15889f24102e720378a8ace9696ee1b7c0505a74bfacc2f1ea78",
+      "public_sha256": "3bcc8257fdcc15889f24102e720378a8ace9696ee1b7c0505a74bfacc2f1ea78",
+      "group": "binding"
+    },
+    "tools/cognitive-runtime/context-projection.mjs": {
+      "original_sha256": "3f384d5872fac33e66b8f288731c5e525088c30bec46171e419cb78c4ff8bc1e",
+      "public_sha256": "3f384d5872fac33e66b8f288731c5e525088c30bec46171e419cb78c4ff8bc1e",
+      "group": "binding"
+    },
+    "tools/cognitive-runtime/index.mjs": {
+      "original_sha256": "0e07251b1919e211b4e1a9210e59f0cbfa02534cf23051e9ed44a57de4a6cadb",
+      "public_sha256": "0e07251b1919e211b4e1a9210e59f0cbfa02534cf23051e9ed44a57de4a6cadb",
+      "group": "binding"
+    },
+    "tools/experience_retrieval.py": {
+      "original_sha256": "99e0f0460d88635dc8d994c5e6baf362710dd2a2f7c181ec4064d9d82a0420d6",
+      "public_sha256": "99e0f0460d88635dc8d994c5e6baf362710dd2a2f7c181ec4064d9d82a0420d6",
+      "group": "binding"
+    },
+    "tools/liuren-adjudication-contract.mjs": {
+      "original_sha256": "823aee8f3a96d323e6a2331b8d3590f4ff78860107d24f8902f4469ab9e6d3ff",
+      "public_sha256": "823aee8f3a96d323e6a2331b8d3590f4ff78860107d24f8902f4469ab9e6d3ff",
+      "group": "binding"
+    },
+    "tools/liuren-adjudication-files.mjs": {
+      "original_sha256": "fe15cbc8fc5d990ca8ea967efa44dcd5642d5cc3cf8cac431e6d5431480bf6d6",
+      "public_sha256": "fe15cbc8fc5d990ca8ea967efa44dcd5642d5cc3cf8cac431e6d5431480bf6d6",
+      "group": "binding"
+    },
+    "tools/liuren-adjudication-output.mjs": {
+      "original_sha256": "45f4089311bcc9a2b331ca3d5d4b2d228dc2d78f25cf437c4dc6ae90bb1964bd",
+      "public_sha256": "45f4089311bcc9a2b331ca3d5d4b2d228dc2d78f25cf437c4dc6ae90bb1964bd",
+      "group": "binding"
+    },
+    "tools/liuren-adjudication-schema.mjs": {
+      "original_sha256": "9423f9a11ffd1097477cab0392b99b9cd08bd8dc9e7d24276e8c9737f0dbc3fe",
+      "public_sha256": "9423f9a11ffd1097477cab0392b99b9cd08bd8dc9e7d24276e8c9737f0dbc3fe",
+      "group": "binding"
+    },
+    "tools/liuren-analysis-route.mjs": {
+      "original_sha256": "aaba8215a713c080fb01214698f3cff74e657804ba3c0e7bb1784c427920a31b",
+      "public_sha256": "aaba8215a713c080fb01214698f3cff74e657804ba3c0e7bb1784c427920a31b",
+      "group": "binding"
+    },
+    "tools/liuren-base-index-profile.json": {
+      "original_sha256": "5ce43e376591417b08186e22cf9998f83ae2a76fd32ec2f910a12228a100308c",
+      "public_sha256": "5ce43e376591417b08186e22cf9998f83ae2a76fd32ec2f910a12228a100308c",
+      "group": "binding"
+    },
+    "tools/liuren-basic-state-view.mjs": {
+      "original_sha256": "32665c18f019edb8dc9235206243727ba965ca701bb2e7fedd90a16d5e43bb75",
+      "public_sha256": "32665c18f019edb8dc9235206243727ba965ca701bb2e7fedd90a16d5e43bb75",
+      "group": "binding"
+    },
+    "tools/liuren-basic-states.mjs": {
+      "original_sha256": "036bdb17c7f9b0521a4b7b16c88818636de78b262864af13328789dede919421",
+      "public_sha256": "036bdb17c7f9b0521a4b7b16c88818636de78b262864af13328789dede919421",
+      "group": "binding"
+    },
+    "tools/liuren-bifa-basic-rules.json": {
+      "original_sha256": "dbe39e69368f447b90aa8dc12ddddff47dbb8cc47b3bc8cde26b2948c413c4b7",
+      "public_sha256": "ddcaa83b4d5246b3bf046469d887b994575f06a1b47749890fb7f4fb9322b28a",
+      "group": "binding"
+    },
+    "tools/liuren-bifa-basic.mjs": {
+      "original_sha256": "6b1d2d2d8b1961d95844ee7f734dc17f9fbccb16c61e68dd20dbe25dc87bac3d",
+      "public_sha256": "69388e543c2189dc082b58fa62db6233d29bc977853783a62ed54ec3ea2b42cf",
+      "group": "binding"
+    },
+    "tools/liuren-bifa-statements.json": {
+      "original_sha256": "774f48ba1f08e8b6656e481c541918ab578fc6b4d80f108b5a29e4d456a73cd6",
+      "public_sha256": "774f48ba1f08e8b6656e481c541918ab578fc6b4d80f108b5a29e4d456a73cd6",
+      "group": "binding"
+    },
+    "tools/liuren-bifa-view.mjs": {
+      "original_sha256": "870f779b0e4505500407993e4cfe4c1f9ebe55f67fbcf26c0dc912d6313f97fe",
+      "public_sha256": "870f779b0e4505500407993e4cfe4c1f9ebe55f67fbcf26c0dc912d6313f97fe",
+      "group": "binding"
+    },
+    "tools/liuren-calendar-v2.mjs": {
+      "original_sha256": "4847a93de740158a3f9720ded4c1649f3adda52403fb82f89fd305466544691d",
+      "public_sha256": "4847a93de740158a3f9720ded4c1649f3adda52403fb82f89fd305466544691d",
+      "group": "binding"
+    },
+    "tools/liuren-chart-view.mjs": {
+      "original_sha256": "2c34013ac32f1af1e33d28c6951b508cc12b7bbeab388a4f2d92f9de35ec39d6",
+      "public_sha256": "2c34013ac32f1af1e33d28c6951b508cc12b7bbeab388a4f2d92f9de35ec39d6",
+      "group": "binding"
+    },
+    "tools/liuren-codex-state.mjs": {
+      "original_sha256": "cbbce695ed27a6391b99ad994ec6790d86f64944ad99460eb1f083dbc7a9855d",
+      "public_sha256": "cbbce695ed27a6391b99ad994ec6790d86f64944ad99460eb1f083dbc7a9855d",
+      "group": "support"
+    },
+    "tools/liuren-codex.mjs": {
+      "original_sha256": "821e2f1b0453f917948e6441d8cb12d5ade509210b8d777db6ff7b8a922fe4ef",
+      "public_sha256": "821e2f1b0453f917948e6441d8cb12d5ade509210b8d777db6ff7b8a922fe4ef",
+      "group": "binding"
+    },
+    "tools/liuren-cognitive-capabilities.mjs": {
+      "original_sha256": "93e98c0adbd9673903508add248a521613f7f4433cac4bac4101207cb943ac20",
+      "public_sha256": "93e98c0adbd9673903508add248a521613f7f4433cac4bac4101207cb943ac20",
+      "group": "binding"
+    },
+    "tools/liuren-cognitive-evaluate.mjs": {
+      "original_sha256": "7438d3b4e95b0e5515c8e9c958c5afaaaa660f628b31e3bca958e3a95fcda749",
+      "public_sha256": "7438d3b4e95b0e5515c8e9c958c5afaaaa660f628b31e3bca958e3a95fcda749",
+      "group": "binding"
+    },
+    "tools/liuren-cognitive-host.mjs": {
+      "original_sha256": "e7f1a4d86d6f08d00c702ae8970b6f6d896d1202196fe2f18183a5c40fcd138f",
+      "public_sha256": "e7f1a4d86d6f08d00c702ae8970b6f6d896d1202196fe2f18183a5c40fcd138f",
+      "group": "binding"
+    },
+    "tools/liuren-cognitive-professional/README.md": {
+      "original_sha256": "cd456ad69e39c1f0f83b7c09f72d924fa9870054f54aa58b8f0bee509b305152",
+      "public_sha256": "cd456ad69e39c1f0f83b7c09f72d924fa9870054f54aa58b8f0bee509b305152",
+      "group": "support"
+    },
+    "tools/liuren-cognitive-professional/ai-view.mjs": {
+      "original_sha256": "94475e71e30b1e260fdc11197f96d9800e56d8b63a48dd52afc8f33d6b0f3f4b",
+      "public_sha256": "94475e71e30b1e260fdc11197f96d9800e56d8b63a48dd52afc8f33d6b0f3f4b",
+      "group": "binding"
+    },
+    "tools/liuren-cognitive-professional/index.mjs": {
+      "original_sha256": "721f37c394a9da3d1f0a7a1e57f029f2803291f1b77d7677158d4f82f5136873",
+      "public_sha256": "721f37c394a9da3d1f0a7a1e57f029f2803291f1b77d7677158d4f82f5136873",
+      "group": "binding"
+    },
+    "tools/liuren-cognitive-professional/query-policy.mjs": {
+      "original_sha256": "de95c464c7d84eb521389a6d13246fd5cbd292e4495802bfb0fc8e0f43ed82e8",
+      "public_sha256": "de95c464c7d84eb521389a6d13246fd5cbd292e4495802bfb0fc8e0f43ed82e8",
+      "group": "binding"
+    },
+    "tools/liuren-cognitive-professional/validator.mjs": {
+      "original_sha256": "5dfe359ef900759a4c63afcd21db7a3b1a373259d0e0903da3d03cc02094e840",
+      "public_sha256": "5dfe359ef900759a4c63afcd21db7a3b1a373259d0e0903da3d03cc02094e840",
+      "group": "binding"
+    },
+    "tools/liuren-cognitive-research-backend.py": {
+      "original_sha256": "7699ad71dbe55370911e1db9f61e9f24b386f31dd8d4c468d0917d10be453067",
+      "public_sha256": "7699ad71dbe55370911e1db9f61e9f24b386f31dd8d4c468d0917d10be453067",
+      "group": "binding"
+    },
+    "tools/liuren-cognitive-research.mjs": {
+      "original_sha256": "374d8bd905ab883c3e63183d46f417d92fde5bacf8dbb68c7d86b6b1f1140ae1",
+      "public_sha256": "374d8bd905ab883c3e63183d46f417d92fde5bacf8dbb68c7d86b6b1f1140ae1",
+      "group": "binding"
+    },
+    "tools/liuren-cognitive.mjs": {
+      "original_sha256": "337a39bee975938ef15bf345259c3b680888a4726685b858de86ad1d1accec70",
+      "public_sha256": "337a39bee975938ef15bf345259c3b680888a4726685b858de86ad1d1accec70",
+      "group": "binding"
+    },
+    "tools/liuren-compute-schema.mjs": {
+      "original_sha256": "6383749d822469f75f917fb200393b2a9d90da2165cfb422f8dc9f494eb72cd2",
+      "public_sha256": "6383749d822469f75f917fb200393b2a9d90da2165cfb422f8dc9f494eb72cd2",
+      "group": "binding"
+    },
+    "tools/liuren-consistency-audit.mjs": {
+      "original_sha256": "c463c68484aa4e46400c9b0c850d6502f9c287d7f769d6112677ee4bb06f493c",
+      "public_sha256": "c463c68484aa4e46400c9b0c850d6502f9c287d7f769d6112677ee4bb06f493c",
+      "group": "binding"
+    },
+    "tools/liuren-core-handoff.mjs": {
+      "original_sha256": "ca689cca468a0f19ca8f091e94e546ea09d645a28a8abb3f313d5d32b0953bee",
+      "public_sha256": "ca689cca468a0f19ca8f091e94e546ea09d645a28a8abb3f313d5d32b0953bee",
+      "group": "binding"
+    },
+    "tools/liuren-deterministic-calendar.mjs": {
+      "original_sha256": "506c3f0b4fb170609b5b599cc6ea824497dfad35d9c1db7588e0fe261612bbc1",
+      "public_sha256": "506c3f0b4fb170609b5b599cc6ea824497dfad35d9c1db7588e0fe261612bbc1",
+      "group": "binding"
+    },
+    "tools/liuren-deterministic-io.mjs": {
+      "original_sha256": "f32d32b92b933acaba03b992a28a679bc6010de9de99d00ba39eb089fc0066bf",
+      "public_sha256": "f32d32b92b933acaba03b992a28a679bc6010de9de99d00ba39eb089fc0066bf",
+      "group": "binding"
+    },
+    "tools/liuren-deterministic.mjs": {
+      "original_sha256": "58d8ef5be2eaa16804cc828b592b6404e9889b81b3c4d56a7d78c0f6149b77ce",
+      "public_sha256": "58d8ef5be2eaa16804cc828b592b6404e9889b81b3c4d56a7d78c0f6149b77ce",
+      "group": "binding"
+    },
+    "tools/liuren-direct.mjs": {
+      "original_sha256": "57bf35e6cc101c499cfc0478a13c0b1e347bb44c6e1682f8fb8371c07cbb02c2",
+      "public_sha256": "57bf35e6cc101c499cfc0478a13c0b1e347bb44c6e1682f8fb8371c07cbb02c2",
+      "group": "binding"
+    },
+    "tools/liuren-direct/chart.mjs": {
+      "original_sha256": "831bca6804588fc40840f673c1441ec97f1cc8867b6f480b3639044f5f658c25",
+      "public_sha256": "831bca6804588fc40840f673c1441ec97f1cc8867b6f480b3639044f5f658c25",
+      "group": "binding"
+    },
+    "tools/liuren-direct/legacy-engine-manifest.json": {
+      "original_sha256": "cfe78c737c4ffc54af22e92f7a8f3a0982c8700304d9fc461d7f6be9f73a1a44",
+      "public_sha256": "cfe78c737c4ffc54af22e92f7a8f3a0982c8700304d9fc461d7f6be9f73a1a44",
+      "group": "support"
+    },
+    "tools/liuren-direct/legacy-engine-worker.mjs": {
+      "original_sha256": "1155539037020422d2bf78b5461a1a68ef9dd60565151730e482dc9c2757642a",
+      "public_sha256": "1155539037020422d2bf78b5461a1a68ef9dd60565151730e482dc9c2757642a",
+      "group": "support"
+    },
+    "tools/liuren-engine-shensha.mjs": {
+      "original_sha256": "4d6473697e0684c56bd469c991e4f424b45bf259fd63262ab64108f2855bf9dd",
+      "public_sha256": "4d6473697e0684c56bd469c991e4f424b45bf259fd63262ab64108f2855bf9dd",
+      "group": "binding"
+    },
+    "tools/liuren-event-positioning.mjs": {
+      "original_sha256": "00f65d2de69d21a531125fe292d095cb54ae06b0f23bbe0487f765517b6d433b",
+      "public_sha256": "00f65d2de69d21a531125fe292d095cb54ae06b0f23bbe0487f765517b6d433b",
+      "group": "binding"
+    },
+    "tools/liuren-flow-control.mjs": {
+      "original_sha256": "72def3f4fce540c12c10c33e55618a1b34262520dfa3f89dce31e0a91f2423d3",
+      "public_sha256": "72def3f4fce540c12c10c33e55618a1b34262520dfa3f89dce31e0a91f2423d3",
+      "group": "binding"
+    },
+    "tools/liuren-local-read.py": {
+      "original_sha256": "717d47b68da5c40a440727a436ca1b441201ee07ee80c566290a5c8be226ca60",
+      "public_sha256": "717d47b68da5c40a440727a436ca1b441201ee07ee80c566290a5c8be226ca60",
+      "group": "binding"
+    },
+    "tools/liuren-local-strength-profile.json": {
+      "original_sha256": "335f043784df24ec6a415653c1ca7e76ea454517999f769bd56fd77fe86d67cc",
+      "public_sha256": "335f043784df24ec6a415653c1ca7e76ea454517999f769bd56fd77fe86d67cc",
+      "group": "binding"
+    },
+    "tools/liuren-local-strength.mjs": {
+      "original_sha256": "e329d1cd14508b0fca4e2c22c1bdfa663b9a02068c6c95f68092a268fcb315c3",
+      "public_sha256": "e329d1cd14508b0fca4e2c22c1bdfa663b9a02068c6c95f68092a268fcb315c3",
+      "group": "binding"
+    },
+    "tools/liuren-materials.py": {
+      "original_sha256": "c9262678df56f5abfdf823fb5fd14672a2b586ec2e1e2e91fcd915eae0cd0c29",
+      "public_sha256": "c9262678df56f5abfdf823fb5fd14672a2b586ec2e1e2e91fcd915eae0cd0c29",
+      "group": "binding"
+    },
+    "tools/liuren-method-registry.json": {
+      "original_sha256": "0749ae7e9057310cd19ef453ce6de02b88fd79d241b3faa4492b788f1b25b89c",
+      "public_sha256": "0749ae7e9057310cd19ef453ce6de02b88fd79d241b3faa4492b788f1b25b89c",
+      "group": "binding"
+    },
+    "tools/liuren-method-tools.mjs": {
+      "original_sha256": "99f0f356926b64d5c506a624174b3578bc3d3d62b9f1557afadd1413ac564032",
+      "public_sha256": "99f0f356926b64d5c506a624174b3578bc3d3d62b9f1557afadd1413ac564032",
+      "group": "binding"
+    },
+    "tools/liuren-node-runtime.mjs": {
+      "original_sha256": "11878c449a81441b23fc858326b10c27e8ca52c33767cefc0c13ee2c942c554c",
+      "public_sha256": "11878c449a81441b23fc858326b10c27e8ca52c33767cefc0c13ee2c942c554c",
+      "group": "support"
+    },
+    "tools/liuren-palace-strength.mjs": {
+      "original_sha256": "b6b717b0fdc15bb201d96212a834fc664cc9d2ea5c6f36eadaf4c1e61a642cbc",
+      "public_sha256": "b6b717b0fdc15bb201d96212a834fc664cc9d2ea5c6f36eadaf4c1e61a642cbc",
+      "group": "binding"
+    },
+    "tools/liuren-preflight.py": {
+      "original_sha256": "2c72164065dcf5b772bb9168c6817eaeb1b3cd2fb394d512a979af981cf4a867",
+      "public_sha256": "2c72164065dcf5b772bb9168c6817eaeb1b3cd2fb394d512a979af981cf4a867",
+      "group": "binding"
+    },
+    "tools/liuren-quantity-adjustment.mjs": {
+      "original_sha256": "a9c8816f3728f3271a29cc0254c4798c944f4c26868918b1d1f5896106eff268",
+      "public_sha256": "a9c8816f3728f3271a29cc0254c4798c944f4c26868918b1d1f5896106eff268",
+      "group": "binding"
+    },
+    "tools/liuren-quantity-review.mjs": {
+      "original_sha256": "c61b9828cbb582bec5dbf454d361154cc2a3ec86a198a049ab1fbe43d6b37b59",
+      "public_sha256": "c61b9828cbb582bec5dbf454d361154cc2a3ec86a198a049ab1fbe43d6b37b59",
+      "group": "binding"
+    },
+    "tools/liuren-release-63.py": {
+      "original_sha256": "02a03bf4cb61da340e76e022296e84f420781c3ddca39987ddf8369550f8b533",
+      "public_sha256": "02a03bf4cb61da340e76e022296e84f420781c3ddca39987ddf8369550f8b533",
+      "group": "support"
+    },
+    "tools/liuren-resolved-chart.mjs": {
+      "original_sha256": "7c6135ad8e6d5ff9edbee3a5f4cfd122af7098237e1c4c809a0219a9b579ba59",
+      "public_sha256": "7c6135ad8e6d5ff9edbee3a5f4cfd122af7098237e1c4c809a0219a9b579ba59",
+      "group": "binding"
+    },
+    "tools/liuren-shensha.mjs": {
+      "original_sha256": "7f7d6a0e1baa877d72e1bc0aa6c21da198006d2a82074f6695851960b526d087",
+      "public_sha256": "7f7d6a0e1baa877d72e1bc0aa6c21da198006d2a82074f6695851960b526d087",
+      "group": "binding"
+    },
+    "tools/liuren-source-encodings.json": {
+      "original_sha256": "ccc395a836ccfc40492603c4bcd1b7f7903aaca4482aeede8fa3bbd4820bf7d0",
+      "public_sha256": "ccc395a836ccfc40492603c4bcd1b7f7903aaca4482aeede8fa3bbd4820bf7d0",
+      "group": "binding"
+    },
+    "tools/liuren-strength-engine.mjs": {
+      "original_sha256": "f2aaeeb796fc7b9d063b911deab1fcadb50fc042d3502affe61bb57ebe44bc8d",
+      "public_sha256": "f2aaeeb796fc7b9d063b911deab1fcadb50fc042d3502affe61bb57ebe44bc8d",
+      "group": "binding"
+    },
+    "tools/liuren-strength-interpretation.mjs": {
+      "original_sha256": "3a46812a945a5467c7ba5943c8d00c38620b285f97753920d3a40e9cf803dee0",
+      "public_sha256": "3a46812a945a5467c7ba5943c8d00c38620b285f97753920d3a40e9cf803dee0",
+      "group": "binding"
+    },
+    "tools/liuren-strength-profile.json": {
+      "original_sha256": "e2e43e3e6a16532460fc52c5bbfb3f820ede51a39c56b04e3079150466225749",
+      "public_sha256": "e2e43e3e6a16532460fc52c5bbfb3f820ede51a39c56b04e3079150466225749",
+      "group": "binding"
+    },
+    "tools/liuren-strength-rules.mjs": {
+      "original_sha256": "2b3a5fa5627db6bbf4d002e85b9fbeba24ddf330d0f7ee9b7af0ce5f61cbf8c4",
+      "public_sha256": "2b3a5fa5627db6bbf4d002e85b9fbeba24ddf330d0f7ee9b7af0ce5f61cbf8c4",
+      "group": "binding"
+    },
+    "tools/liuren-strength.mjs": {
+      "original_sha256": "c4ec67405cf7fd3bd95c246f1cf4502b50a7a909651c09d7601991aa041264dc",
+      "public_sha256": "c4ec67405cf7fd3bd95c246f1cf4502b50a7a909651c09d7601991aa041264dc",
+      "group": "support"
+    },
+    "tools/liuren-time-evaluation.mjs": {
+      "original_sha256": "83586f5fd2ff737e2152b2d2e16bd88bc6666a333967234a066c8a823aa8deb1",
+      "public_sha256": "83586f5fd2ff737e2152b2d2e16bd88bc6666a333967234a066c8a823aa8deb1",
+      "group": "binding"
+    },
+    "tools/liuren-tool-transport.mjs": {
+      "original_sha256": "e5c29481d93cca560d295a49b4f59e971de9396d0f5f27a6a4ea144c96aa76fa",
+      "public_sha256": "e5c29481d93cca560d295a49b4f59e971de9396d0f5f27a6a4ea144c96aa76fa",
+      "group": "support"
+    },
+    "tools/liuren-trial-decision.mjs": {
+      "original_sha256": "7d488e12ee973c56309b5d37ead62a1850187076c7d433a1380c0936d95a15c6",
+      "public_sha256": "7d488e12ee973c56309b5d37ead62a1850187076c7d433a1380c0936d95a15c6",
+      "group": "binding"
+    },
+    "tools/liuren-workflow.py": {
+      "original_sha256": "a586083837d82aecfb819c4009eca4b3527c2890e3673e9f495f9af7c5ddd387",
+      "public_sha256": "a586083837d82aecfb819c4009eca4b3527c2890e3673e9f495f9af7c5ddd387",
+      "group": "binding"
+    },
+    "tools/liuren-year-life.mjs": {
+      "original_sha256": "70d5dc2b81b447db5c135a87cf8430db3e5a4870ac6748ef0db675dafe903b12",
+      "public_sha256": "70d5dc2b81b447db5c135a87cf8430db3e5a4870ac6748ef0db675dafe903b12",
+      "group": "binding"
+    },
+    "tools/liuren_book_cases.py": {
+      "original_sha256": "7e6dfc12b2e29a4e3d197da7c6c19435e33e004c09bc685bb966a25cb7cb1c95",
+      "public_sha256": "7e6dfc12b2e29a4e3d197da7c6c19435e33e004c09bc685bb966a25cb7cb1c95",
+      "group": "binding"
+    },
+    "tools/liuren_book_reconstruction.mjs": {
+      "original_sha256": "baa426386d0bb87eedb372ebbed658dc74853304a1de4179cfc3f81dceafd149",
+      "public_sha256": "baa426386d0bb87eedb372ebbed658dc74853304a1de4179cfc3f81dceafd149",
+      "group": "binding"
+    },
+    "tools/liuren_book_reconstruction_verify.mjs": {
+      "original_sha256": "23ed60ae2557ce9810735141043dd5a64e3b77fd8f00cb08891297e887a73139",
+      "public_sha256": "23ed60ae2557ce9810735141043dd5a64e3b77fd8f00cb08891297e887a73139",
+      "group": "binding"
+    },
+    "tools/liuren_book_search.py": {
+      "original_sha256": "aa9f68781067a4f133f94eea122e93337c74a3cdb37e99294555a031b783770e",
+      "public_sha256": "40294471c898550b294f5da2b5977d877e8f905ff1c1eecb8de363954a98091c",
+      "group": "binding"
+    },
+    "tools/liuren_engine_book_text.py": {
+      "original_sha256": "8163920214cd469e6acbfe68ef394a987d6ae6fbc1fa643fa6b20376dd2009e8",
+      "public_sha256": "8163920214cd469e6acbfe68ef394a987d6ae6fbc1fa643fa6b20376dd2009e8",
+      "group": "support"
+    },
+    "tools/liuren_knowledge_workbench.py": {
+      "original_sha256": "bf15545597ab432ce8e9a1a8d9c1d081ec7fe01889c6241f5ba51bf163d3b34e",
+      "public_sha256": "bf15545597ab432ce8e9a1a8d9c1d081ec7fe01889c6241f5ba51bf163d3b34e",
+      "group": "binding"
+    },
+    "tools/liuren_material_scope.py": {
+      "original_sha256": "fb57b3b33a2b3be1481d412368a4b2a84b80284a73b68f423a9e6bc0ac8c36e3",
+      "public_sha256": "fb57b3b33a2b3be1481d412368a4b2a84b80284a73b68f423a9e6bc0ac8c36e3",
+      "group": "binding"
+    },
+    "tools/liuren_research_overlay.py": {
+      "original_sha256": "e37fb10f294062017ee53d8b85497feb4ea40ca3edda86a54af93ccc4f54dcf1",
+      "public_sha256": "e37fb10f294062017ee53d8b85497feb4ea40ca3edda86a54af93ccc4f54dcf1",
+      "group": "binding"
+    },
+    "tools/liuren_retrieval_policy.py": {
+      "original_sha256": "fccda1e38caf19ce3fa00778bc37b1646bc61a5b5737533ab9cca3b9fc6f7494",
+      "public_sha256": "fccda1e38caf19ce3fa00778bc37b1646bc61a5b5737533ab9cca3b9fc6f7494",
+      "group": "binding"
+    },
+    "tools/liuren_runtime.py": {
+      "original_sha256": "4e1dcbf70fd60606c277bbce5880f8460037db48b072b28c31bc87bd3c81148e",
+      "public_sha256": "4e1dcbf70fd60606c277bbce5880f8460037db48b072b28c31bc87bd3c81148e",
+      "group": "support"
+    },
+    "tools/liuren_workflow.py": {
+      "original_sha256": "9bd19e44e9e6a64c1bfea0fc93c5efef0a00f8914c07bff590fa0a09a53657ff",
+      "public_sha256": "9bd19e44e9e6a64c1bfea0fc93c5efef0a00f8914c07bff590fa0a09a53657ff",
+      "group": "binding"
+    },
+    "tools/load-liuren-methods.py": {
+      "original_sha256": "0a2cbf2fdc2a245357d5e3d2ee6d5422a98ada76bda573bda31c32f9f9a8f802",
+      "public_sha256": "0a2cbf2fdc2a245357d5e3d2ee6d5422a98ada76bda573bda31c32f9f9a8f802",
+      "group": "binding"
+    },
+    "tools/load-liuren-procedure.py": {
+      "original_sha256": "d557332ffa67a0406eef9c73429bf083f4eb7bc76598b108716d72e401b90d54",
+      "public_sha256": "d557332ffa67a0406eef9c73429bf083f4eb7bc76598b108716d72e401b90d54",
+      "group": "binding"
+    },
+    "tools/restore-liuren-local-20261103.py": {
+      "original_sha256": "5da5575c73042dc9ed82e984916a148efc05dfd3177cf3d61a6a7a3fda0db0bf",
+      "public_sha256": "5da5575c73042dc9ed82e984916a148efc05dfd3177cf3d61a6a7a3fda0db0bf",
+      "group": "binding"
+    },
+    "tools/search-cases.py": {
+      "original_sha256": "e622a8f1a2d69a89b509aa120b82e38ee4759d2beea54627c5c3bd415be58476",
+      "public_sha256": "e622a8f1a2d69a89b509aa120b82e38ee4759d2beea54627c5c3bd415be58476",
+      "group": "support"
+    },
+    "tools/search-experience.py": {
+      "original_sha256": "7e9fcaef45cf0cb114e79ff58eb861f18cabb54a0ae3d05ef98fc41195ba8660",
+      "public_sha256": "7e9fcaef45cf0cb114e79ff58eb861f18cabb54a0ae3d05ef98fc41195ba8660",
+      "group": "support"
+    },
+    "tools/stage-liuren-liqi-20261105.py": {
+      "original_sha256": "29aca19a2ac26794d6cded1140e75c0fc5c9da6349432205b0ecfee7750d35e4",
+      "public_sha256": "29aca19a2ac26794d6cded1140e75c0fc5c9da6349432205b0ecfee7750d35e4",
+      "group": "binding"
+    },
+    "tools/tests/fixtures/liuren-adjudication-v2.mjs": {
+      "original_sha256": "e2a06a264c79787ef3406bb4d5c31b75c80dd13e0f2923180b9a37ece87ef089",
+      "public_sha256": "e2a06a264c79787ef3406bb4d5c31b75c80dd13e0f2923180b9a37ece87ef089",
+      "group": "support"
+    },
+    "tools/tests/fixtures/liuren-codex-host.mjs": {
+      "original_sha256": "d63f228789d5d0239969a8f9a63f581d8756b07f6f6e327f8899a6868bb6967a",
+      "public_sha256": "d63f228789d5d0239969a8f9a63f581d8756b07f6f6e327f8899a6868bb6967a",
+      "group": "support"
+    },
+    "tools/tests/liuren-cognitive-capabilities.test.mjs": {
+      "original_sha256": "179a72590a3c882e7a4c03274b558f4d09ab5b0198faa15c52dd218e17ec495d",
+      "public_sha256": "179a72590a3c882e7a4c03274b558f4d09ab5b0198faa15c52dd218e17ec495d",
+      "group": "support"
+    },
+    "tools/tests/liuren-cognitive-evaluate.test.mjs": {
+      "original_sha256": "bce46bedccfff3745a7056dcda0cd9bdce891288020065a3f2ddd8aa42ac2a8d",
+      "public_sha256": "bce46bedccfff3745a7056dcda0cd9bdce891288020065a3f2ddd8aa42ac2a8d",
+      "group": "support"
+    },
+    "tools/tests/liuren-materials-transport.test.mjs": {
+      "original_sha256": "d82eac2fa7c96d20158ab45951b3266b49363a11c0708779990e97262669382f",
+      "public_sha256": "d82eac2fa7c96d20158ab45951b3266b49363a11c0708779990e97262669382f",
+      "group": "support"
+    },
+    "tools/tests/liuren-quantity-review.test.mjs": {
+      "original_sha256": "e4f6a46b6953db394af8fcf7a1e86fb826d76baebebc92d59b9a3ce48bbf949b",
+      "public_sha256": "e4f6a46b6953db394af8fcf7a1e86fb826d76baebebc92d59b9a3ce48bbf949b",
+      "group": "support"
+    }
+  }
+}

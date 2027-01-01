@@ -1,0 +1,8 @@
+* -text
+*.md diff
+*.txt diff
+*.mjs diff
+*.py diff
+*.ts diff
+*.json diff
+

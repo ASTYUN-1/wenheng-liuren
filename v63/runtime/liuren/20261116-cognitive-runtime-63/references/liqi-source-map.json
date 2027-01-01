@@ -1,0 +1,422 @@
+{
+  "books": {
+    "RG": {
+      "path": "书籍库/经典古籍/佚名/壬归.txt",
+      "sha256": "8d73a7545db29361db47fc65887f8238a4634c4449f52028ee35cabc093d3335",
+      "identity": "《壬归》本地文本；所引为原书论法，不视为现代独立验证"
+    },
+    "TY": {
+      "path": "书籍库/现代著作/献给六壬天一群的六壬笔记-2023年.txt",
+      "sha256": "ad936a9da5bd32a803e911b341c1c350ead8ac7f0be2eaa28a3f45722541dc4d",
+      "identity": "喜爱六壬的水《献给六壬天一群的六壬笔记-2023年》；区分作者总论与案例中的水论"
+    }
+  },
+  "cards": {
+    "RG-01": {
+      "book": "RG",
+      "topic": "四课、用神、制救的提纲",
+      "excerpts": [
+        {
+          "start_line": 5,
+          "end_line": 14,
+          "omitted_text_sha256": "ec0bcd5f475d2d1dbbd2081c3887c92eebe0697075b6ad43d1a26b4724af632c"
+        },
+        {
+          "start_line": 82,
+          "end_line": 88,
+          "omitted_text_sha256": "569f24acb9a9da40b6f9cb648b6eaa10e6b2815a929f3417b1d5dec98999b8e7"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-02": {
+      "book": "RG",
+      "topic": "合刑害、墓库、取类对象",
+      "excerpts": [
+        {
+          "start_line": 24,
+          "end_line": 30,
+          "omitted_text_sha256": "683458e493c03fff482808e1be6db7f17ffc2917545338e4a02e304a810c3da9"
+        },
+        {
+          "start_line": 106,
+          "end_line": 112,
+          "omitted_text_sha256": "864fb0173bedc59ddea62dc1c61f63a835aabf42a0761bea25d3ce3f15e818ef"
+        },
+        {
+          "start_line": 240,
+          "end_line": 246,
+          "omitted_text_sha256": "502841290f3e82d21070c046ea28f67d7f1c21d725a84f2ebf6a7f1fd978d118"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-03": {
+      "book": "RG",
+      "topic": "五气随四时、不可不论坐处",
+      "excerpts": [
+        {
+          "start_line": 124,
+          "end_line": 128,
+          "omitted_text_sha256": "328a5f67ed1cd66a7e6d2461d00acaec97e95accdcccc6d0ed1c8858ac9d365f"
+        },
+        {
+          "start_line": 277,
+          "end_line": 277,
+          "omitted_text_sha256": "3c8425534d6b9e6735f118ec4b12ef22ebe03906c60a8ff22554e739963a14e3"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-04": {
+      "book": "RG",
+      "topic": "神将、夹克、内外战的完整链",
+      "excerpts": [
+        {
+          "start_line": 138,
+          "end_line": 144,
+          "omitted_text_sha256": "e3065a1ea823be204820917b7c61ee7f6ec0e62a3a64ca82feef45e3f0530beb"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-05": {
+      "book": "RG",
+      "topic": "末制凶神与课内制鬼可以改判",
+      "excerpts": [
+        {
+          "start_line": 146,
+          "end_line": 146,
+          "omitted_text_sha256": "efa54dec03457a9057ae17ecd63b0443716af991918c91a543911d2991f8822b"
+        },
+        {
+          "start_line": 174,
+          "end_line": 174,
+          "omitted_text_sha256": "3bbd83e612d6739e4711a56c87f13afc405d681222e569eca7a5ee6973f3ca88"
+        },
+        {
+          "start_line": 218,
+          "end_line": 230,
+          "omitted_text_sha256": "817070603cec8f36c7ce58c99a59a54ff7af5d531fb0e8550f10c873662c785c"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-06": {
+      "book": "RG",
+      "topic": "进取与脱散对得气的不同要求",
+      "excerpts": [
+        {
+          "start_line": 160,
+          "end_line": 162,
+          "omitted_text_sha256": "a5796c699335878d89fe42cd6c8ff5d2218f00164975a1e92bc2e7c528778761"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-07": {
+      "book": "RG",
+      "topic": "求财章内战与外战轻重的特定范围",
+      "excerpts": [
+        {
+          "start_line": 285,
+          "end_line": 291,
+          "omitted_text_sha256": "028a89e79d0e48aed15e1d135ad0346cb06c233a7536271870eb277459f05206"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-08": {
+      "book": "RG",
+      "topic": "十二气、阴神扶类与伤身须分层",
+      "excerpts": [
+        {
+          "start_line": 287,
+          "end_line": 295,
+          "omitted_text_sha256": "f1100cd4b45f28f169475fc62cb963c101405c2482b53b006e5f038d0a537c92"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-09": {
+      "book": "RG",
+      "topic": "将的权力和神的气地不可互代",
+      "excerpts": [
+        {
+          "start_line": 445,
+          "end_line": 453,
+          "omitted_text_sha256": "73c00211349804f4aab0d1412c00e0be38f5c51b1cb1584971d76fd6a272f424"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-10": {
+      "book": "RG",
+      "topic": "分层救解：用、末传、行年",
+      "excerpts": [
+        {
+          "start_line": 230,
+          "end_line": 230,
+          "omitted_text_sha256": "0436bf57dd87248ff4bf9800722de7d8f82bba117da5a17ec85e6d090aa96644"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-11": {
+      "book": "RG",
+      "topic": "财旺还须身能承受",
+      "excerpts": [
+        {
+          "start_line": 299,
+          "end_line": 301,
+          "omitted_text_sha256": "654ecd8d0bd3e4d493c06030445cfdd5c2537151e0e78710e24f3cd984a3fea9"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-12": {
+      "book": "RG",
+      "topic": "干支上神与阴神受制",
+      "excerpts": [
+        {
+          "start_line": 323,
+          "end_line": 323,
+          "omitted_text_sha256": "b6a17c927cf27c1bcca03619400c8ad7a6492c103045698f007911639a084577"
+        },
+        {
+          "start_line": 405,
+          "end_line": 413,
+          "omitted_text_sha256": "605b3410334b2df4a64c903eea38a6e5b1331cc3223adb212ea5f8e2f17f82a7"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-13": {
+      "book": "RG",
+      "topic": "德与八煞受伤、化鬼及临陷条件",
+      "excerpts": [
+        {
+          "start_line": 252,
+          "end_line": 265,
+          "omitted_text_sha256": "adde1c5437beeef05a1bf5007c129f9f2ee7e3e426fd700255d14ea489f36a70"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-14": {
+      "book": "RG",
+      "topic": "相生而空、空地及出旬条件",
+      "excerpts": [
+        {
+          "start_line": 184,
+          "end_line": 184,
+          "omitted_text_sha256": "02b7f51dc26c464aa11f2ed973bd271d5058ebdd6d7a45552fc016a9e6690cc1"
+        },
+        {
+          "start_line": 293,
+          "end_line": 293,
+          "omitted_text_sha256": "1e74d380ff3810d21193ef792a3c462e30742c468b7f25b42316f61958cbbd99"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-15": {
+      "book": "RG",
+      "topic": "取用聚焦与人我定位",
+      "excerpts": [
+        {
+          "start_line": 357,
+          "end_line": 357,
+          "omitted_text_sha256": "c68e7cd34962e67e4e2acf1cad0b109d90a80393b9aba706a2cf525f4875d72e"
+        },
+        {
+          "start_line": 405,
+          "end_line": 409,
+          "omitted_text_sha256": "15808c914038a417913b97362889b25e0ef099d69bccdc4744751022c57d8d8e"
+        },
+        {
+          "start_line": 459,
+          "end_line": 459,
+          "omitted_text_sha256": "434895b0fc12831a4a9ff2dcb28ec99dbbf7a9bf3d529122bc7de2a7667d78a8"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-16": {
+      "book": "RG",
+      "topic": "明遁、阴神、气地与制化",
+      "excerpts": [
+        {
+          "start_line": 461,
+          "end_line": 463,
+          "omitted_text_sha256": "fd1dbf978e176c4dec2b28e92a02655b8c5d4f359109e5d4e5c07380c8b81f56"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "RG-17": {
+      "book": "RG",
+      "topic": "神煞随众象而用、类与课各有适用",
+      "excerpts": [
+        {
+          "start_line": 457,
+          "end_line": 459,
+          "omitted_text_sha256": "4e54d0520721b6b4b0c15b66553479b9d26a29700e8a2521708258c35fe12e20"
+        },
+        {
+          "start_line": 933,
+          "end_line": 935,
+          "omitted_text_sha256": "4b2c0497cda3cbab1055b4052ae3d86902069509dd863bfe6bd62c27c8d0ecd3"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "TY-01": {
+      "book": "TY",
+      "topic": "天盘本体、地盘环境、天将职责、阴神",
+      "excerpts": [
+        {
+          "start_line": 31,
+          "end_line": 55,
+          "omitted_text_sha256": "12bb228bc72587ad124bacad5acea65573d5d7a699b04048620f3ccf0192cc74"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "TY-02": {
+      "book": "TY",
+      "topic": "四课取类与三传动象，保留作者口径",
+      "excerpts": [
+        {
+          "start_line": 59,
+          "end_line": 59,
+          "omitted_text_sha256": "7b693b74637d6ca69865d7577de3a324b5097a2f1d791ca02170425e35b1d06d"
+        },
+        {
+          "start_line": 115,
+          "end_line": 127,
+          "omitted_text_sha256": "c41c62dcfe0876de2a23cc59b92bf65f9da393315d3f14a6747ff148ded9d974"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "TY-03": {
+      "book": "TY",
+      "topic": "月令与强弱，死火克不动旺金",
+      "excerpts": [
+        {
+          "start_line": 147,
+          "end_line": 147,
+          "omitted_text_sha256": "c62b7548e0f815b3d1cfd3f0fe1829398038647ff515dd57e43d8fa96c5ea521"
+        },
+        {
+          "start_line": 161,
+          "end_line": 167,
+          "omitted_text_sha256": "cf6cc92cb3b1477e7f38f9ab4c8f10cbd1bc1c030937b72a1d97cd38b890a151"
+        },
+        {
+          "start_line": 191,
+          "end_line": 207,
+          "omitted_text_sha256": "57ca799f322b32f5bbd63fbe25cf8fa337920a55f7eb920da6d83592cec89dad"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "TY-04": {
+      "book": "TY",
+      "topic": "生克关系、六亲与力量层次",
+      "excerpts": [
+        {
+          "start_line": 421,
+          "end_line": 453,
+          "omitted_text_sha256": "66d47a43bb82de0b1993f5e9ff45fc191790ae72d83784f262cc4b3d878fb92a"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "TY-05": {
+      "book": "TY",
+      "topic": "作者四纲引化条件",
+      "excerpts": [
+        {
+          "start_line": 151,
+          "end_line": 159,
+          "omitted_text_sha256": "b008f985b3f857f9733d5e08bbbb5568ad5a0ead68a568d0a0f18db75faabf9b"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "TY-06": {
+      "book": "TY",
+      "topic": "神煞定位、常用范围与具体起例",
+      "excerpts": [
+        {
+          "start_line": 249,
+          "end_line": 323,
+          "omitted_text_sha256": "e5d9113f6f1b261cf116a8f04e78a9d9aa1247345203472825257f28267e2519"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "TY-07": {
+      "book": "TY",
+      "topic": "十二长生以日干为准的总论口径",
+      "excerpts": [
+        {
+          "start_line": 387,
+          "end_line": 411,
+          "omitted_text_sha256": "95829cd6e0403ad7b6ead9d8b2c793541875bf231c24ed27b9e08b9e96ff3060"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "TY-08": {
+      "book": "TY",
+      "topic": "刑冲害需比较气的强弱",
+      "excerpts": [
+        {
+          "start_line": 457,
+          "end_line": 465,
+          "omitted_text_sha256": "26c955e7e5eb1667d3cfb0e0844d30dad6a3b1d2ce5971b704aa82151b44b63d"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "TY-09": {
+      "book": "TY",
+      "topic": "八门、翻宫、阴神与其他补充信息",
+      "excerpts": [
+        {
+          "start_line": 471,
+          "end_line": 503,
+          "omitted_text_sha256": "22e1dde7d740c9ff8c0d276113db7e336dafdcfec1d3ac2c32d4873cf9b99034"
+        }
+      ],
+      "identity": "原书论法/总论；具体引文身份以所在段为准"
+    },
+    "TY-10": {
+      "book": "TY",
+      "topic": "水论：生死不以独象，神煞为添头",
+      "excerpts": [
+        {
+          "start_line": 4130,
+          "end_line": 4134,
+          "omitted_text_sha256": "7363447e825a9076a9bc57c24ab39ea410d56f6d02e5430563dd7a5eb6761e0d"
+        }
+      ],
+      "identity": "作者案例评议（水论）"
+    },
+    "TY-11": {
+      "book": "TY",
+      "topic": "水论兼对案例马星标注提出疑问",
+      "excerpts": [
+        {
+          "start_line": 4130,
+          "end_line": 4136,
+          "omitted_text_sha256": "07067780ef69e0b69209be1f20c36f5771e6735dd610d0fc495aae377641f8f0"
+        }
+      ],
+      "identity": "作者案例评议（水论）"
+    }
+  }
+}

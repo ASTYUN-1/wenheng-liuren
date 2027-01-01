@@ -1,0 +1,102 @@
+[
+  {
+    "path": "佚名/六壬神课金口诀古本--佚名.txt",
+    "sha256": "30d38a4f749e72975beb2df39e18cc405c5913dfa747a5a61327d67a1e0b6f62",
+    "changed": false
+  },
+  {
+    "path": "佚名/六壬苗公射覆鬼撮脚-utf8.txt",
+    "sha256": "fae8c3c2cfaed5c4b934441cddf94f99cc3a38e160f34b0db79da86e900948e7",
+    "changed": false
+  },
+  {
+    "path": "佚名/六壬论命秘要--佚名.txt",
+    "sha256": "7b368855159c0a6483c8c3d5efe99e783ab709b8bfe6980a3a446e83533af3aa",
+    "changed": false
+  },
+  {
+    "path": "佚名/六壬银河櫂-utf8.txt",
+    "sha256": "c1dc11be6370f3d622083c989b6d58567618e8606ef5a8b3fa48d54225e75cc4",
+    "changed": false
+  },
+  {
+    "path": "佚名/六壬集成五要权衡--佚名.txt",
+    "sha256": "e56b3cc15e909b8ecfbc3c6ccfd51865fb231e20e194df07e1363462e5b582b0",
+    "changed": false
+  },
+  {
+    "path": "佚名/壬归.txt",
+    "sha256": "8d73a7545db29361db47fc65887f8238a4634c4449f52028ee35cabc093d3335",
+    "changed": false
+  },
+  {
+    "path": "唐宋/六壬一字诀玉连环-宋-徐汶滨.txt",
+    "sha256": "bbd2191f3afd51192c6a0d72bbfd94afffa903ae3c08618a6a1c70a52d4314eb",
+    "changed": false
+  },
+  {
+    "path": "唐宋/六壬心镜-唐-徐道符.txt",
+    "sha256": "e3312f2d3910f14f809c8e364f7c38e96c2ca36557dd158a077a6052de06ec69",
+    "changed": false
+  },
+  {
+    "path": "唐宋/六壬神定经-宋-扬维德.txt",
+    "sha256": "551f26e18ad9e5dbfd5a7fe269dbc0296cf3c28544c5e1044cb2071e04146580",
+    "changed": false
+  },
+  {
+    "path": "唐宋/六壬管辂神书-三国-管辂.txt",
+    "sha256": "4f6e6309b0eae359a03214dd2b4ee9d60fc2bf7457216694bde8a9129f2419d3",
+    "changed": false
+  },
+  {
+    "path": "明代/六壬大全-明-郭载騋.txt",
+    "sha256": "500ef62bc62c09f92221f5f1b09daeb6dfe985af4750256c9e78f7c583def82d",
+    "changed": true
+  },
+  {
+    "path": "明代/六壬拃河棹-明-张松源.txt",
+    "sha256": "ef5b18b130b4ed008734243942534f40cfe33cb46c109eb476745d9ecf131b20",
+    "changed": false
+  },
+  {
+    "path": "明代/六壬指南-明-陈公献.txt",
+    "sha256": "3e1c574e010be9542c0065c2973feafccc846828270e997eb12c3da9e02aeec3",
+    "changed": false
+  },
+  {
+    "path": "明代/六壬翠雨歌-明-高大器.txt",
+    "sha256": "eb6f5a232225bc2d2999d2969618517ce1100b3bcfdb168ee8347b5ef31b8b97",
+    "changed": false
+  },
+  {
+    "path": "清代/六壬寻源-清-张纯照.txt",
+    "sha256": "ad2e4978741929dc3e51b487fb17a1195356cad8cbde982563b890fb75531de1",
+    "changed": false
+  },
+  {
+    "path": "清代/六壬直指御定-清-佚名.txt",
+    "sha256": "cd9de3ba4b6fbbca1af4ee19dc14d2f10c453e3a29bfe41c94a4ddf5068af8d8",
+    "changed": false
+  },
+  {
+    "path": "清代/六壬秘本-清-金正音.txt",
+    "sha256": "3d7f996bdbf5a3bfc7b7dd976113dfe293c8494a5f8d4b4688e081b0ffe93733",
+    "changed": false
+  },
+  {
+    "path": "清代/六壬粹言-清-刘赤江.txt",
+    "sha256": "af0b11cc713bf323d7534cce8fdde912d3f93ddb78531b47b1bcb7b136c063f1",
+    "changed": false
+  },
+  {
+    "path": "清代/六壬经纬-清-京江铁瓮子.txt",
+    "sha256": "70fc85f758488214d33a760027dd911394501c5e0c2dcfc386530ae2d3e92391",
+    "changed": false
+  },
+  {
+    "path": "清代/壬学琐记-清-程树勋.txt",
+    "sha256": "408d6f921d21473d35ebb89722adbd689d08a31f3b1df7ce1d63870e2dc7fed9",
+    "changed": true
+  }
+]

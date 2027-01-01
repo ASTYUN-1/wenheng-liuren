@@ -1,0 +1,14 @@
+{
+  "name": "wenheng-liuren",
+  "private": true,
+  "license": "MIT",
+  "description": "问衡六壬历史研判工作流，55 版和 63 版动态认知候选",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node examples/compare.mjs",
+    "test": "node --test v55/tools/tests/liuren-adjudication-contract.test.mjs v55/tools/tests/liuren-consistency-audit.test.mjs v55/tools/tests/liuren-analysis-route.test.mjs v55/tools/tests/liuren-node-runtime.test.mjs v63/tests/cognitive-runtime/runtime.test.mjs v63/tests/cognitive-runtime/context-budget.test.mjs v63/tests/liuren-cognitive-professional/professional.test.mjs"
+  }
+}
+

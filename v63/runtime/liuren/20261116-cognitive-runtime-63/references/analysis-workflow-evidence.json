@@ -1,0 +1,167 @@
+{
+  "schema": "liuren-bounded-source-review-v1",
+  "purpose": "北海综合断课流程研究，不激活专业规则",
+  "evidence": [
+    {
+      "id": "BH-FLOW-01",
+      "book": "TR",
+      "path": "书籍库/北海闲人/北海闲人，特训班讲义.txt",
+      "encoding": "gb18030",
+      "sha256": "4bc1a33167ba5b064890bfefa008b680568a79ca5db7c95d8bdca68b6f71ccc2",
+      "line_start": 8,
+      "line_end": 16,
+      "omitted_quote_sha256": "8e0c173f0f84d5b074d73079330e3cd78fb6def4770eb3c9e4d2137ef7584790",
+      "role": "北海原载讲解；其中转引、书例及自述保留来源身份，不作独立效果验证"
+    },
+    {
+      "id": "BH-FLOW-02",
+      "book": "TR",
+      "path": "书籍库/北海闲人/北海闲人，特训班讲义.txt",
+      "encoding": "gb18030",
+      "sha256": "4bc1a33167ba5b064890bfefa008b680568a79ca5db7c95d8bdca68b6f71ccc2",
+      "line_start": 34,
+      "line_end": 52,
+      "omitted_quote_sha256": "557b313871120b1951c9c8d6dec210dbf7fc1492dc9e7d8a761be4d7885a06b5",
+      "role": "北海原载讲解；其中转引、书例及自述保留来源身份，不作独立效果验证"
+    },
+    {
+      "id": "BH-FLOW-03",
+      "book": "TR",
+      "path": "书籍库/北海闲人/北海闲人，特训班讲义.txt",
+      "encoding": "gb18030",
+      "sha256": "4bc1a33167ba5b064890bfefa008b680568a79ca5db7c95d8bdca68b6f71ccc2",
+      "line_start": 103,
+      "line_end": 107,
+      "omitted_quote_sha256": "4c37c5a40272d22d04a50c984dcefe2b789190c062dc1577bb99fe7819809ed9",
+      "role": "北海原载讲解；其中转引、书例及自述保留来源身份，不作独立效果验证"
+    },
+    {
+      "id": "BH-FLOW-04",
+      "book": "KN",
+      "path": "书籍库/北海闲人/北海闲人 《大六门括囊赋》略疏.txt",
+      "encoding": "gb18030",
+      "sha256": "e8e595128985a30df7443a75de124729ea5b6f61559517605fd7c899fe3a2bd0",
+      "line_start": 19,
+      "line_end": 24,
+      "omitted_quote_sha256": "d21cd7bfee4d3bab1652428de1943e9320e35c7b580e89d8527912e210c118d8",
+      "role": "北海原载讲解；其中转引、书例及自述保留来源身份，不作独立效果验证"
+    },
+    {
+      "id": "BH-FLOW-05",
+      "book": "LF",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "line_start": 503,
+      "line_end": 535,
+      "omitted_quote_sha256": "83bb13bbf222c2d7764e7edfbfe3f08302e0ed7da65ff98ad16ac74063fea7fa",
+      "role": "北海原载讲解；其中转引、书例及自述保留来源身份，不作独立效果验证"
+    },
+    {
+      "id": "BH-FLOW-06",
+      "book": "LF",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "line_start": 537,
+      "line_end": 567,
+      "omitted_quote_sha256": "78981e64e1ddf80cc9668e69b36a69681dc35eba526f15fbd22bde5a4d9bc397",
+      "role": "北海原载讲解；其中转引、书例及自述保留来源身份，不作独立效果验证"
+    },
+    {
+      "id": "BH-FLOW-07",
+      "book": "LF",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "line_start": 613,
+      "line_end": 643,
+      "omitted_quote_sha256": "17f12a3cc5a9028032df09f3540caf42858298cb5e185890d0a8f616d6c470ac",
+      "role": "北海原载讲解；其中转引、书例及自述保留来源身份，不作独立效果验证"
+    },
+    {
+      "id": "BH-FLOW-08",
+      "book": "LF",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "line_start": 2139,
+      "line_end": 2151,
+      "omitted_quote_sha256": "d85b4076a4801d97b7970942435d183dbea394cfcdd08d1a556d0c2205e12c14",
+      "role": "北海原载讲解；其中转引、书例及自述保留来源身份，不作独立效果验证"
+    },
+    {
+      "id": "BH-FLOW-09",
+      "book": "LF",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "line_start": 3151,
+      "line_end": 3151,
+      "omitted_quote_sha256": "c7058a5f11fc685921cff8ac73df2b8b28316e725be5354e5730b0b0c66c2a6a",
+      "role": "北海原载讲解；其中转引、书例及自述保留来源身份，不作独立效果验证"
+    },
+    {
+      "id": "BH-FLOW-10",
+      "book": "LF",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "line_start": 1031,
+      "line_end": 1035,
+      "omitted_quote_sha256": "38c6eb18227492d420f8fede39cdeb4de70007b78b6d3e7ff9699e95e70d2d44",
+      "role": "北海原载讲解；其中转引、书例及自述保留来源身份，不作独立效果验证"
+    },
+    {
+      "id": "BH-FLOW-11",
+      "book": "LF",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "line_start": 983,
+      "line_end": 987,
+      "omitted_quote_sha256": "ee921c69385368dd87913603b5a76d0cd1f8edf3f762d3f706ba4114cb6e9d42",
+      "role": "北海原载讲解；其中转引、书例及自述保留来源身份，不作独立效果验证"
+    },
+    {
+      "id": "BH-FLOW-12",
+      "book": "BF",
+      "path": "书籍库/北海闲人/毕法赋全解-正式整理本.md",
+      "encoding": "utf-8",
+      "sha256": "bbf276518dedf76bf282129b9a6521a98d7b664b86d64ea28538e47a72211bd6",
+      "line_start": 3761,
+      "line_end": 3763,
+      "omitted_quote_sha256": "ae70a664486f0e996f6615eeff65a9981e68c312ee20cea16209db74bf0062b1",
+      "role": "北海原载讲解；其中转引、书例及自述保留来源身份，不作独立效果验证"
+    },
+    {
+      "id": "BH-FLOW-13",
+      "book": "BF",
+      "path": "书籍库/北海闲人/毕法赋全解-正式整理本.md",
+      "encoding": "utf-8",
+      "sha256": "bbf276518dedf76bf282129b9a6521a98d7b664b86d64ea28538e47a72211bd6",
+      "line_start": 4771,
+      "line_end": 4781,
+      "omitted_quote_sha256": "b059b845506bb6e115ca6fb0b5a5a45f0a0ac937aef3d52111db0cc60513d396",
+      "role": "北海原载讲解；其中转引、书例及自述保留来源身份，不作独立效果验证"
+    },
+    {
+      "id": "BH-FLOW-14",
+      "book": "BF",
+      "path": "书籍库/北海闲人/毕法赋全解-正式整理本.md",
+      "encoding": "utf-8",
+      "sha256": "bbf276518dedf76bf282129b9a6521a98d7b664b86d64ea28538e47a72211bd6",
+      "line_start": 4794,
+      "line_end": 4832,
+      "omitted_quote_sha256": "492a6c90dac5976ec7de1f45f66cc4793f6b8c9a11972a7a20ebeb36a8366db9",
+      "role": "北海原载讲解；其中转引、书例及自述保留来源身份，不作独立效果验证"
+    }
+  ],
+  "limitations": [
+    "仅这些范围实际回源，未宣称全书精读",
+    "七步操作顺序为本轮归纳，三步总流程为原文明示",
+    "原载经验、百分比和案例反馈未经本轮独立验证",
+    "本地45版毕法采用边界与北海全部立场分开"
+  ],
+  "active_rules_changed": false
+}

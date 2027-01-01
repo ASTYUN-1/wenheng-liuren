@@ -1,0 +1,351 @@
+{
+  "line_numbering": "decode utf-8-sig, split LF, rstrip CR; matches rg",
+  "books": {
+    "TY": {
+      "path": "书籍库/现代著作/献给六壬天一群的六壬笔记-2023年.txt",
+      "sha256": "ad936a9da5bd32a803e911b341c1c350ead8ac7f0be2eaa28a3f45722541dc4d",
+      "identity": "喜爱六壬的水；须区分作者总论、水论、引用古案及群友作答"
+    },
+    "RG": {
+      "path": "书籍库/经典古籍/佚名/壬归.txt",
+      "sha256": "8d73a7545db29361db47fc65887f8238a4634c4449f52028ee35cabc093d3335",
+      "identity": "原书论法及古案"
+    },
+    "JH": {
+      "path": "书籍库/经典古籍/明代/六壬拃河棹-明-张松源.txt",
+      "sha256": "ef5b18b130b4ed008734243942534f40cfe33cb46c109eb476745d9ecf131b20",
+      "identity": "八煞九宝的具体文献口径；本地文字存在异文/OCR疑点，不全盘移植该书体系"
+    },
+    "LS": {
+      "path": "书籍库/神煞资料/六壬神煞.txt",
+      "sha256": "a15b0ac182e060fe66ba42a8b2dc6fb968b5daa444162fc7f31cbacdae4624f3",
+      "identity": "补充起法资料；所载强语不直接作无条件结论"
+    },
+    "ZJ": {
+      "path": "书籍库/神煞资料/注解大六壬指南.txt",
+      "sha256": "fc9e09a113f6c142fa2ebf531f937f77dbeee5503898222d8c0ca4c60d2fce8c",
+      "identity": "注解文本；注意图表列头及正文基准"
+    },
+    "QZ": {
+      "path": "书籍库/神煞资料/413711725175564精校大六壬指南(珍藏全本).txt",
+      "sha256": "16b5c104551cb118aebe2651e4d1fdfb88945f464d3db933a6a21145e8f181bc",
+      "identity": "本地整理本；与ZJ重复内容不计独立验证"
+    },
+    "DQ": {
+      "path": "书籍库/现代著作/六壬大全（简体版）.txt",
+      "sha256": "cd6ca97192696f2800c2b4edd6f2f334a111e8a842db862c7f566f25866014fe",
+      "identity": "本地简体整理本；保留同名异法"
+    },
+    "HX": {
+      "path": "书籍库/现代著作/当代壬占汇选第五版.md",
+      "sha256": "dbc35765d7e92fc92b94febcffda00dfb563b99cea93fe851b2ea936b6b7da2e",
+      "identity": "群断中的单条措辞；仅证明出现过月破碎一词，不证明起法或断语正确"
+    }
+  },
+  "cards": {
+    "SF-01": {
+      "book": "TY",
+      "topic": "神煞是象的补充，作者清单可继续扩充",
+      "excerpts": [
+        {
+          "start_line": 249,
+          "end_line": 257,
+          "omitted_text_sha256": "2dad50cd93e16c71a4af5c7ffc98c049fdf8f088bbe62d6f56d206a55097d743"
+        }
+      ]
+    },
+    "SF-02": {
+      "book": "TY",
+      "topic": "太岁、病符、丧吊与孤寡",
+      "excerpts": [
+        {
+          "start_line": 259,
+          "end_line": 277,
+          "omitted_text_sha256": "613df160b6746466e84814cb6532ffdf1929d5fda09fcad582fb4d3b5b6fbf91"
+        }
+      ]
+    },
+    "SF-03": {
+      "book": "TY",
+      "topic": "生死气、医神及旬甲丁庚癸",
+      "excerpts": [
+        {
+          "start_line": 279,
+          "end_line": 305,
+          "omitted_text_sha256": "902f96c2daecdac4a7c9edf01554f0b1c118856a2af2b99b8be64baf18946a46"
+        }
+      ]
+    },
+    "SF-04": {
+      "book": "TY",
+      "topic": "德刃桃花禄马；驿马文字存在起法疑点",
+      "excerpts": [
+        {
+          "start_line": 307,
+          "end_line": 323,
+          "omitted_text_sha256": "50b825115405988bf7613b0ff88e1856e0985286cb674a05c74c997bf3147a9a"
+        }
+      ]
+    },
+    "SF-05": {
+      "book": "TY",
+      "topic": "水论：生死神煞为添头，独象难论；核马名",
+      "excerpts": [
+        {
+          "start_line": 4130,
+          "end_line": 4136,
+          "omitted_text_sha256": "07067780ef69e0b69209be1f20c36f5771e6735dd610d0fc495aae377641f8f0"
+        },
+        {
+          "start_line": 4264,
+          "end_line": 4267,
+          "omitted_text_sha256": "1d782ce1ab2b79201a59eb2a11b41a06233c9de2bf4ca25c126074a2097a44de"
+        }
+      ]
+    },
+    "SF-06": {
+      "book": "RG",
+      "topic": "八杀的德合鬼墓破害刑冲及制化",
+      "excerpts": [
+        {
+          "start_line": 254,
+          "end_line": 265,
+          "omitted_text_sha256": "d31117c0299dd97a66c5cb4dc448f15edcfb2dc970ac7a69938bb1b352c03e7b"
+        }
+      ]
+    },
+    "SF-07": {
+      "book": "RG",
+      "topic": "神将权力、类神气地、诸煞随众象用",
+      "excerpts": [
+        {
+          "start_line": 445,
+          "end_line": 459,
+          "omitted_text_sha256": "267a4f80b30625d1e386fab3423de36c802512dfdcdadb4ffc9204729f4aa07f"
+        }
+      ]
+    },
+    "SF-08": {
+      "book": "JH",
+      "topic": "八煞九宝总论及神将、阴神、旺衰",
+      "excerpts": [
+        {
+          "start_line": 216,
+          "end_line": 219,
+          "omitted_text_sha256": "e977c3c1aba64372608100b16c2625627e2d8e6ba1b0d95e338492cfe716b11d"
+        },
+        {
+          "start_line": 265,
+          "end_line": 271,
+          "omitted_text_sha256": "6dde5d9cbebf614d702ed8cbe58a48de4c9ac8384ef3d75ba91cae8951204a3c"
+        },
+        {
+          "start_line": 334,
+          "end_line": 337,
+          "omitted_text_sha256": "d059a0577d0c457c468640378c8f33c8de6e88c658f9a4967a2ac52262b75b5f"
+        }
+      ]
+    },
+    "SF-09": {
+      "book": "JH",
+      "topic": "德合奇仪禄马的分项与异文",
+      "excerpts": [
+        {
+          "start_line": 226,
+          "end_line": 264,
+          "omitted_text_sha256": "327cff4c9d18bcfbcf5dd5f0d3334ff10de186ea1aeb8e78b8f5c34ec8642034"
+        }
+      ]
+    },
+    "SF-10": {
+      "book": "JH",
+      "topic": "刑冲破害墓鬼与败脱绝死",
+      "excerpts": [
+        {
+          "start_line": 272,
+          "end_line": 307,
+          "omitted_text_sha256": "0731114f7e110027aa3525a0e1879f6bd468a587865d70414fc11d47a9bf63ee"
+        }
+      ]
+    },
+    "SF-11": {
+      "book": "LS",
+      "topic": "岁煞、天喜、孤寡、丧车",
+      "excerpts": [
+        {
+          "start_line": 6,
+          "end_line": 22,
+          "omitted_text_sha256": "d06d0b85a696161fa0f548d382057d04c8260df2340483e3ceb8139dcb57c279"
+        }
+      ]
+    },
+    "SF-12": {
+      "book": "LS",
+      "topic": "月破、成神、天马、血支血忌及医神异法",
+      "excerpts": [
+        {
+          "start_line": 24,
+          "end_line": 43,
+          "omitted_text_sha256": "449063156a5201b3fca19bef5f409437922f9f34fac6722d3ac164d515034a37"
+        }
+      ]
+    },
+    "SF-13": {
+      "book": "LS",
+      "topic": "旬奇旬仪丁马闭口及干德",
+      "excerpts": [
+        {
+          "start_line": 45,
+          "end_line": 52,
+          "omitted_text_sha256": "824b14e3a1aa547fd8dceb52166244ff93ca77ecca065565288ce7de0690b76a"
+        }
+      ]
+    },
+    "SF-14": {
+      "book": "LS",
+      "topic": "日马明确映射及多基准；破碎和桃花",
+      "excerpts": [
+        {
+          "start_line": 55,
+          "end_line": 62,
+          "omitted_text_sha256": "428b08c15ea6e333fc9efeca77c4b36b60787065ab93881df894ba2ad8d0ee98"
+        }
+      ]
+    },
+    "SF-15": {
+      "book": "DQ",
+      "topic": "岁支死符小耗的歌诀",
+      "excerpts": [
+        {
+          "start_line": 50,
+          "end_line": 57,
+          "omitted_text_sha256": "476d995bd9a5a3db95e633a91d50350008a565fa5db49edafdb0d6c15eff225c"
+        }
+      ]
+    },
+    "SF-16": {
+      "book": "QZ",
+      "topic": "年干死符、日干文星及进退神表",
+      "excerpts": [
+        {
+          "start_line": 2127,
+          "end_line": 2150,
+          "omitted_text_sha256": "ff690cc5360830f632d83cb10ca35d2c5c3179fd6c5390c0fdfba1842bdd2ed5"
+        },
+        {
+          "start_line": 2217,
+          "end_line": 2219,
+          "omitted_text_sha256": "daecc3d7d30712aaaff4a007396b6d95824e799eb3950de2fd8937b338a4948f"
+        },
+        {
+          "start_line": 2589,
+          "end_line": 2594,
+          "omitted_text_sha256": "582e22897f3f2a434ec92d3ceb88658a179b47cd4a59fd89bf757aad16a4b365"
+        }
+      ]
+    },
+    "SF-17": {
+      "book": "ZJ",
+      "topic": "支德的日支列头、同名病符及血光的正起逆行",
+      "excerpts": [
+        {
+          "start_line": 2678,
+          "end_line": 2687,
+          "omitted_text_sha256": "18f82b0be121d4cd16a1cb5dce54c339ed382902d83c0b3c06eb3dcb9e0b7681"
+        },
+        {
+          "start_line": 2855,
+          "end_line": 2867,
+          "omitted_text_sha256": "dafd76f8dc58a392605c90b4d52e8f40d5eeb8c2540be019df5825815012bc1f"
+        }
+      ]
+    },
+    "SF-18": {
+      "book": "DQ",
+      "topic": "帘幕的昼夜身份、位置、朱雀与空墓喜畏",
+      "excerpts": [
+        {
+          "start_line": 6177,
+          "end_line": 6189,
+          "omitted_text_sha256": "459a8d08a5a318fff09dddc01c5a318fe7a4b863c4fea15b3bd36360b2895010"
+        }
+      ]
+    },
+    "SF-19": {
+      "book": "RG",
+      "topic": "天喜忌空墓、出行神煞须附吉乘旺无伤",
+      "excerpts": [
+        {
+          "start_line": 525,
+          "end_line": 525,
+          "omitted_text_sha256": "c61f94ee80f964fed13761a1e9f6e4fc4f70e14a68067cda160cd690a494e080"
+        },
+        {
+          "start_line": 803,
+          "end_line": 803,
+          "omitted_text_sha256": "e0a3ce5370019d38d371bde3787beba4f5fc6788b0713950d7c64f037fe394a2"
+        }
+      ]
+    },
+    "SF-20": {
+      "book": "RG",
+      "topic": "月小耗天鼠的个案明确起法",
+      "excerpts": [
+        {
+          "start_line": 963,
+          "end_line": 963,
+          "omitted_text_sha256": "1e76577f8ecfa11869a9fffcc0b07cbe5e2b42595a427bcb0bca2efc8dba44e5"
+        }
+      ]
+    },
+    "SF-21": {
+      "book": "HX",
+      "topic": "月破碎名称出现；没有完整定义",
+      "excerpts": [
+        {
+          "start_line": 12290,
+          "end_line": 12296,
+          "omitted_text_sha256": "4289479d95aaddffb52addc380577da3dd047eecd387073b155359a9d0a418af"
+        }
+      ]
+    },
+    "SF-22": {
+      "book": "TY",
+      "topic": "三奇课未必吉的作者口径",
+      "excerpts": [
+        {
+          "start_line": 611,
+          "end_line": 613,
+          "omitted_text_sha256": "0be63fb54c77275b741243e5ec8b4f330e7f8240daf33bae8839e6d2a0680696"
+        }
+      ]
+    },
+    "SF-23": {
+      "book": "RG",
+      "topic": "出行鬼乘神煞细分阻碍，旺相子孙得力可制鬼",
+      "excerpts": [
+        {
+          "start_line": 761,
+          "end_line": 763,
+          "omitted_text_sha256": "b0e235557df47b09a2e2463fa3be99b410ec7ebcd6ca4ba240be8649c4bf0bbb"
+        }
+      ]
+    },
+    "SF-24": {
+      "book": "DQ",
+      "topic": "旬奇的六旬明确映射，与单奇/联珠/遁奇区分",
+      "excerpts": [
+        {
+          "start_line": 3843,
+          "end_line": 3847,
+          "omitted_text_sha256": "955a04fd522877b3aa8cb6ed4914cffab4151976b445696041e9831fe85decb4"
+        },
+        {
+          "start_line": 3868,
+          "end_line": 3868,
+          "omitted_text_sha256": "425d17a6bf97a222961c8955248c9c079a4a3635972a0e9b978568702853e871"
+        }
+      ]
+    }
+  }
+}

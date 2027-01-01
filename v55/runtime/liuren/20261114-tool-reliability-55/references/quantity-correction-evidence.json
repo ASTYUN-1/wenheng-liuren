@@ -1,0 +1,76 @@
+{
+  "schema": "liuren-quantity-correction-evidence-v1",
+  "scope": "原文、书例与其他作者分开；不是独立预测验证",
+  "evidence": [
+    {
+      "id": "QC-01",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "line_start": 3317,
+      "line_end": 3335,
+      "omitted_quote_sha256": "e9564208fe35d64c4fa39df2b2a1b4784e55d319d905a999102834f9a45fbf71",
+      "role": "北海著作所引古籍数法及其解释；原段财占，迁移另标"
+    },
+    {
+      "id": "QC-02",
+      "path": "书籍库/北海闲人/北海闲人-大六门64课经精讲解注.txt",
+      "encoding": "gb18030",
+      "sha256": "22f2fb47cc2650dae0d369342e73941fdcc744b0807290ae4bafe8543cc70cdf",
+      "line_start": 4057,
+      "line_end": 4084,
+      "omitted_quote_sha256": "f4954110d5bf97e34de9159f1e991303cd58bc7f4342d30abb1de38da03d4e12",
+      "role": "课经原文、歌诀与北海解注逐段分别识别；加乘等有分支，非统一公式"
+    },
+    {
+      "id": "QC-03",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "line_start": 6671,
+      "line_end": 6675,
+      "omitted_quote_sha256": "70582453e2206680a3049704b6af365525aadc01544b28469a562b0b5892104b",
+      "role": "北海转引邵彦和旧终生例；仅取数层参考，不恢复出生运限；35半数原载17保留算术取整缺口"
+    },
+    {
+      "id": "QC-04",
+      "path": "书籍库/北海闲人/六壬金针_修正版.md",
+      "encoding": "utf-8-sig",
+      "sha256": "8b6fd57f39d24c3b99bb86660363a8870c75bcb3dbe5cc292ffd7c76713db168",
+      "line_start": 703,
+      "line_end": 723,
+      "omitted_quote_sha256": "caee870f31972d60011b0dc0289a1eea2e435a9326aa84eab1646a2a8b240e33",
+      "role": "北海原载书例断语，巳双与旺相量级依据分开；非独立反馈验证"
+    },
+    {
+      "id": "QC-05",
+      "path": "书籍库/现代著作/献给六壬天一群的六壬笔记-2023年.txt",
+      "encoding": "utf-8-sig",
+      "sha256": "ad936a9da5bd32a803e911b341c1c350ead8ac7f0be2eaa28a3f45722541dc4d",
+      "line_start": 2540,
+      "line_end": 2560,
+      "omitted_quote_sha256": "af9033cf2d7ab9cb9bec13f28cbbefd288a798934f6f9683de03d0d62505d62b",
+      "role": "笔记所载水的断语及反馈，非北海本人方法"
+    },
+    {
+      "id": "QC-06",
+      "path": "书籍库/现代著作/献给六壬天一群的六壬笔记-2023年.txt",
+      "encoding": "utf-8-sig",
+      "sha256": "ad936a9da5bd32a803e911b341c1c350ead8ac7f0be2eaa28a3f45722541dc4d",
+      "line_start": 4220,
+      "line_end": 4247,
+      "omitted_quote_sha256": "2fbd5c17ab450ca2d94510827129550b28c4dd0dcfdd61b7b1d6b86a298f7a2b",
+      "role": "笔记所引古例与水论，非北海本人方法"
+    },
+    {
+      "id": "QC-07",
+      "path": "书籍库/现代著作/献给六壬天一群的六壬笔记-2023年.txt",
+      "encoding": "utf-8-sig",
+      "sha256": "ad936a9da5bd32a803e911b341c1c350ead8ac7f0be2eaa28a3f45722541dc4d",
+      "line_start": 1047,
+      "line_end": 1071,
+      "omitted_quote_sha256": "5e5ef17db1876722c506873e850451ac8ea84a6d0ffbe9c716cb8a351e7d9e8a",
+      "role": "笔记所载胜晏理断语及反馈；折半与436拼位步骤未完整说明，不激活通法"
+    }
+  ]
+}

@@ -1,0 +1,3149 @@
+{
+  "schema": "liuren-registered-books-v2",
+  "version": "20261112-seven-book-search-01",
+  "books": [
+    {
+      "id": "RG",
+      "title": "壬归",
+      "aliases": [
+        "壬归",
+        "任规"
+      ],
+      "path": "书籍库/经典古籍/佚名/壬归.txt",
+      "encoding": "utf-8-sig",
+      "sha256": "8d73a7545db29361db47fc65887f8238a4634c4449f52028ee35cabc093d3335",
+      "line_count": 971,
+      "source_identity": "《壬归》本地文本；作者身份以原载为准；原书论法、书例分别识别。",
+      "headings": [
+        {
+          "line": 1,
+          "level": 1,
+          "title": "卷之一 提纲例约",
+          "anchor": "卷之一 提纲例约",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 6,
+          "level": 2,
+          "title": "观四课之加临第一",
+          "anchor": "观四课之加临第一",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 90,
+          "level": 2,
+          "title": "察用神之生克第二",
+          "anchor": "察用神之生克第二",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 156,
+          "level": 2,
+          "title": "明三传始终第三",
+          "anchor": "明三传始终第三",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 244,
+          "level": 2,
+          "title": "定贵神吉凶第四",
+          "anchor": "定贵神吉凶第四",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 254,
+          "level": 2,
+          "title": "判八杀吉凶第五",
+          "anchor": "判八杀吉凶第五",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 272,
+          "level": 1,
+          "title": "卷之二 壬占易简例约",
+          "anchor": "卷之二 壬占易简例约",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 275,
+          "level": 2,
+          "title": "理气象类说第一",
+          "anchor": "理气象类说第一",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 279,
+          "level": 2,
+          "title": "占例第二",
+          "anchor": "占例第二",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 281,
+          "level": 3,
+          "title": "占例一：求财",
+          "anchor": "占例一：求财",
+          "kind": "original-treatise-with-examples"
+        },
+        {
+          "line": 365,
+          "level": 3,
+          "title": "占例二：琐占约云",
+          "anchor": "占例二：琐占约云",
+          "kind": "original-treatise-with-examples"
+        },
+        {
+          "line": 391,
+          "level": 3,
+          "title": "占例三：扣门占",
+          "anchor": "占例三：扣门占",
+          "kind": "original-treatise-with-examples"
+        },
+        {
+          "line": 400,
+          "level": 1,
+          "title": "卷之三 谋望门",
+          "anchor": "卷之三 谋望门",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 402,
+          "level": 2,
+          "title": "干贵求财第一",
+          "anchor": "干贵求财第一",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 407,
+          "level": 2,
+          "title": "成象第二",
+          "anchor": "成象第二",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 417,
+          "level": 2,
+          "title": "通象第三",
+          "anchor": "通象第三",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 441,
+          "level": 2,
+          "title": "推类第四",
+          "anchor": "推类第四",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 449,
+          "level": 2,
+          "title": "引伸第五",
+          "anchor": "引伸第五",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 470,
+          "level": 1,
+          "title": "卷之四 婚姻门",
+          "anchor": "卷之四 婚姻门",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 472,
+          "level": 2,
+          "title": "例约第一",
+          "anchor": "例约第一",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 475,
+          "level": 2,
+          "title": "干支正象第二",
+          "anchor": "干支正象第二",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 493,
+          "level": 2,
+          "title": "用传变象第三",
+          "anchor": "用传变象第三",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 503,
+          "level": 2,
+          "title": "类神定象第四",
+          "anchor": "类神定象第四",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 535,
+          "level": 2,
+          "title": "品貌根源第五",
+          "anchor": "品貌根源第五",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 545,
+          "level": 2,
+          "title": "命年关系第六",
+          "anchor": "命年关系第六",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 551,
+          "level": 2,
+          "title": "成改迟速始终琐象第七",
+          "anchor": "成改迟速始终琐象第七",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 573,
+          "level": 2,
+          "title": "古今占验第八",
+          "anchor": "古今占验第八",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 577,
+          "level": 3,
+          "title": "占验一、",
+          "anchor": "占验一、",
+          "kind": "book-example"
+        },
+        {
+          "line": 595,
+          "level": 3,
+          "title": "占验二、",
+          "anchor": "占验二、",
+          "kind": "book-example"
+        },
+        {
+          "line": 611,
+          "level": 3,
+          "title": "占验三、",
+          "anchor": "占验三、",
+          "kind": "book-example"
+        },
+        {
+          "line": 625,
+          "level": 3,
+          "title": "占验四、",
+          "anchor": "占验四、",
+          "kind": "book-example"
+        },
+        {
+          "line": 639,
+          "level": 3,
+          "title": "占验五、",
+          "anchor": "占验五、",
+          "kind": "book-example"
+        },
+        {
+          "line": 655,
+          "level": 1,
+          "title": "卷之五 农事门",
+          "anchor": "卷之五 农事门",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 657,
+          "level": 2,
+          "title": "农桑例约第一",
+          "anchor": "农桑例约第一",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 660,
+          "level": 2,
+          "title": "农桑定象第二",
+          "anchor": "农桑定象第二",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 668,
+          "level": 2,
+          "title": "类神定象第三",
+          "anchor": "类神定象第三",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 686,
+          "level": 2,
+          "title": "象类约略第四",
+          "anchor": "象类约略第四",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 700,
+          "level": 2,
+          "title": "蚕桑象类第五",
+          "anchor": "蚕桑象类第五",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 728,
+          "level": 2,
+          "title": "加临定象第六",
+          "anchor": "加临定象第六",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 736,
+          "level": 2,
+          "title": "吉凶琐象第七",
+          "anchor": "吉凶琐象第七",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 752,
+          "level": 1,
+          "title": "卷之六 出行门",
+          "anchor": "卷之六 出行门",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 754,
+          "level": 2,
+          "title": "十三占例约第一",
+          "anchor": "十三占例约第一",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 757,
+          "level": 2,
+          "title": "类象第二",
+          "anchor": "类象第二",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 775,
+          "level": 2,
+          "title": "占法动静第三",
+          "anchor": "占法动静第三",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 789,
+          "level": 2,
+          "title": "迟速占法第四",
+          "anchor": "迟速占法第四",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 799,
+          "level": 2,
+          "title": "吉凶占法第五",
+          "anchor": "吉凶占法第五",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 811,
+          "level": 2,
+          "title": "水陆占法第六",
+          "anchor": "水陆占法第六",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 827,
+          "level": 2,
+          "title": "阴晴风雨占法第七",
+          "anchor": "阴晴风雨占法第七",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 837,
+          "level": 2,
+          "title": "伴侣占法第八",
+          "anchor": "伴侣占法第八",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 845,
+          "level": 2,
+          "title": "赀本行李占法第九",
+          "anchor": "赀本行李占法第九",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 855,
+          "level": 2,
+          "title": "投宿占法第十",
+          "anchor": "投宿占法第十",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 865,
+          "level": 2,
+          "title": "启行占法第十一",
+          "anchor": "启行占法第十一",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 885,
+          "level": 2,
+          "title": "见闻有疑占法第十二",
+          "anchor": "见闻有疑占法第十二",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 905,
+          "level": 2,
+          "title": "期会良法第十三",
+          "anchor": "期会良法第十三",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 915,
+          "level": 2,
+          "title": "家内吉凶占法第十四",
+          "anchor": "家内吉凶占法第十四",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 925,
+          "level": 1,
+          "title": "卷之七 三才门",
+          "anchor": "卷之七 三才门",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 927,
+          "level": 2,
+          "title": "三才易简例约第一",
+          "anchor": "三才易简例约第一",
+          "kind": "original-treatise"
+        },
+        {
+          "line": 939,
+          "level": 2,
+          "title": "类神三传变通法引证第二",
+          "anchor": "类神三传变通法引证第二",
+          "kind": "original-treatise"
+        }
+      ],
+      "checked_locators": [
+        {
+          "id": "E08",
+          "start": 106,
+          "end": 128,
+          "topic": "作用对象、五气、所临之地与鬼受制",
+          "source_identity": "《壬归》本地文本，作者依目录为佚名",
+          "quote_sha256": "989b716b0965a4babae23da370a5eef9758946a9d936caa521ef02308e42e7e0",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E09",
+          "start": 138,
+          "end": 146,
+          "topic": "神将关系、夹克夹生与末制凶用",
+          "source_identity": "《壬归》本地文本",
+          "quote_sha256": "7f1fef7624105a4dd6b8e24c8afa60aea72c351a947cd97f89bcf1318876ec12",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E10",
+          "start": 218,
+          "end": 230,
+          "topic": "墓冲、三传始终与制救",
+          "source_identity": "《壬归》本地文本",
+          "quote_sha256": "817070603cec8f36c7ce58c99a59a54ff7af5d531fb0e8550f10c873662c785c",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E11",
+          "start": 277,
+          "end": 277,
+          "topic": "天五气、地十二气及身类参照",
+          "source_identity": "《壬归》本地文本",
+          "quote_sha256": "3c8425534d6b9e6735f118ec4b12ef22ebe03906c60a8ff22554e739963a14e3",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E12",
+          "start": 285,
+          "end": 295,
+          "topic": "类将类神、内外战、十二气、阴神",
+          "source_identity": "《壬归》求财章",
+          "quote_sha256": "23deda46e297dc81c37e08ecc53cf81ad93987780e695c8863106b7a2e387c2a",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E13",
+          "start": 299,
+          "end": 323,
+          "topic": "身财比较、身强定义、取与受伤",
+          "source_identity": "《壬归》求财章",
+          "quote_sha256": "38211ddc7e1c4ef01d5b4aec274ddbd3e42baea0063e77a00edddf6bb8e27acf",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E14",
+          "start": 405,
+          "end": 413,
+          "topic": "彼我、生助者自身受制",
+          "source_identity": "《壬归》干人章",
+          "quote_sha256": "605b3410334b2df4a64c903eea38a6e5b1331cc3223adb212ea5f8e2f17f82a7",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E15",
+          "start": 759,
+          "end": 765,
+          "topic": "制鬼须有力、旺鬼禁日及仕宦例外",
+          "source_identity": "《壬归》出行章",
+          "quote_sha256": "c2c4bec278a80299d86a8f155cea6c1365194acf332438700ac1c9de8a5da58c",
+          "review_scope": "existing-selected-passage-only"
+        }
+      ],
+      "limitations": [
+        "标题锚点及连续覆盖经过机械校验，不能代替逐条语义审读。",
+        "原书中的出生推命或运限引文不作为活动占事规则；不能删改原文来制造一致。"
+      ]
+    },
+    {
+      "id": "LF",
+      "title": "大六壬理法易简（文件名：理法简易）",
+      "aliases": [
+        "理法简易",
+        "理法易简",
+        "北海闲人",
+        "北海仙人"
+      ],
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8-sig",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "line_count": 6931,
+      "source_identity": "北海闲人《大六壬理法易简》本地文本；原书引文与北海解说交错，需逐段辨别。",
+      "headings": [
+        {
+          "line": 1,
+          "level": 1,
+          "title": "L1",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 5,
+          "level": 2,
+          "title": "L5",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 21,
+          "level": 1,
+          "title": "L21",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 23,
+          "level": 2,
+          "title": "L23",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 83,
+          "level": 2,
+          "title": "L83",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 357,
+          "level": 2,
+          "title": "L357",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 381,
+          "level": 2,
+          "title": "L381",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 475,
+          "level": 1,
+          "title": "L475",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 477,
+          "level": 2,
+          "title": "L477",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 537,
+          "level": 2,
+          "title": "L537",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 1045,
+          "level": 1,
+          "title": "L1045",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 1047,
+          "level": 2,
+          "title": "L1047",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 1261,
+          "level": 2,
+          "title": "L1261",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 1381,
+          "level": 2,
+          "title": "L1381",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 1439,
+          "level": 2,
+          "title": "L1439",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 1763,
+          "level": 2,
+          "title": "L1763",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 1847,
+          "level": 2,
+          "title": "L1847",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 1923,
+          "level": 2,
+          "title": "L1923",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 2125,
+          "level": 1,
+          "title": "L2125",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 2127,
+          "level": 2,
+          "title": "L2127",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 2583,
+          "level": 1,
+          "title": "L2583",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 2585,
+          "level": 2,
+          "title": "L2585",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 2627,
+          "level": 2,
+          "title": "L2627",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 2703,
+          "level": 2,
+          "title": "L2703",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 2759,
+          "level": 2,
+          "title": "L2759",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 2801,
+          "level": 2,
+          "title": "L2801",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 2887,
+          "level": 2,
+          "title": "L2887",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 2955,
+          "level": 2,
+          "title": "L2955",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 3033,
+          "level": 2,
+          "title": "L3033",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 3093,
+          "level": 2,
+          "title": "L3093",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 3143,
+          "level": 1,
+          "title": "L3143",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 3161,
+          "level": 2,
+          "title": "L3161",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 3579,
+          "level": 2,
+          "title": "L3579",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 3601,
+          "level": 2,
+          "title": "L3601",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 3649,
+          "level": 3,
+          "title": "L3649",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 3671,
+          "level": 3,
+          "title": "L3671",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 3707,
+          "level": 3,
+          "title": "L3707",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 3783,
+          "level": 3,
+          "title": "L3783",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 3807,
+          "level": 3,
+          "title": "L3807",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 3979,
+          "level": 2,
+          "title": "L3979",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 3981,
+          "level": 3,
+          "title": "L3981",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4003,
+          "level": 3,
+          "title": "L4003",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4053,
+          "level": 3,
+          "title": "L4053",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4111,
+          "level": 3,
+          "title": "L4111",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4189,
+          "level": 3,
+          "title": "L4189",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4255,
+          "level": 3,
+          "title": "L4255",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4271,
+          "level": 3,
+          "title": "L4271",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4329,
+          "level": 3,
+          "title": "L4329",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4537,
+          "level": 2,
+          "title": "L4537",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4539,
+          "level": 3,
+          "title": "L4539",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4677,
+          "level": 3,
+          "title": "L4677",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4723,
+          "level": 3,
+          "title": "L4723",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4739,
+          "level": 3,
+          "title": "L4739",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4773,
+          "level": 2,
+          "title": "L4773",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4873,
+          "level": 3,
+          "title": "L4873",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4889,
+          "level": 3,
+          "title": "L4889",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4961,
+          "level": 3,
+          "title": "L4961",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 4997,
+          "level": 3,
+          "title": "L4997",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5019,
+          "level": 3,
+          "title": "L5019",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5041,
+          "level": 3,
+          "title": "L5041",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5075,
+          "level": 3,
+          "title": "L5075",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5087,
+          "level": 3,
+          "title": "L5087",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5101,
+          "level": 3,
+          "title": "L5101",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5121,
+          "level": 3,
+          "title": "L5121",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5139,
+          "level": 3,
+          "title": "L5139",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5227,
+          "level": 3,
+          "title": "L5227",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5265,
+          "level": 1,
+          "title": "L5265",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5269,
+          "level": 2,
+          "title": "L5269",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5313,
+          "level": 2,
+          "title": "L5313",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5467,
+          "level": 2,
+          "title": "L5467",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5611,
+          "level": 2,
+          "title": "L5611",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5695,
+          "level": 2,
+          "title": "L5695",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5713,
+          "level": 2,
+          "title": "L5713",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5721,
+          "level": 2,
+          "title": "L5721",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5775,
+          "level": 2,
+          "title": "L5775",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 5801,
+          "level": 2,
+          "title": "L5801",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 6167,
+          "level": 2,
+          "title": "L6167",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 6287,
+          "level": 2,
+          "title": "L6287",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 6395,
+          "level": 2,
+          "title": "L6395",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 6447,
+          "level": 2,
+          "title": "L6447",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 6599,
+          "level": 2,
+          "title": "L6599",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 6685,
+          "level": 2,
+          "title": "L6685",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 6755,
+          "level": 2,
+          "title": "L6755",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 6789,
+          "level": 2,
+          "title": "L6789",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        },
+        {
+          "line": 6893,
+          "level": 2,
+          "title": "L6893",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "commentary-with-quotations"
+        }
+      ],
+      "checked_locators": [
+        {
+          "id": "E01",
+          "start": 2125,
+          "end": 2150,
+          "topic": "察天、察地、看人",
+          "source_identity": "北海《理法简易》正文，内引《壬归》另辨",
+          "quote_sha256": "52316d7792f425c96e9a1b1a0d7ca05d96d4c6360336cb2fc59e76ac658e95eb",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E02",
+          "start": 705,
+          "end": 718,
+          "topic": "关系、十二长生及参照对象",
+          "source_identity": "北海《理法简易》正文",
+          "quote_sha256": "e2bcec07983a250c0d3c8bf19584abc2a5604b75aafcc9385da4916b3ac5d9ca",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E03",
+          "start": 779,
+          "end": 820,
+          "topic": "空、墓、合、生扶与贪生贪合",
+          "source_identity": "北海《理法简易》正文",
+          "quote_sha256": "c4db2b07717551a870a6ddc09e2dc94d911b8d49a75d5a6cf40f0ce3a0754dea",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E04",
+          "start": 821,
+          "end": 850,
+          "topic": "衰旺、生克并存、刑冲与令星",
+          "source_identity": "北海《理法简易》正文",
+          "quote_sha256": "7ad1655ad44ad4b768616535be83219a2cb5db8644b872480362571fd0b9f72d",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E05",
+          "start": 865,
+          "end": 898,
+          "topic": "制鬼位置、受制与生鬼",
+          "source_identity": "北海《理法简易》正文，内引《毕法》",
+          "quote_sha256": "affb78ccd85f070d501f8cfed6c655d86fd13f254b05154090768e3b7def3c4d",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E06",
+          "start": 905,
+          "end": 918,
+          "topic": "递生、扶鬼与财旺身弱",
+          "source_identity": "北海《理法简易》正文",
+          "quote_sha256": "92f0f3f86fe937fa78a64d1750d65e0d45c2e207a12e2fd85410c921e1894c76",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E07",
+          "start": 4901,
+          "end": 4926,
+          "topic": "出行占：鬼禁日、凶类并聚与仕庶",
+          "source_identity": "北海正文与所引《壬归》交错，须逐段辨别",
+          "quote_sha256": "ba7f4d39ac5c2edcc9b4cc60e8b8c8f6668fd713e5f36a4ae01513628a6821c5",
+          "review_scope": "existing-selected-passage-only"
+        }
+      ],
+      "limitations": [
+        "标题锚点及连续覆盖经过机械校验，不能代替逐条语义审读。",
+        "原书中的出生推命或运限引文不作为活动占事规则；不能删改原文来制造一致。",
+        "原文从卷之六跳到卷之八；不补造卷之七。"
+      ]
+    },
+    {
+      "id": "TY",
+      "title": "献给六壬天一群的六壬笔记-2023年",
+      "aliases": [
+        "天一群笔记",
+        "六壬笔记",
+        "献给六壬天一群的六壬笔记"
+      ],
+      "path": "书籍库/现代著作/献给六壬天一群的六壬笔记-2023年.txt",
+      "encoding": "utf-8-sig",
+      "sha256": "ad936a9da5bd32a803e911b341c1c350ead8ac7f0be2eaa28a3f45722541dc4d",
+      "line_count": 5423,
+      "source_identity": "喜爱六壬的水《六壬笔记》；作者论法、书例断语／反馈及附录《一字诀玉连环》引文、水论分别识别。",
+      "headings": [
+        {
+          "line": 1,
+          "level": 1,
+          "title": "L1",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 3,
+          "level": 2,
+          "title": "L3",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "frontmatter"
+        },
+        {
+          "line": 33,
+          "level": 1,
+          "title": "L33",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 35,
+          "level": 2,
+          "title": "L35",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 57,
+          "level": 2,
+          "title": "L57",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 113,
+          "level": 2,
+          "title": "L113",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 129,
+          "level": 2,
+          "title": "L129",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 165,
+          "level": 2,
+          "title": "L165",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 189,
+          "level": 2,
+          "title": "L189",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 211,
+          "level": 2,
+          "title": "L211",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 249,
+          "level": 2,
+          "title": "L249",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 325,
+          "level": 2,
+          "title": "L325",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 347,
+          "level": 2,
+          "title": "L347",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 381,
+          "level": 2,
+          "title": "L381",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 419,
+          "level": 2,
+          "title": "L419",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 455,
+          "level": 2,
+          "title": "L455",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 467,
+          "level": 2,
+          "title": "L467",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 505,
+          "level": 2,
+          "title": "L505",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "modern-author-method"
+        },
+        {
+          "line": 707,
+          "level": 1,
+          "title": "L707",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-examples-with-commentary"
+        },
+        {
+          "line": 709,
+          "level": 2,
+          "title": "L709",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 727,
+          "level": 2,
+          "title": "L727",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 753,
+          "level": 2,
+          "title": "L753",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 777,
+          "level": 2,
+          "title": "L777",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 807,
+          "level": 2,
+          "title": "L807",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 831,
+          "level": 2,
+          "title": "L831",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 869,
+          "level": 2,
+          "title": "L869",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 905,
+          "level": 2,
+          "title": "L905",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1047,
+          "level": 1,
+          "title": "L1047",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-examples-with-commentary"
+        },
+        {
+          "line": 1049,
+          "level": 2,
+          "title": "L1049",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1073,
+          "level": 2,
+          "title": "L1073",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1095,
+          "level": 2,
+          "title": "L1095",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1117,
+          "level": 2,
+          "title": "L1117",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1139,
+          "level": 2,
+          "title": "L1139",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1171,
+          "level": 2,
+          "title": "L1171",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1195,
+          "level": 2,
+          "title": "L1195",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1217,
+          "level": 2,
+          "title": "L1217",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1241,
+          "level": 2,
+          "title": "L1241",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1263,
+          "level": 2,
+          "title": "L1263",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1285,
+          "level": 2,
+          "title": "L1285",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1309,
+          "level": 2,
+          "title": "L1309",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1333,
+          "level": 2,
+          "title": "L1333",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1397,
+          "level": 2,
+          "title": "L1397",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1423,
+          "level": 2,
+          "title": "L1423",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1447,
+          "level": 2,
+          "title": "L1447",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1471,
+          "level": 2,
+          "title": "L1471",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1493,
+          "level": 2,
+          "title": "L1493",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1533,
+          "level": 1,
+          "title": "L1533",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-examples-with-commentary"
+        },
+        {
+          "line": 1535,
+          "level": 2,
+          "title": "L1535",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1555,
+          "level": 2,
+          "title": "L1555",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1579,
+          "level": 2,
+          "title": "L1579",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1601,
+          "level": 2,
+          "title": "L1601",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1625,
+          "level": 2,
+          "title": "L1625",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1649,
+          "level": 2,
+          "title": "L1649",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1669,
+          "level": 2,
+          "title": "L1669",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1694,
+          "level": 2,
+          "title": "L1694",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1724,
+          "level": 2,
+          "title": "L1724",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1752,
+          "level": 2,
+          "title": "L1752",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1784,
+          "level": 2,
+          "title": "L1784",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1808,
+          "level": 2,
+          "title": "L1808",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1832,
+          "level": 2,
+          "title": "L1832",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 1912,
+          "level": 1,
+          "title": "L1912",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-examples-with-commentary"
+        },
+        {
+          "line": 1976,
+          "level": 1,
+          "title": "L1976",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-examples-with-commentary"
+        },
+        {
+          "line": 1978,
+          "level": 2,
+          "title": "L1978",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2000,
+          "level": 2,
+          "title": "L2000",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2028,
+          "level": 2,
+          "title": "L2028",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2054,
+          "level": 2,
+          "title": "L2054",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2078,
+          "level": 2,
+          "title": "L2078",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2098,
+          "level": 2,
+          "title": "L2098",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2120,
+          "level": 2,
+          "title": "L2120",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2148,
+          "level": 2,
+          "title": "L2148",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2178,
+          "level": 2,
+          "title": "L2178",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2200,
+          "level": 2,
+          "title": "L2200",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2224,
+          "level": 2,
+          "title": "L2224",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2246,
+          "level": 2,
+          "title": "L2246",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2282,
+          "level": 2,
+          "title": "L2282",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2308,
+          "level": 1,
+          "title": "L2308",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-examples-with-commentary"
+        },
+        {
+          "line": 2310,
+          "level": 2,
+          "title": "L2310",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2334,
+          "level": 2,
+          "title": "L2334",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2354,
+          "level": 2,
+          "title": "L2354",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2378,
+          "level": 2,
+          "title": "L2378",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2402,
+          "level": 2,
+          "title": "L2402",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2424,
+          "level": 1,
+          "title": "L2424",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-examples-with-commentary"
+        },
+        {
+          "line": 2426,
+          "level": 2,
+          "title": "L2426",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2450,
+          "level": 2,
+          "title": "L2450",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2472,
+          "level": 2,
+          "title": "L2472",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2494,
+          "level": 2,
+          "title": "L2494",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2516,
+          "level": 2,
+          "title": "L2516",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2538,
+          "level": 2,
+          "title": "L2538",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2562,
+          "level": 2,
+          "title": "L2562",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2584,
+          "level": 2,
+          "title": "L2584",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2602,
+          "level": 1,
+          "title": "L2602",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-examples-with-commentary"
+        },
+        {
+          "line": 2604,
+          "level": 2,
+          "title": "L2604",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2622,
+          "level": 1,
+          "title": "L2622",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-examples-with-commentary"
+        },
+        {
+          "line": 2624,
+          "level": 2,
+          "title": "L2624",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2650,
+          "level": 2,
+          "title": "L2650",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2680,
+          "level": 2,
+          "title": "L2680",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2702,
+          "level": 2,
+          "title": "L2702",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2726,
+          "level": 2,
+          "title": "L2726",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2746,
+          "level": 1,
+          "title": "L2746",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-examples-with-commentary"
+        },
+        {
+          "line": 2748,
+          "level": 2,
+          "title": "L2748",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2768,
+          "level": 2,
+          "title": "L2768",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2792,
+          "level": 1,
+          "title": "L2792",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-examples-with-commentary"
+        },
+        {
+          "line": 2794,
+          "level": 2,
+          "title": "L2794",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2818,
+          "level": 2,
+          "title": "L2818",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2840,
+          "level": 2,
+          "title": "L2840",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2862,
+          "level": 2,
+          "title": "L2862",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2882,
+          "level": 2,
+          "title": "L2882",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2904,
+          "level": 2,
+          "title": "L2904",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2928,
+          "level": 2,
+          "title": "L2928",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2950,
+          "level": 2,
+          "title": "L2950",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2972,
+          "level": 2,
+          "title": "L2972",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 2996,
+          "level": 2,
+          "title": "L2996",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3018,
+          "level": 2,
+          "title": "L3018",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3038,
+          "level": 2,
+          "title": "L3038",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3064,
+          "level": 2,
+          "title": "L3064",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3080,
+          "level": 2,
+          "title": "L3080",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3102,
+          "level": 2,
+          "title": "L3102",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3126,
+          "level": 2,
+          "title": "L3126",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3166,
+          "level": 1,
+          "title": "L3166",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-examples-with-commentary"
+        },
+        {
+          "line": 3168,
+          "level": 2,
+          "title": "L3168",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3240,
+          "level": 2,
+          "title": "L3240",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3298,
+          "level": 2,
+          "title": "L3298",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3350,
+          "level": 2,
+          "title": "L3350",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3394,
+          "level": 2,
+          "title": "L3394",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3440,
+          "level": 2,
+          "title": "L3440",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3476,
+          "level": 1,
+          "title": "L3476",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-examples-with-commentary"
+        },
+        {
+          "line": 3478,
+          "level": 2,
+          "title": "L3478",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3500,
+          "level": 2,
+          "title": "L3500",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3522,
+          "level": 2,
+          "title": "L3522",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3546,
+          "level": 2,
+          "title": "L3546",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3572,
+          "level": 2,
+          "title": "L3572",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3596,
+          "level": 2,
+          "title": "L3596",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3624,
+          "level": 2,
+          "title": "L3624",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3646,
+          "level": 1,
+          "title": "L3646",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-examples-with-commentary"
+        },
+        {
+          "line": 3648,
+          "level": 2,
+          "title": "L3648",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3762,
+          "level": 1,
+          "title": "L3762",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-examples-with-commentary"
+        },
+        {
+          "line": 3764,
+          "level": 2,
+          "title": "L3764",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3790,
+          "level": 2,
+          "title": "L3790",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3818,
+          "level": 2,
+          "title": "L3818",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "book-example"
+        },
+        {
+          "line": 3912,
+          "level": 1,
+          "title": "L3912",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 3914,
+          "level": 2,
+          "title": "L3914",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 3956,
+          "level": 2,
+          "title": "L3956",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 4074,
+          "level": 2,
+          "title": "L4074",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 4188,
+          "level": 2,
+          "title": "L4188",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 4319,
+          "level": 2,
+          "title": "L4319",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 4450,
+          "level": 2,
+          "title": "L4450",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 4534,
+          "level": 2,
+          "title": "L4534",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 4599,
+          "level": 2,
+          "title": "L4599",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 4648,
+          "level": 2,
+          "title": "L4648",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 4711,
+          "level": 2,
+          "title": "L4711",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 4761,
+          "level": 2,
+          "title": "L4761",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 4820,
+          "level": 2,
+          "title": "L4820",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 4868,
+          "level": 2,
+          "title": "L4868",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 5003,
+          "level": 2,
+          "title": "L5003",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 5060,
+          "level": 2,
+          "title": "L5060",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 5094,
+          "level": 2,
+          "title": "L5094",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 5204,
+          "level": 2,
+          "title": "L5204",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 5373,
+          "level": 2,
+          "title": "L5373",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        },
+        {
+          "line": 5402,
+          "level": 2,
+          "title": "L5402",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "quoted-classic-with-modern-commentary"
+        }
+      ],
+      "checked_locators": [
+        {
+          "id": "E16",
+          "start": 139,
+          "end": 163,
+          "topic": "月令五气与权柄，四纲为本书方法",
+          "source_identity": "《献给六壬天一群的六壬笔记》正文",
+          "quote_sha256": "30f2c66dac0885c55468686d6445cdd65372af7e9af23ca2d239cfc2cc313baa",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E17",
+          "start": 191,
+          "end": 209,
+          "topic": "五气、死火克不动旺金",
+          "source_identity": "《献给六壬天一群的六壬笔记》正文",
+          "quote_sha256": "969dad7309280571d1c32e51da18910014bbe3b7afb4384275f410d72b30da41",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E18",
+          "start": 381,
+          "end": 389,
+          "topic": "十二长生以日干为准的口径",
+          "source_identity": "《献给六壬天一群的六壬笔记》正文",
+          "quote_sha256": "cef9b673e78a738bcbb64a52b901a719f99659b1dde4fc8caaebd16bfd57f129",
+          "review_scope": "existing-selected-passage-only"
+        },
+        {
+          "id": "E19",
+          "start": 455,
+          "end": 465,
+          "topic": "刑冲破害、四纲强语、弱者受冲",
+          "source_identity": "《献给六壬天一群的六壬笔记》正文",
+          "quote_sha256": "ebe3ee2737a3b5903a6e40c4f0880f3fa01b62b61703702f2310bbab7b8842c5",
+          "review_scope": "existing-selected-passage-only"
+        }
+      ],
+      "limitations": [
+        "标题锚点及连续覆盖经过机械校验，不能代替逐条语义审读。",
+        "原书中的出生推命或运限引文不作为活动占事规则；不能删改原文来制造一致。"
+      ]
+    },
+    {
+      "id": "QA",
+      "title": "北海闲人大六壬指南问答〔完全版〕",
+      "aliases": [
+        "北海闲人大六壬指南问答〔完全版〕"
+      ],
+      "path": "书籍库/北海闲人/北海闲人大六壬指南问答〔完全版〕.txt",
+      "encoding": "utf-8-sig",
+      "sha256": "df3f689687e17d6137efe478d4738c7319f2ec8d481791a20daef642cc674bf6",
+      "line_count": 874,
+      "source_identity": "北海闲人本地传本文本；作者讲解、转引古籍、整理者文字与书例反馈依原段分别识别；保留疑字、重复与缺篇，不声明版本完整性。",
+      "headings": [
+        {
+          "line": 1,
+          "level": 1,
+          "title": "L1",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 15,
+          "level": 2,
+          "title": "L15",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 63,
+          "level": 2,
+          "title": "L63",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 67,
+          "level": 2,
+          "title": "L67",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        }
+      ],
+      "checked_locators": []
+    },
+    {
+      "id": "KN",
+      "title": "北海闲人《大六门括囊赋》略疏",
+      "aliases": [
+        "北海闲人《大六门括囊赋》略疏"
+      ],
+      "path": "书籍库/北海闲人/北海闲人 《大六门括囊赋》略疏.txt",
+      "encoding": "gb18030",
+      "sha256": "e8e595128985a30df7443a75de124729ea5b6f61559517605fd7c899fe3a2bd0",
+      "line_count": 142,
+      "source_identity": "北海闲人本地传本文本；作者讲解、转引古籍、整理者文字与书例反馈依原段分别识别；保留疑字、重复与缺篇，不声明版本完整性。",
+      "headings": [
+        {
+          "line": 1,
+          "level": 1,
+          "title": "L1",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        }
+      ],
+      "checked_locators": []
+    },
+    {
+      "id": "TR",
+      "title": "北海闲人特训班讲义",
+      "aliases": [
+        "北海闲人特训班讲义"
+      ],
+      "path": "书籍库/北海闲人/北海闲人，特训班讲义.txt",
+      "encoding": "gb18030",
+      "sha256": "4bc1a33167ba5b064890bfefa008b680568a79ca5db7c95d8bdca68b6f71ccc2",
+      "line_count": 657,
+      "source_identity": "北海闲人本地传本文本；作者讲解、转引古籍、整理者文字与书例反馈依原段分别识别；保留疑字、重复与缺篇，不声明版本完整性。",
+      "headings": [
+        {
+          "line": 1,
+          "level": 1,
+          "title": "L1",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 6,
+          "level": 2,
+          "title": "L6",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 103,
+          "level": 2,
+          "title": "L103",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 158,
+          "level": 2,
+          "title": "L158",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 235,
+          "level": 2,
+          "title": "L235",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 302,
+          "level": 2,
+          "title": "L302",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 357,
+          "level": 2,
+          "title": "L357",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 413,
+          "level": 2,
+          "title": "L413",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 458,
+          "level": 2,
+          "title": "L458",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 485,
+          "level": 2,
+          "title": "L485",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 533,
+          "level": 2,
+          "title": "L533",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 596,
+          "level": 2,
+          "title": "L596",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        }
+      ],
+      "checked_locators": []
+    },
+    {
+      "id": "KE",
+      "title": "北海闲人大六门64课经精讲解注",
+      "aliases": [
+        "北海闲人大六门64课经精讲解注"
+      ],
+      "path": "书籍库/北海闲人/北海闲人-大六门64课经精讲解注.txt",
+      "encoding": "gb18030",
+      "sha256": "22f2fb47cc2650dae0d369342e73941fdcc744b0807290ae4bafe8543cc70cdf",
+      "line_count": 4160,
+      "source_identity": "北海闲人本地传本文本；作者讲解、转引古籍、整理者文字与书例反馈依原段分别识别；保留疑字、重复与缺篇，不声明版本完整性。",
+      "headings": [
+        {
+          "line": 1,
+          "level": 1,
+          "title": "L1",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 4,
+          "level": 2,
+          "title": "L4",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 483,
+          "level": 2,
+          "title": "L483",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 550,
+          "level": 2,
+          "title": "L550",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 633,
+          "level": 2,
+          "title": "L633",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 649,
+          "level": 2,
+          "title": "L649",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 675,
+          "level": 2,
+          "title": "L675",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 713,
+          "level": 2,
+          "title": "L713",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 745,
+          "level": 2,
+          "title": "L745",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 774,
+          "level": 2,
+          "title": "L774",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 827,
+          "level": 2,
+          "title": "L827",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 872,
+          "level": 2,
+          "title": "L872",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 892,
+          "level": 2,
+          "title": "L892",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 933,
+          "level": 2,
+          "title": "L933",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1002,
+          "level": 2,
+          "title": "L1002",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1027,
+          "level": 2,
+          "title": "L1027",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1073,
+          "level": 2,
+          "title": "L1073",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1129,
+          "level": 2,
+          "title": "L1129",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1131,
+          "level": 2,
+          "title": "L1131",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1178,
+          "level": 2,
+          "title": "L1178",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1227,
+          "level": 2,
+          "title": "L1227",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1248,
+          "level": 2,
+          "title": "L1248",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1250,
+          "level": 2,
+          "title": "L1250",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1315,
+          "level": 2,
+          "title": "L1315",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1337,
+          "level": 2,
+          "title": "L1337",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1340,
+          "level": 2,
+          "title": "L1340",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1342,
+          "level": 2,
+          "title": "L1342",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1419,
+          "level": 2,
+          "title": "L1419",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1520,
+          "level": 2,
+          "title": "L1520",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1598,
+          "level": 2,
+          "title": "L1598",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1673,
+          "level": 2,
+          "title": "L1673",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1729,
+          "level": 2,
+          "title": "L1729",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1821,
+          "level": 2,
+          "title": "L1821",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1876,
+          "level": 2,
+          "title": "L1876",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 1944,
+          "level": 2,
+          "title": "L1944",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2009,
+          "level": 2,
+          "title": "L2009",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2069,
+          "level": 2,
+          "title": "L2069",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2148,
+          "level": 2,
+          "title": "L2148",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2219,
+          "level": 2,
+          "title": "L2219",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2221,
+          "level": 2,
+          "title": "L2221",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2287,
+          "level": 2,
+          "title": "L2287",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2342,
+          "level": 2,
+          "title": "L2342",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2345,
+          "level": 2,
+          "title": "L2345",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2417,
+          "level": 2,
+          "title": "L2417",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2487,
+          "level": 2,
+          "title": "L2487",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2558,
+          "level": 2,
+          "title": "L2558",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2618,
+          "level": 2,
+          "title": "L2618",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2719,
+          "level": 2,
+          "title": "L2719",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2789,
+          "level": 2,
+          "title": "L2789",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2846,
+          "level": 2,
+          "title": "L2846",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 2935,
+          "level": 2,
+          "title": "L2935",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 3008,
+          "level": 2,
+          "title": "L3008",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 3141,
+          "level": 2,
+          "title": "L3141",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 3260,
+          "level": 2,
+          "title": "L3260",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 3309,
+          "level": 2,
+          "title": "L3309",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 3334,
+          "level": 2,
+          "title": "L3334",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 3387,
+          "level": 2,
+          "title": "L3387",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 3487,
+          "level": 2,
+          "title": "L3487",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 3623,
+          "level": 2,
+          "title": "L3623",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 3773,
+          "level": 2,
+          "title": "L3773",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 3883,
+          "level": 2,
+          "title": "L3883",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        },
+        {
+          "line": 4156,
+          "level": 2,
+          "title": "L4156",
+          "anchor": "__LOCAL_SOURCE_LINE__",
+          "kind": "mixed-source",
+          "boundary_review": "original-heading-or-file-start; locator-only; not-semantic-review"
+        }
+      ],
+      "checked_locators": []
+    }
+  ],
+  "topics": [
+    {
+      "id": "five-qi",
+      "aliases": [
+        "旺相休囚死",
+        "五气旺衰",
+        "四时五气",
+        "五气之殊"
+      ]
+    },
+    {
+      "id": "twelve-states",
+      "aliases": [
+        "十二长生",
+        "十二长生气",
+        "十二气"
+      ],
+      "related_locators": [
+        "E02",
+        "E11",
+        "E18"
+      ]
+    },
+    {
+      "id": "ghost-strength",
+      "aliases": [
+        "旺鬼",
+        "鬼旺",
+        "鬼禁日",
+        "鬼缠身"
+      ],
+      "related_locators": [
+        "E07",
+        "E15"
+      ]
+    },
+    {
+      "id": "weak-controls-strong",
+      "aliases": [
+        "死火",
+        "旺金",
+        "弱克旺"
+      ],
+      "related_locators": [
+        "E04",
+        "E17"
+      ]
+    },
+    {
+      "id": "class-selection",
+      "aliases": [
+        "取用",
+        "取类",
+        "类神",
+        "类象"
+      ]
+    },
+    {
+      "id": "void",
+      "aliases": [
+        "空亡",
+        "旬空",
+        "落空"
+      ]
+    },
+    {
+      "id": "hidden-spirit",
+      "aliases": [
+        "阴神",
+        "翻宫"
+      ]
+    },
+    {
+      "id": "rescue",
+      "aliases": [
+        "制救",
+        "制鬼",
+        "救应"
+      ]
+    },
+    {
+      "id": "timing",
+      "aliases": [
+        "应期",
+        "迟速"
+      ]
+    },
+    {
+      "id": "shenjiang",
+      "aliases": [
+        "神将互换",
+        "神将同用"
+      ]
+    }
+  ],
+  "topic_policy": "仅为检索扩展和相关原文提示，不表示术理同义、等价或冲突已解决。",
+  "line_mapping": "decoded original bytes splitlines; one-based; no reflow",
+  "semantic_reading_complete": false,
+  "predictive_validation_count": 0
+}

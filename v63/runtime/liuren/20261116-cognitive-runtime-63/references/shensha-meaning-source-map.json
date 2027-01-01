@@ -1,0 +1,247 @@
+{
+  "line_numbering": "decode utf-8-sig, split LF, rstrip CR; matches rg",
+  "books": {
+    "LS": {
+      "path": "书籍库/神煞资料/六壬神煞.txt",
+      "sha256": "a15b0ac182e060fe66ba42a8b2dc6fb968b5daa444162fc7f31cbacdae4624f3",
+      "identity": "补充起法资料；所载强语不直接作无条件结论"
+    },
+    "QZ": {
+      "path": "书籍库/神煞资料/413711725175564精校大六壬指南(珍藏全本).txt",
+      "sha256": "16b5c104551cb118aebe2651e4d1fdfb88945f464d3db933a6a21145e8f181bc",
+      "identity": "本地整理本；与ZJ重复内容不计独立验证"
+    },
+    "DQ": {
+      "path": "书籍库/现代著作/六壬大全（简体版）.txt",
+      "sha256": "cd6ca97192696f2800c2b4edd6f2f334a111e8a842db862c7f566f25866014fe",
+      "identity": "本地简体整理本；保留同名异法"
+    }
+  },
+  "cards": {
+    "ME-01": {
+      "book": "QZ",
+      "topic": "支德解凶增吉",
+      "excerpts": [
+        {
+          "start_line": 2597,
+          "end_line": 2598,
+          "omitted_text_sha256": "3e98bf8df90902079cf74e99c7b394a41ccd076dd848dedd69c037a99727cf4d"
+        }
+      ]
+    },
+    "ME-02": {
+      "book": "QZ",
+      "topic": "四德状态及德合限制",
+      "excerpts": [
+        {
+          "start_line": 2560,
+          "end_line": 2562,
+          "omitted_text_sha256": "2f0e0c445b05fe3565137aa72078fafc927f26ed70c3fbc48e6e322e5f82b02e"
+        }
+      ]
+    },
+    "ME-03": {
+      "book": "QZ",
+      "topic": "文星具体用法及日干分组",
+      "excerpts": [
+        {
+          "start_line": 2580,
+          "end_line": 2583,
+          "omitted_text_sha256": "0fa6fa07ec306a2f6de2fff43560e613de749592f86fa718521ef291a5e23c7d"
+        }
+      ]
+    },
+    "ME-04": {
+      "book": "QZ",
+      "topic": "岁煞象义，兼名须核",
+      "excerpts": [
+        {
+          "start_line": 2189,
+          "end_line": 2222,
+          "omitted_text_sha256": "d3ed4920c578e32db0c88aeab887dac66cd7d3c8213983fdbf6d9701cf9eb988"
+        }
+      ]
+    },
+    "ME-05": {
+      "book": "QZ",
+      "topic": "季煞：返魂关管皇书天目等",
+      "excerpts": [
+        {
+          "start_line": 2224,
+          "end_line": 2247,
+          "omitted_text_sha256": "5dff6dd47be0e3a7c98335d605327c4238205ebf059044d03c6debd923e36b0f"
+        }
+      ]
+    },
+    "ME-06": {
+      "book": "QZ",
+      "topic": "季煞：火鬼五墓四废等",
+      "excerpts": [
+        {
+          "start_line": 2249,
+          "end_line": 2265,
+          "omitted_text_sha256": "400511a3f2b10e12d87c27150db909d9758321d5501f986c793a8d099ec522ec"
+        }
+      ]
+    },
+    "ME-07": {
+      "book": "QZ",
+      "topic": "月煞：天龙天巫火烛等",
+      "excerpts": [
+        {
+          "start_line": 2270,
+          "end_line": 2287,
+          "omitted_text_sha256": "f957dab37cfab58a28a73d4fb8a012b63e1bd062e65fdf1b2b3b1e6d26408af9"
+        }
+      ]
+    },
+    "ME-08": {
+      "book": "QZ",
+      "topic": "月煞：官符耗书信天诏等",
+      "excerpts": [
+        {
+          "start_line": 2288,
+          "end_line": 2319,
+          "omitted_text_sha256": "61626dd21f93a9f2677944d9bddd793df119cb4a90414f8917be4fffe6370c15"
+        }
+      ]
+    },
+    "ME-09": {
+      "book": "QZ",
+      "topic": "月煞：血支天坑风雨解天狗等",
+      "excerpts": [
+        {
+          "start_line": 2323,
+          "end_line": 2376,
+          "omitted_text_sha256": "d8cee6196f959cff2bc9f7fb689cf923532defb71ec3db2da32a2c54e6e78d52"
+        }
+      ]
+    },
+    "ME-10": {
+      "book": "QZ",
+      "topic": "月煞：天吏悬索天狱迷惑雷公等",
+      "excerpts": [
+        {
+          "start_line": 2382,
+          "end_line": 2418,
+          "omitted_text_sha256": "77403ac13666c9297e038dec4ff5842af7665c4b7edf07f192fbda6bfd7425cf"
+        }
+      ]
+    },
+    "ME-11": {
+      "book": "QZ",
+      "topic": "月煞：亡神成神天破阴私等",
+      "excerpts": [
+        {
+          "start_line": 2421,
+          "end_line": 2463,
+          "omitted_text_sha256": "ac4f83d1e4e30551cc242fea9af0d60f23d690cce27f16b913d2ffac92289932"
+        }
+      ]
+    },
+    "ME-12": {
+      "book": "QZ",
+      "topic": "天财皇恩天德月德解神等",
+      "excerpts": [
+        {
+          "start_line": 2472,
+          "end_line": 2506,
+          "omitted_text_sha256": "31ef7517611e5a58c17f5a9b7b25662849f1858d4990895c2e130a7dbb5bba1f"
+        }
+      ]
+    },
+    "ME-13": {
+      "book": "QZ",
+      "topic": "游戏忧泰天车时盗金神飞廉等",
+      "excerpts": [
+        {
+          "start_line": 2507,
+          "end_line": 2526,
+          "omitted_text_sha256": "6349634cdc03f79d4bffd58f3a284afb65294b7edcbdacc49dd856d2fdddb973"
+        }
+      ]
+    },
+    "ME-14": {
+      "book": "QZ",
+      "topic": "天贼五鬼枉屈相负门梦等",
+      "excerpts": [
+        {
+          "start_line": 2527,
+          "end_line": 2542,
+          "omitted_text_sha256": "eb68894f7234cfb41e16b77414c0013c29e21223f308485a04ad45d77d2f1a70"
+        }
+      ]
+    },
+    "ME-15": {
+      "book": "QZ",
+      "topic": "旬乙庚丁癸及旬辛",
+      "excerpts": [
+        {
+          "start_line": 2545,
+          "end_line": 2557,
+          "omitted_text_sha256": "01da89fb5f757b21bfba69e366235626fa5579f93990f33365769b67f07dedfa"
+        }
+      ]
+    },
+    "ME-16": {
+      "book": "QZ",
+      "topic": "官鬼墓干奇飞符游鲁日医日解",
+      "excerpts": [
+        {
+          "start_line": 2563,
+          "end_line": 2578,
+          "omitted_text_sha256": "e807967d73b6a5a5420962068fce4e7a14b74abd911fb1b76a32da0e4b3b869f"
+        }
+      ]
+    },
+    "ME-17": {
+      "book": "QZ",
+      "topic": "福星刑冲恩赦羊飞刃进退",
+      "excerpts": [
+        {
+          "start_line": 2584,
+          "end_line": 2594,
+          "omitted_text_sha256": "fdfc6c53bdb53c276eef0684bb36e00cf8f29758d4b846642867abecd008db10"
+        }
+      ]
+    },
+    "ME-18": {
+      "book": "QZ",
+      "topic": "支仪及刑冲破害、日支雨晴",
+      "excerpts": [
+        {
+          "start_line": 2599,
+          "end_line": 2602,
+          "omitted_text_sha256": "3cc1bda6e7fe6e8404caf2166e0cd83fa5fb4a101533188cc42b2207edee34ed"
+        },
+        {
+          "start_line": 2603,
+          "end_line": 2623,
+          "omitted_text_sha256": "ca862e2fcb5aa816b7adbf6412c6255edcd2c60e767dd3bedceb7d5f67ff2105"
+        }
+      ]
+    },
+    "ME-19": {
+      "book": "LS",
+      "topic": "劫亡华盖雨晴将星灾煞",
+      "excerpts": [
+        {
+          "start_line": 58,
+          "end_line": 66,
+          "omitted_text_sha256": "248953655f72db175fdcc74911ecc594996888c1108352b18ada5b20b291eb90"
+        }
+      ]
+    },
+    "ME-20": {
+      "book": "DQ",
+      "topic": "信煞原文及邻条基准",
+      "excerpts": [
+        {
+          "start_line": 129,
+          "end_line": 132,
+          "omitted_text_sha256": "05a18f423eecf457f344b374ff078658eb70dd2b5905009a4626ec83ec631f54"
+        }
+      ]
+    }
+  }
+}

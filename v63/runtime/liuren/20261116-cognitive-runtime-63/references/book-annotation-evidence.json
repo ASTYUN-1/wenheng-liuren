@@ -1,0 +1,458 @@
+{
+  "schema": "liuren-book-annotation-evidence-v1",
+  "release": "20261111-book-logic-41",
+  "source_sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+  "spans": [
+    {
+      "id": "B41-气势",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "line_start": 3033,
+      "line_end": 3137,
+      "line_mode": "universal",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "omitted_quote_sha256": "ca10853ab923f920ac1b7dbafc8ed8c59e5ff260dfa41bd2e6bc286dd9f0fb0f",
+      "role": "北海著作：含所引古籍原文及北海解释，逐句身份需依上下文分辨",
+      "author": "北海闲人及原文明确所引作者"
+    },
+    {
+      "id": "B41-阴神施受取数",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "line_start": 3143,
+      "line_end": 3347,
+      "line_mode": "universal",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "omitted_quote_sha256": "fe6659695e5f04dabfbbd9a299156d76a085e4af1eeaacd89045949f7097bc06",
+      "role": "北海著作：含所引古籍原文及北海解释，逐句身份需依上下文分辨",
+      "author": "北海闲人及原文明确所引作者"
+    },
+    {
+      "id": "B41-理气概括",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "line_start": 3379,
+      "line_end": 3419,
+      "line_mode": "universal",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "omitted_quote_sha256": "c0a15b6d1d2e6d1cf93362accc33d650b89165a8452c986501d4587bce4d9745",
+      "role": "北海著作：含所引古籍原文及北海解释，逐句身份需依上下文分辨",
+      "author": "北海闲人及原文明确所引作者"
+    },
+    {
+      "id": "B41-财阴补充",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "line_start": 3441,
+      "line_end": 3467,
+      "line_mode": "universal",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "omitted_quote_sha256": "97e3628d1296da15c10b24c7273e3d123f34d653350a972dee2718df53e361b6",
+      "role": "北海著作：含所引古籍原文及北海解释，逐句身份需依上下文分辨",
+      "author": "北海闲人及原文明确所引作者"
+    },
+    {
+      "id": "B41-迟速与类阴",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "line_start": 3535,
+      "line_end": 3565,
+      "line_mode": "universal",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "omitted_quote_sha256": "88459c0ef0c87d2364754331917e0a59ee78bc5a7682303a3cc1a20e6973a255",
+      "role": "北海著作：含所引古籍原文及北海解释，逐句身份需依上下文分辨",
+      "author": "北海闲人及原文明确所引作者"
+    },
+    {
+      "id": "B41-年命",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "line_start": 3783,
+      "line_end": 3805,
+      "line_mode": "universal",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "omitted_quote_sha256": "a9788837c14349b5e0d708d62c51877ed40284a26579482e897eaf95bee4e60c",
+      "role": "北海著作：含所引古籍原文及北海解释，逐句身份需依上下文分辨",
+      "author": "北海闲人及原文明确所引作者"
+    },
+    {
+      "id": "B41-类神课传",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "line_start": 3807,
+      "line_end": 3899,
+      "line_mode": "universal",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "omitted_quote_sha256": "a61acbdfc73eba9a2225d57f3cbbeb655537a3ce2fdf4bd68660b42307c3ec04",
+      "role": "北海著作：含所引古籍原文及北海解释，逐句身份需依上下文分辨",
+      "author": "北海闲人及原文明确所引作者"
+    },
+    {
+      "id": "B41-旺衰神将",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "line_start": 4005,
+      "line_end": 4025,
+      "line_mode": "universal",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "omitted_quote_sha256": "cea4bd18904c485399bf0b1188e5695dd99b4e7ab42db3411fbe41f432a035d7",
+      "role": "北海著作：含所引古籍原文及北海解释，逐句身份需依上下文分辨",
+      "author": "北海闲人及原文明确所引作者"
+    },
+    {
+      "id": "B41-相貌",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "line_start": 4189,
+      "line_end": 4219,
+      "line_mode": "universal",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "omitted_quote_sha256": "19ccd03e236f3c3bb6c544f9117241e21ebdabeb850ef0c0afb417e025167704",
+      "role": "北海著作：含所引古籍原文及北海解释，逐句身份需依上下文分辨",
+      "author": "北海闲人及原文明确所引作者"
+    },
+    {
+      "id": "B41-发用制救类聚动静",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "line_start": 4895,
+      "line_end": 5017,
+      "line_mode": "universal",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "omitted_quote_sha256": "ab0a9d2c138646e0c9a43bc20208dff7e267547f06f06183e339167fc43b3b32",
+      "role": "北海著作：含所引古籍原文及北海解释，逐句身份需依上下文分辨",
+      "author": "北海闲人及原文明确所引作者"
+    },
+    {
+      "id": "B41-空亡全节",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "line_start": 5467,
+      "line_end": 5610,
+      "line_mode": "universal",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "omitted_quote_sha256": "6b9b3476b0793f23dd44b6ba9ed085e0ab75eb62c30c1182fbe3732da7c1e049",
+      "role": "北海著作：含所引古籍原文及北海解释，逐句身份需依上下文分辨",
+      "author": "北海闲人及原文明确所引作者"
+    },
+    {
+      "id": "B41-寄宫空续论",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "line_start": 5611,
+      "line_end": 5693,
+      "line_mode": "universal",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "omitted_quote_sha256": "b09631779a2b5404dacccafe317fd9aa3bd52d24de1507574abfebc913703203",
+      "role": "北海著作：含所引古籍原文及北海解释，逐句身份需依上下文分辨",
+      "author": "北海闲人及原文明确所引作者"
+    },
+    {
+      "id": "B41-空亡减数原载",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "line_start": 6671,
+      "line_end": 6671,
+      "line_mode": "universal",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "omitted_quote_sha256": "9828ed5ecdec1bb3b61ba23047eb5dc3bebf623197e047fdac1b6b6386ea8cb7",
+      "role": "北海著作：含所引古籍原文及北海解释，逐句身份需依上下文分辨",
+      "author": "北海闲人及原文明确所引作者"
+    }
+  ],
+  "selections": [
+    {
+      "selection": 1,
+      "annotation_line": 3184,
+      "source_line": 3129,
+      "source_line_mode": "universal",
+      "title": "发用气势",
+      "runtime_module": "book-logic",
+      "integration": "补全多维气势及按占类使用",
+      "evidence_ids": [
+        "B41-气势"
+      ]
+    },
+    {
+      "selection": 2,
+      "annotation_line": 3096,
+      "source_line": 3079,
+      "source_line_mode": "universal",
+      "title": "虎急蛇缠",
+      "runtime_module": "book-logic",
+      "integration": "原将象页已有峻烈，补明确迟速比较",
+      "evidence_ids": [
+        "B41-气势"
+      ]
+    },
+    {
+      "selection": 3,
+      "annotation_line": 3294,
+      "source_line": 3239,
+      "source_line_mode": "universal",
+      "title": "阴神方法",
+      "runtime_module": "book-logic",
+      "integration": "连读上文与下文，分扶类/益我/原因/迟速",
+      "evidence_ids": [
+        "B41-阴神施受取数"
+      ]
+    },
+    {
+      "selection": 4,
+      "annotation_line": 3310,
+      "source_line": 3255,
+      "source_line_mode": "universal",
+      "title": "阳显阴藏",
+      "runtime_module": "book-logic",
+      "integration": "用户采用推广到物、项目与承接，保留条件",
+      "evidence_ids": [
+        "B41-阴神施受取数"
+      ]
+    },
+    {
+      "selection": 5,
+      "annotation_line": 3358,
+      "source_line": 3303,
+      "source_line_mode": "universal",
+      "title": "位置迟速",
+      "runtime_module": "book-logic",
+      "integration": "推广关键类神，保留入课传等条件",
+      "evidence_ids": [
+        "B41-阴神施受取数"
+      ]
+    },
+    {
+      "selection": 6,
+      "annotation_line": 3380,
+      "source_line": 3325,
+      "source_line_mode": "universal",
+      "title": "取数与旺衰",
+      "runtime_module": "quantity-strength",
+      "integration": "新增LF具名分支、数量修正核对",
+      "evidence_ids": [
+        "B41-阴神施受取数"
+      ]
+    },
+    {
+      "selection": 7,
+      "annotation_line": 3460,
+      "source_line": 3405,
+      "source_line_mode": "universal",
+      "title": "理气推理",
+      "runtime_module": "book-logic",
+      "integration": "分成败、难易、迟速、规模、数目、新旧",
+      "evidence_ids": [
+        "B41-理气概括"
+      ]
+    },
+    {
+      "selection": 8,
+      "annotation_line": 3510,
+      "source_line": 3455,
+      "source_line_mode": "universal",
+      "title": "财阴推广",
+      "runtime_module": "book-logic",
+      "integration": "类阴生类与益我分层",
+      "evidence_ids": [
+        "B41-财阴补充"
+      ]
+    },
+    {
+      "selection": 9,
+      "annotation_line": 3602,
+      "source_line": 3547,
+      "source_line_mode": "universal",
+      "title": "迟速与四建",
+      "runtime_module": "book-logic",
+      "integration": "区分类现与发用参考，四建不一刀切",
+      "evidence_ids": [
+        "B41-迟速与类阴"
+      ]
+    },
+    {
+      "selection": 10,
+      "annotation_line": 3610,
+      "source_line": 3555,
+      "source_line_mode": "universal",
+      "title": "类神与施受者",
+      "runtime_module": "book-logic",
+      "integration": "所求种类、背后条件、出财者及其顾虑分开",
+      "evidence_ids": [
+        "B41-迟速与类阴"
+      ]
+    },
+    {
+      "selection": 11,
+      "annotation_line": 3846,
+      "source_line": 3791,
+      "source_line_mode": "universal",
+      "title": "命固有年当前",
+      "runtime_module": "nianming",
+      "integration": "补充时段职责，限制人格宿命化",
+      "evidence_ids": [
+        "B41-年命"
+      ]
+    },
+    {
+      "selection": 12,
+      "annotation_line": 3850,
+      "source_line": 3795,
+      "source_line_mode": "universal",
+      "title": "年命职责",
+      "runtime_module": "nianming",
+      "integration": "当前可超一年，专项不固定年胜命",
+      "evidence_ids": [
+        "B41-年命"
+      ]
+    },
+    {
+      "selection": 13,
+      "annotation_line": 3878,
+      "source_line": 3823,
+      "source_line_mode": "universal",
+      "title": "类神与课传",
+      "runtime_module": "book-logic",
+      "integration": "按用户修订类不现继续找而降低显明性",
+      "evidence_ids": [
+        "B41-类神课传"
+      ]
+    },
+    {
+      "selection": 14,
+      "annotation_line": 3898,
+      "source_line": 3843,
+      "source_line_mode": "universal",
+      "title": "天时地利与扶我",
+      "runtime_module": "book-logic",
+      "integration": "并入类神完整条件；用户未另写该项说明",
+      "evidence_ids": [
+        "B41-类神课传"
+      ]
+    },
+    {
+      "selection": 15,
+      "annotation_line": 3940,
+      "source_line": 3885,
+      "source_line_mode": "universal",
+      "title": "气地与神将",
+      "runtime_module": "book-logic",
+      "integration": "完整连续段吸取",
+      "evidence_ids": [
+        "B41-类神课传"
+      ]
+    },
+    {
+      "selection": 16,
+      "annotation_line": 3940,
+      "source_line": 3885,
+      "source_line_mode": "universal",
+      "title": "神将作用",
+      "runtime_module": "book-logic",
+      "integration": "与15同源去重，减力不归零",
+      "evidence_ids": [
+        "B41-类神课传"
+      ]
+    },
+    {
+      "selection": 17,
+      "annotation_line": 4070,
+      "source_line": 4015,
+      "source_line_mode": "universal",
+      "title": "旺衰改变表现",
+      "runtime_module": "book-logic",
+      "integration": "沿U02，并按用户意见弱化名称吉凶",
+      "evidence_ids": [
+        "B41-旺衰神将"
+      ]
+    },
+    {
+      "selection": 18,
+      "annotation_line": 4244,
+      "source_line": 4189,
+      "source_line_mode": "universal",
+      "title": "相貌",
+      "runtime_module": "relationship",
+      "integration": "简要专法，稳定禀受/当前容貌",
+      "evidence_ids": [
+        "B41-相貌"
+      ]
+    },
+    {
+      "selection": 19,
+      "annotation_line": 4970,
+      "source_line": 4915,
+      "source_line_mode": "universal",
+      "title": "发用制四课",
+      "runtime_module": "book-logic",
+      "integration": "明确跨课传作用与时序",
+      "evidence_ids": [
+        "B41-发用制救类聚动静"
+      ]
+    },
+    {
+      "selection": 20,
+      "annotation_line": 4976,
+      "source_line": 4921,
+      "source_line_mode": "universal",
+      "title": "类聚",
+      "runtime_module": "book-logic",
+      "integration": "看共同实际作用，不计名字票数或强加倍数",
+      "evidence_ids": [
+        "B41-发用制救类聚动静"
+      ]
+    },
+    {
+      "selection": 21,
+      "annotation_line": 4984,
+      "source_line": 4929,
+      "source_line_mode": "universal",
+      "title": "施受双方旺衰",
+      "runtime_module": "book-logic",
+      "integration": "能给、愿给、能取及通路分开",
+      "evidence_ids": [
+        "B41-发用制救类聚动静"
+      ]
+    },
+    {
+      "selection": 22,
+      "annotation_line": 5050,
+      "source_line": 4995,
+      "source_line_mode": "universal",
+      "title": "整体气势",
+      "runtime_module": "book-logic",
+      "integration": "快慢、大小、虚实、持续分维度",
+      "evidence_ids": [
+        "B41-发用制救类聚动静"
+      ]
+    },
+    {
+      "selection": 23,
+      "annotation_line": 5026,
+      "source_line": 4971,
+      "source_line_mode": "universal",
+      "title": "动与解除",
+      "runtime_module": "book-logic",
+      "integration": "扩展转岗调动等状态转换，不只地理移动",
+      "evidence_ids": [
+        "B41-发用制救类聚动静"
+      ]
+    },
+    {
+      "selection": 24,
+      "annotation_line": 5522,
+      "source_line": 5467,
+      "source_line_mode": "universal",
+      "title": "空亡全节",
+      "runtime_module": "void-class-applications",
+      "integration": "全节并寄宫续论，分类及冲突分层",
+      "evidence_ids": [
+        "B41-空亡全节"
+      ]
+    }
+  ],
+  "source_limits": "项目内电子文本，未核影印底本；全文摘录校验不替代语义判断。",
+  "user_decision": {
+    "id": "V41-01",
+    "omitted_quote_sha256": "a21964392605290a8dcf41cf0c7a3111bd506ed43888f63d86d90b4e2cd4a4c0",
+    "scope": "神生其将且神自空，出旬可望与出旬亦无望",
+    "effective_policy": "U08/U10 unchanged; deferred user review"
+  },
+  "reported_quantity_case": {
+    "identity": "用户本轮口述的开发例",
+    "base": 40,
+    "strength_approximately": 2.9,
+    "requested_quantity_factor": 0.5,
+    "result": 20,
+    "unit": "分",
+    "original_chart_verified": false,
+    "feedback_independently_verified": false
+  },
+  "independent_validation_count": 0
+}

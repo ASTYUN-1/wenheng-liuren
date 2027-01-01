@@ -1,0 +1,3997 @@
+{
+  "schema": "liuren-basic-bifa-rules-v2",
+  "release": "20261111-reviewed-bifa-43",
+  "scope": "百法逐法核查；已核基本分支及方法项，非所有偏僻正变类格穷尽",
+  "line_mode": "universal-newlines",
+  "law22": "用户指定依《大全》，上下俱合采用纵向两组六合",
+  "sources": [
+    {
+      "path": "书籍库/经典古籍/明代/六壬大全-明-郭载騋.txt",
+      "sha256": "c82bbd18f2d1efb7afd57f8bd9691685146685c119089e522d7c9f16d9dc5ba2",
+      "role": "原书及转录本内注解",
+      "line_mode": "universal-newlines; CRLF and remaining CR each become LF",
+      "excerpts": [
+        {
+          "id": "BF-D01",
+          "line_start": 13003,
+          "line_end": 13026,
+          "omitted_quote_sha256": "6e375653a305b2c8f008467af7ead0f0c372cdd7a13071df90dfeab379cad334"
+        },
+        {
+          "id": "BF-D02",
+          "line_start": 13027,
+          "line_end": 13038,
+          "omitted_quote_sha256": "509c3a1cb1afa8491545e23fc9f55c37236a7f34e39babd4b09d861db3fda04d"
+        },
+        {
+          "id": "BF-D03",
+          "line_start": 13039,
+          "line_end": 13066,
+          "omitted_quote_sha256": "f1014935d56b70397dcef6bc58402b766efbf0238d7a0ee3b6d859144e124a1b"
+        },
+        {
+          "id": "BF-D04",
+          "line_start": 13067,
+          "line_end": 13076,
+          "omitted_quote_sha256": "0a34759aa85ed079ba27336aee05d2c6f90541d992252db9d50ff4907cbf2ef1"
+        },
+        {
+          "id": "BF-D05",
+          "line_start": 13077,
+          "line_end": 13084,
+          "omitted_quote_sha256": "59a65bb1e39c6b33b490d55e154fd4c5048d2f424ae9fca6729fd885f472e585"
+        },
+        {
+          "id": "BF-D06",
+          "line_start": 13085,
+          "line_end": 13094,
+          "omitted_quote_sha256": "e6806f6537d4e357b3eea2a7c7086def672e88c67417f1523c8a90f955a4b0ac"
+        },
+        {
+          "id": "BF-D07",
+          "line_start": 13095,
+          "line_end": 13100,
+          "omitted_quote_sha256": "ecb1920ce5ea8a2b2a9298230f8c6f75736751109a48d712880425cca5a4befd"
+        },
+        {
+          "id": "BF-D08",
+          "line_start": 13101,
+          "line_end": 13106,
+          "omitted_quote_sha256": "3ee3ebc573a6a69ccde8ebab80a510cddc7f69452bcd7905e34c88bb32909ab7"
+        },
+        {
+          "id": "BF-D09",
+          "line_start": 13107,
+          "line_end": 13124,
+          "omitted_quote_sha256": "1a140771b8547e7873cf64c55f7d54f25a1f49ddcdadcb344209f823f02fdc51"
+        },
+        {
+          "id": "BF-D10",
+          "line_start": 13125,
+          "line_end": 13130,
+          "omitted_quote_sha256": "3053b2605513aae6de50792a0b3095cd87cffe670734f6f8bdd2c8461587ca75"
+        },
+        {
+          "id": "BF-D11",
+          "line_start": 13131,
+          "line_end": 13148,
+          "omitted_quote_sha256": "083eaa262bd65c20fa0e665fd20769f3dc9dccbca6d6740b0cdb9996b1900201"
+        },
+        {
+          "id": "BF-D12",
+          "line_start": 13149,
+          "line_end": 13152,
+          "omitted_quote_sha256": "b13b73d1d087f8cf029499a1c2243f4ef009a330a00d31211de996fcd5354073"
+        },
+        {
+          "id": "BF-D13",
+          "line_start": 13153,
+          "line_end": 13158,
+          "omitted_quote_sha256": "1325b448959cde3eafedda9832decb4428e36f88ebfb05c9b972afaff438a149"
+        },
+        {
+          "id": "BF-D14",
+          "line_start": 13159,
+          "line_end": 13166,
+          "omitted_quote_sha256": "c9b217aa011d7c70323d8f12de13dc6fbfee6df1f3e326c52899c8d4e3007a98"
+        },
+        {
+          "id": "BF-D15",
+          "line_start": 13167,
+          "line_end": 13174,
+          "omitted_quote_sha256": "9ace181c40229953927f65e2761f041ff89c37cc906f8d1bd5ef342e1014055b"
+        },
+        {
+          "id": "BF-D16",
+          "line_start": 13175,
+          "line_end": 13182,
+          "omitted_quote_sha256": "0404aa98c393639a17fb81229bc80ee509d74b64f8a0c8884b6b1f8c8e620eb9"
+        },
+        {
+          "id": "BF-D17",
+          "line_start": 13183,
+          "line_end": 13188,
+          "omitted_quote_sha256": "4692a0a271aaac448398658c6a0119ec65269c88b41b8612a34f510b34216c88"
+        },
+        {
+          "id": "BF-D18",
+          "line_start": 13189,
+          "line_end": 13196,
+          "omitted_quote_sha256": "0013c09c248ed0ec3dedbc70c9d215ea64b5712fac5c962ae6b40c6bbf4314a8"
+        },
+        {
+          "id": "BF-D19",
+          "line_start": 13197,
+          "line_end": 13242,
+          "omitted_quote_sha256": "3688fe848a180b238fea15f3c65e5c619268fb12968a37ff91f492a65fa5d433"
+        },
+        {
+          "id": "BF-D20",
+          "line_start": 13243,
+          "line_end": 13246,
+          "omitted_quote_sha256": "e8b61101728a8cef27c1d821806081e95751b9522b13642d035f4a8147ea2cbe"
+        },
+        {
+          "id": "BF-D21",
+          "line_start": 13247,
+          "line_end": 13268,
+          "omitted_quote_sha256": "a0fdaaf7e40898819fe6f2fa79e200bb5ea2965ed64f2976debe05e679de0fb5"
+        },
+        {
+          "id": "BF-D22",
+          "line_start": 13269,
+          "line_end": 13286,
+          "omitted_quote_sha256": "97ad6642dbe791087d87f4ebbe2e98829ff85d0cc0b33eb478399ad06cf7c9e1"
+        },
+        {
+          "id": "BF-D23",
+          "line_start": 13287,
+          "line_end": 13290,
+          "omitted_quote_sha256": "e0f8e0af73db3a6338fa32f90a19d547cbb22c79f84219d005ec9d4d5e8df1d6"
+        },
+        {
+          "id": "BF-D24",
+          "line_start": 13291,
+          "line_end": 13294,
+          "omitted_quote_sha256": "37f580af5262fcef31ab0964abdb3a5f1cca4ae88f99a72eea8e8d35adac5542"
+        },
+        {
+          "id": "BF-D25",
+          "line_start": 13295,
+          "line_end": 13310,
+          "omitted_quote_sha256": "11f2ec4e7dcce851f9f31a0549b9fb7671c1affdd55c2e494fde313d50ec0d04"
+        },
+        {
+          "id": "BF-D26",
+          "line_start": 13311,
+          "line_end": 13320,
+          "omitted_quote_sha256": "e3c09a9241ee8189c8b551c62329b214bef428132045e3f131969f0414036381"
+        },
+        {
+          "id": "BF-D27",
+          "line_start": 13321,
+          "line_end": 13332,
+          "omitted_quote_sha256": "bfd77e3ea0c7ba96007e3547f3c693e0e1f23e4f5e1f57858466fdb2d8885c2f"
+        },
+        {
+          "id": "BF-D28",
+          "line_start": 13333,
+          "line_end": 13344,
+          "omitted_quote_sha256": "b6e55df4946121d8cf8d2b4eeb541fc8ccb3b832c7dec559aafc50217a92e29d"
+        },
+        {
+          "id": "BF-D29",
+          "line_start": 13345,
+          "line_end": 13352,
+          "omitted_quote_sha256": "395daf5e06658a82ad1719acbede927157538783ace8d3c4a74d7b7150cd6513"
+        },
+        {
+          "id": "BF-D30",
+          "line_start": 13353,
+          "line_end": 13362,
+          "omitted_quote_sha256": "d83c5a3a31fcb5741608c56456d6297e418ac771ffbf16506d0c529b2d643586"
+        },
+        {
+          "id": "BF-D31",
+          "line_start": 13363,
+          "line_end": 13374,
+          "omitted_quote_sha256": "1ed381b1f83927d5ab52799e7b6fcc2fad218ecc9311c8c81c75afa39d74691c"
+        },
+        {
+          "id": "BF-D32",
+          "line_start": 13375,
+          "line_end": 13386,
+          "omitted_quote_sha256": "0c8f4a3c1f7c9b2b2fe13c70d8288561568966f41b9dc8afb6b8811d77b20040"
+        },
+        {
+          "id": "BF-D33",
+          "line_start": 13387,
+          "line_end": 13392,
+          "omitted_quote_sha256": "358db98a4d378eeb174a83d9b391c65b9ad2d7580fbbcec1a73e72b9c64a3971"
+        },
+        {
+          "id": "BF-D34",
+          "line_start": 13393,
+          "line_end": 13404,
+          "omitted_quote_sha256": "189b2af6f2f3b09e30d898b19530b5ac74aec923b63279db31f3bf6ac04154b2"
+        },
+        {
+          "id": "BF-D35",
+          "line_start": 13405,
+          "line_end": 13414,
+          "omitted_quote_sha256": "15ade3b3d77b18c2d7f04fae7484f2e0325604c537c9260ba5e57cbc283a384c"
+        },
+        {
+          "id": "BF-D36",
+          "line_start": 13415,
+          "line_end": 13420,
+          "omitted_quote_sha256": "bf86a014823999179c7b13a2e0881bf9540b69e43e5f85bd19510243b0735e3a"
+        },
+        {
+          "id": "BF-D37",
+          "line_start": 13421,
+          "line_end": 13438,
+          "omitted_quote_sha256": "4d207873da66aa9ab33a9e52e85fd2d9b7a927c822bfa83b7cad337270550f18"
+        },
+        {
+          "id": "BF-D38",
+          "line_start": 13439,
+          "line_end": 13456,
+          "omitted_quote_sha256": "5c6deb144c48db94a6fda644dc33f28a769425088472c43200ad0a3cf8214de5"
+        },
+        {
+          "id": "BF-D39",
+          "line_start": 13457,
+          "line_end": 13474,
+          "omitted_quote_sha256": "c78f9e0ba3d32edce242fdfec56d1aea11b12f64ffcf584de12fc5c61919f42b"
+        },
+        {
+          "id": "BF-D40",
+          "line_start": 13475,
+          "line_end": 13478,
+          "omitted_quote_sha256": "c51780509cd57307e9cca522d08b78cad5634547a52f1504bbf2ecec0136b078"
+        },
+        {
+          "id": "BF-D41",
+          "line_start": 13479,
+          "line_end": 13482,
+          "omitted_quote_sha256": "6db45388536823ecf7a8ec6b09f328bcab6db37327e4e45394a106c54e80619c"
+        },
+        {
+          "id": "BF-D42",
+          "line_start": 13483,
+          "line_end": 13490,
+          "omitted_quote_sha256": "c752c7dd693a1b2ff7092cbe332c4c1888901526a234e51dece5fe2e493af9d5"
+        },
+        {
+          "id": "BF-D43",
+          "line_start": 13491,
+          "line_end": 13494,
+          "omitted_quote_sha256": "65685cbfde52f8c3744314d897285f36eef7e26fb615bf7764754fa28b5ba21a"
+        },
+        {
+          "id": "BF-D44",
+          "line_start": 13495,
+          "line_end": 13498,
+          "omitted_quote_sha256": "605b8878da7ad9fdee20a663984425dc2a701d086affd0aaddc0681ad63d2a38"
+        },
+        {
+          "id": "BF-D45",
+          "line_start": 13499,
+          "line_end": 13506,
+          "omitted_quote_sha256": "aaecdc2660d9f17d80a171cf5f74e9914e73b47d9842d8117cffdee805f52006"
+        },
+        {
+          "id": "BF-D46",
+          "line_start": 13507,
+          "line_end": 13520,
+          "omitted_quote_sha256": "1d7b7bc2001270a3e6a2457523f74b2e7a1d0f09090d473b195fc74a2e00baf6"
+        },
+        {
+          "id": "BF-D47",
+          "line_start": 13521,
+          "line_end": 13524,
+          "omitted_quote_sha256": "a4958737327c7330580fe8d8e22c3e4c528c32d5b282398d3316194231233683"
+        },
+        {
+          "id": "BF-D48",
+          "line_start": 13525,
+          "line_end": 13534,
+          "omitted_quote_sha256": "236b832271dc2440140df73977fa562e50d6aa90c839b5ce7100334e32f8ce72"
+        },
+        {
+          "id": "BF-D49",
+          "line_start": 13535,
+          "line_end": 13544,
+          "omitted_quote_sha256": "effe068b55c731303f545561bc9be69f962798751d0b81843bce2e9aa313ff3a"
+        },
+        {
+          "id": "BF-D50",
+          "line_start": 13545,
+          "line_end": 13554,
+          "omitted_quote_sha256": "dd17a05f44d89c56c4c8e68af2de1edbf9b25986aa42aecf19ba5f49e995d826"
+        },
+        {
+          "id": "BF-D51",
+          "line_start": 13555,
+          "line_end": 13558,
+          "omitted_quote_sha256": "6717914c59651dff6a87e88e877c0ec9bc39f684b542e54c2f611b741297c078"
+        },
+        {
+          "id": "BF-D52",
+          "line_start": 13559,
+          "line_end": 13566,
+          "omitted_quote_sha256": "4801ad9d21ccf729b4b5329926ed676b43202fdd43e8a274d5a1be8622566ed7"
+        },
+        {
+          "id": "BF-D53",
+          "line_start": 13567,
+          "line_end": 13570,
+          "omitted_quote_sha256": "c03c2b4ca75e7af09ea0575b33871a5b546de547958a094a54969102d852ebed"
+        },
+        {
+          "id": "BF-D54",
+          "line_start": 13571,
+          "line_end": 13574,
+          "omitted_quote_sha256": "8ad1d0f3285451398dd327b75132aab5ee2a4052dbc2094b74de017fb6693e02"
+        },
+        {
+          "id": "BF-D55",
+          "line_start": 13575,
+          "line_end": 13580,
+          "omitted_quote_sha256": "698233cbcacf8ddea5e3c619fdad9bd442e0e7b5576db23dc9fab0824eb2724a"
+        },
+        {
+          "id": "BF-D56",
+          "line_start": 13581,
+          "line_end": 13586,
+          "omitted_quote_sha256": "f34efc8f81911c381141deae2d82903647f50e63272babc8265ab9835eaa4ba2"
+        },
+        {
+          "id": "BF-D57",
+          "line_start": 13587,
+          "line_end": 13592,
+          "omitted_quote_sha256": "9d6b16820cb9f12f7d61e520006e3f59c3c445b99755a0320840b8b4b35374e6"
+        },
+        {
+          "id": "BF-D58",
+          "line_start": 13593,
+          "line_end": 13596,
+          "omitted_quote_sha256": "389cfaaa818667d582ec1325d0124d28e86e22779e68d40afa9c47f8fc3399fc"
+        },
+        {
+          "id": "BF-D59",
+          "line_start": 13597,
+          "line_end": 13600,
+          "omitted_quote_sha256": "6f67c2055c0cd104b9ad3cd4c37ea5fa37c1de10028b798543693ace055953ec"
+        },
+        {
+          "id": "BF-D60",
+          "line_start": 13601,
+          "line_end": 13604,
+          "omitted_quote_sha256": "71e6725aed639336b32639dfd2386015acd86b509c6a6b9e488605ec39298136"
+        },
+        {
+          "id": "BF-D61",
+          "line_start": 13605,
+          "line_end": 13612,
+          "omitted_quote_sha256": "f2ac82783d9135fd62ca6b3917470945380a278a86c638406d8d6ef0e1f6dd18"
+        },
+        {
+          "id": "BF-D62",
+          "line_start": 13613,
+          "line_end": 13624,
+          "omitted_quote_sha256": "c45bb530889fe2450e44d551e7f53cde89b78f21094a9eadd12c9af5d46bc97b"
+        },
+        {
+          "id": "BF-D63",
+          "line_start": 13625,
+          "line_end": 13628,
+          "omitted_quote_sha256": "1a54d582b5d6453dcda2413af10d21d5d14da60740a5b5d586c713347aa24e1d"
+        },
+        {
+          "id": "BF-D64",
+          "line_start": 13629,
+          "line_end": 13634,
+          "omitted_quote_sha256": "4e5a0988aa3d665b1f15b43274109df95502c1328b6b7847c4dd8b5d65955db1"
+        },
+        {
+          "id": "BF-D65",
+          "line_start": 13635,
+          "line_end": 13642,
+          "omitted_quote_sha256": "48b0572a225ff3ea60d5f3ea3735b24d16aae754dc9e4f525026f23f1edc6a7c"
+        },
+        {
+          "id": "BF-D66",
+          "line_start": 13643,
+          "line_end": 13648,
+          "omitted_quote_sha256": "8cee983e60cde08f02b079a6dedbff9fedc08053e415b4f32b47e59f810852d4"
+        },
+        {
+          "id": "BF-D67",
+          "line_start": 13649,
+          "line_end": 13704,
+          "omitted_quote_sha256": "097cd2719aec3076cf69891ca3383bc9bf6c43592c93cad26ee8465862e53f89"
+        },
+        {
+          "id": "BF-D68",
+          "line_start": 13705,
+          "line_end": 13712,
+          "omitted_quote_sha256": "f4d26a3b1918505742f79394c2354152f2cc6656733215f5fb3291a08ad7bc41"
+        },
+        {
+          "id": "BF-D69",
+          "line_start": 13713,
+          "line_end": 13718,
+          "omitted_quote_sha256": "2fe8d28c7fbb769b3647aae789c39f5fcd88e5a0e3d1166fd031b995e632f288"
+        },
+        {
+          "id": "BF-D70",
+          "line_start": 13719,
+          "line_end": 13728,
+          "omitted_quote_sha256": "5370a3ccf6ab28793da5f840917ab5393b48b2988a0997c7067c775275a45c99"
+        },
+        {
+          "id": "BF-D71",
+          "line_start": 13729,
+          "line_end": 13734,
+          "omitted_quote_sha256": "690675371ca813470c77c2663d495e5ef1231b8e9c32c906c36857bd14cf95d3"
+        },
+        {
+          "id": "BF-D72",
+          "line_start": 13735,
+          "line_end": 13744,
+          "omitted_quote_sha256": "4215ecd13e1d693841160ad361e6241b3359f2df8f8638935ec6948fa56f2339"
+        },
+        {
+          "id": "BF-D73",
+          "line_start": 13745,
+          "line_end": 13754,
+          "omitted_quote_sha256": "16bedc712d64a42072991e1c90bf09a26d6eafc96cd4d429c0cd04eb8e88e1bd"
+        },
+        {
+          "id": "BF-D74",
+          "line_start": 13755,
+          "line_end": 13760,
+          "omitted_quote_sha256": "ff4babb83172a16fc80379201d97baafd5c386548bf6afe38e6df7514afd0bf0"
+        },
+        {
+          "id": "BF-D75",
+          "line_start": 13761,
+          "line_end": 13784,
+          "omitted_quote_sha256": "4d9c9c4971275b1f69cf30c2f1127eb0285c220f266f7dab06db6dd22e735856"
+        },
+        {
+          "id": "BF-D76",
+          "line_start": 13785,
+          "line_end": 13790,
+          "omitted_quote_sha256": "4c6eed7bcda3467e85e5ba7b57f171df8b07b4862e22a5ffb66ee4121dc916b6"
+        },
+        {
+          "id": "BF-D77",
+          "line_start": 13791,
+          "line_end": 13800,
+          "omitted_quote_sha256": "03bd97a2539b0b80bb5edf17be33c172ae3dd1a73f8906e4cd154db57e7949d9"
+        },
+        {
+          "id": "BF-D78",
+          "line_start": 13801,
+          "line_end": 13806,
+          "omitted_quote_sha256": "56d24f12cb7257e7ff8c6f8d262ff49fe229cd5fe86d9568a2edc7fe1c5df4cf"
+        },
+        {
+          "id": "BF-D79",
+          "line_start": 13807,
+          "line_end": 13814,
+          "omitted_quote_sha256": "75fcb96b9d4663b9022dac5f133f049c42bbe83038c7a69a4098c478329e9406"
+        },
+        {
+          "id": "BF-D80",
+          "line_start": 13815,
+          "line_end": 13820,
+          "omitted_quote_sha256": "3c3e3c67bc35eb1cb2b6af23a80bce7a756c0b7155e670b4506800d1fcbc8a2c"
+        },
+        {
+          "id": "BF-D81",
+          "line_start": 13821,
+          "line_end": 13838,
+          "omitted_quote_sha256": "b61387b3b6b352ff8ae19e6aa4ab60fd43f4f0f18894c215539d0c185c830bc4"
+        },
+        {
+          "id": "BF-D82",
+          "line_start": 13839,
+          "line_end": 13844,
+          "omitted_quote_sha256": "2b9afc2b7d1b3ce8ba484c7c6f14596026cc0de47768af789d051d035e7175fd"
+        },
+        {
+          "id": "BF-D83",
+          "line_start": 13845,
+          "line_end": 13848,
+          "omitted_quote_sha256": "f39710410feebbe9552f572fdadbf3fbe02d6c9279c564be74a4a878fb26ae8b"
+        },
+        {
+          "id": "BF-D84",
+          "line_start": 13849,
+          "line_end": 13852,
+          "omitted_quote_sha256": "0704ab57630c708e6133bdd7eede9ab174a5b65e52247a8cef1389cd4afa6a0e"
+        },
+        {
+          "id": "BF-D85",
+          "line_start": 13853,
+          "line_end": 13860,
+          "omitted_quote_sha256": "76c4480d202f6de63b0c65fe07224627bedccf5a464510aee840ce5ba7da3627"
+        },
+        {
+          "id": "BF-D86",
+          "line_start": 13861,
+          "line_end": 13886,
+          "omitted_quote_sha256": "a22cdf2b7f5b0549a21c980df358f9cf5105088c1c27e93392583a1b4ffafab0"
+        },
+        {
+          "id": "BF-D87",
+          "line_start": 13887,
+          "line_end": 13892,
+          "omitted_quote_sha256": "d9bbfa2661f20c48ef3789db32008f6b9b259e1dc6948802a58baf9e8e39b062"
+        },
+        {
+          "id": "BF-D88",
+          "line_start": 13893,
+          "line_end": 13900,
+          "omitted_quote_sha256": "9cd5878439dea725b3b1517309b6bce866e4d0928d36b3c6396023b8bd5e4996"
+        },
+        {
+          "id": "BF-D89",
+          "line_start": 13901,
+          "line_end": 13914,
+          "omitted_quote_sha256": "c64e09762493c6758ef5b9ad7ebaea6d44cf694348e11857b45f5d0f2224c794"
+        },
+        {
+          "id": "BF-D90",
+          "line_start": 13915,
+          "line_end": 13924,
+          "omitted_quote_sha256": "965fd6d4d552713ffe18bb76f67c8e0ac507307e05428bfa3b66d391bac9ca6e"
+        },
+        {
+          "id": "BF-D91",
+          "line_start": 13925,
+          "line_end": 13930,
+          "omitted_quote_sha256": "570b3bf8e88d5f2b7efd5547deac0282b82e9342c88a251cc55babc14740cf62"
+        },
+        {
+          "id": "BF-D92",
+          "line_start": 13931,
+          "line_end": 13934,
+          "omitted_quote_sha256": "9a404118dbcf40b5eb0e35ad9db781f89cd598c84baaff52cd8d53c2d9897f8f"
+        },
+        {
+          "id": "BF-D93",
+          "line_start": 13935,
+          "line_end": 13938,
+          "omitted_quote_sha256": "e33ec22b2912207d5bedf5cf7ac26ef13a053cb4fcf838bb4aefff130b55e485"
+        },
+        {
+          "id": "BF-D94",
+          "line_start": 13939,
+          "line_end": 13958,
+          "omitted_quote_sha256": "b8bbf3f3863ec6d8f6ae9e24b3c719decaec1afb9c236cf8c2a09def842efa4b"
+        },
+        {
+          "id": "BF-D95",
+          "line_start": 13959,
+          "line_end": 13992,
+          "omitted_quote_sha256": "f922a75ea19ca78e1b372b89fce4b921f53ee3e687b1896bb36ff7a937a55201"
+        },
+        {
+          "id": "BF-D96",
+          "line_start": 13993,
+          "line_end": 14008,
+          "omitted_quote_sha256": "dfd5d711e383f1bb8eeda0cfe76b104476ce4a7ba46ff85df3bb8bfdbf3a2535"
+        },
+        {
+          "id": "BF-D97",
+          "line_start": 14009,
+          "line_end": 14012,
+          "omitted_quote_sha256": "96196629ad12a474b3eea6c7558ec98cb477032369f78c843c165f2dd7172b8c"
+        },
+        {
+          "id": "BF-D98",
+          "line_start": 14013,
+          "line_end": 14016,
+          "omitted_quote_sha256": "cf28ffa8798f1e4632619e31f687b2d6d979e3acbae3b5d193847810e123b02c"
+        },
+        {
+          "id": "BF-D99",
+          "line_start": 14017,
+          "line_end": 14020,
+          "omitted_quote_sha256": "021cc53a08c6430f6735a2d2bab003344b4e1b2c19fcd5fad38146d68a6954b0"
+        },
+        {
+          "id": "BF-D100",
+          "line_start": 14021,
+          "line_end": 14028,
+          "omitted_quote_sha256": "5c7a186cb969322a0c490473df6c1a80a692c63570657076665916c873ec9815"
+        }
+      ]
+    },
+    {
+      "path": "书籍库/北海闲人/毕法赋全解-正式整理本.md",
+      "sha256": "bbf276518dedf76bf282129b9a6521a98d7b664b86d64ea28538e47a72211bd6",
+      "role": "北海讲解整理本",
+      "line_mode": "universal-newlines; CRLF and remaining CR each become LF",
+      "excerpts": [
+        {
+          "id": "BF-B01",
+          "line_start": 180,
+          "line_end": 359,
+          "omitted_quote_sha256": "ff618be037c3c844b027a6cd1b3a1adcbd82e6e96c2adc8172c3784a71e76375"
+        },
+        {
+          "id": "BF-B02",
+          "line_start": 360,
+          "line_end": 450,
+          "omitted_quote_sha256": "f628d5d8214f95eaea450390ce3cee2355299f68d00fa97ca51d69e86b0600f2"
+        },
+        {
+          "id": "BF-B03",
+          "line_start": 451,
+          "line_end": 601,
+          "omitted_quote_sha256": "23709a8b75dfe570fce4cba36fff530cca22873ce758c64c942fd75e1d75e12b"
+        },
+        {
+          "id": "BF-B04",
+          "line_start": 602,
+          "line_end": 672,
+          "omitted_quote_sha256": "1dc45b3cc3471800168d4e0e490bd0d49afc7e7157dd5484327982372bf2460a"
+        },
+        {
+          "id": "BF-B05",
+          "line_start": 673,
+          "line_end": 779,
+          "omitted_quote_sha256": "2590ffaff11e676bb4fc64a1655a950df108afe6c79a6ad59b933d3d13769c9b"
+        },
+        {
+          "id": "BF-B06",
+          "line_start": 673,
+          "line_end": 779,
+          "omitted_quote_sha256": "2590ffaff11e676bb4fc64a1655a950df108afe6c79a6ad59b933d3d13769c9b"
+        },
+        {
+          "id": "BF-B07",
+          "line_start": 780,
+          "line_end": 851,
+          "omitted_quote_sha256": "7aeaa3e190eb82fa664acc6d99aa770887ffc07b35f91003530afb13850cfb6e"
+        },
+        {
+          "id": "BF-B08",
+          "line_start": 852,
+          "line_end": 927,
+          "omitted_quote_sha256": "3cb7aa0ac22cd23d0ec8c2e58aaf2a996781a9fe28cf1c530da51d999616b6b4"
+        },
+        {
+          "id": "BF-B09",
+          "line_start": 928,
+          "line_end": 991,
+          "omitted_quote_sha256": "0913d15d207886452f8de833f22d59c1482266c2d84f77de34cb1907c35e9ee7"
+        },
+        {
+          "id": "BF-B10",
+          "line_start": 992,
+          "line_end": 1077,
+          "omitted_quote_sha256": "23d107d88dee5f2df949650843b9a376247539d74b734cf23dd00c6e9667282b"
+        },
+        {
+          "id": "BF-B11",
+          "line_start": 1078,
+          "line_end": 1166,
+          "omitted_quote_sha256": "14b683ab1e48e4454e3508aea885e8035a975d104445d514febf20d080d0bb34"
+        },
+        {
+          "id": "BF-B12",
+          "line_start": 1167,
+          "line_end": 1230,
+          "omitted_quote_sha256": "8edc933c46addefd1bb0fbf57e55cba01325705ed91fdfc4f4e20d5360af2e2a"
+        },
+        {
+          "id": "BF-B13",
+          "line_start": 1231,
+          "line_end": 1256,
+          "omitted_quote_sha256": "2db3a443b9e5ccdd65e7a7cb5530015ad668b852e3e193593b3325bf8d763048"
+        },
+        {
+          "id": "BF-B14",
+          "line_start": 1257,
+          "line_end": 1306,
+          "omitted_quote_sha256": "096188a74d8da15f0e961cdded9af30b66b0dd49fa99ee19aac35698fc40f37f"
+        },
+        {
+          "id": "BF-B15",
+          "line_start": 1307,
+          "line_end": 1350,
+          "omitted_quote_sha256": "6a8d13b7d08f3acd0d30287a4ec26af76a56ecdc98780dc2bbfb36d1e98b0fae"
+        },
+        {
+          "id": "BF-B16",
+          "line_start": 1351,
+          "line_end": 1380,
+          "omitted_quote_sha256": "82ab7a9a969226216ae3e32c0635232c67b30ebda84dd5f70054d1c115e51fec"
+        },
+        {
+          "id": "BF-B17",
+          "line_start": 1381,
+          "line_end": 1414,
+          "omitted_quote_sha256": "917e37c56dc7cb2e29297a3897924db414d9f13ee484ab520c19df82f52b8ad8"
+        },
+        {
+          "id": "BF-B18",
+          "line_start": 1415,
+          "line_end": 1444,
+          "omitted_quote_sha256": "45d638d79648a05478ede1417d8d56e14e85e47af23257642db6d2af0b464026"
+        },
+        {
+          "id": "BF-B19",
+          "line_start": 1445,
+          "line_end": 1625,
+          "omitted_quote_sha256": "725d0c1c5388074a98df73ace6987af6fd12d6edc804b371084d91074e44b7ba"
+        },
+        {
+          "id": "BF-B20",
+          "line_start": 1626,
+          "line_end": 1669,
+          "omitted_quote_sha256": "a7a6ee24d9e2859fdca786c9a8afc3b43705f4114e23fac9d7c30f9068b76061"
+        },
+        {
+          "id": "BF-B21",
+          "line_start": 1670,
+          "line_end": 1751,
+          "omitted_quote_sha256": "7e722f6d17c223e82546f09ceded1b1f77284a078f74533b3ca35755472f5baa"
+        },
+        {
+          "id": "BF-B22",
+          "line_start": 1752,
+          "line_end": 1791,
+          "omitted_quote_sha256": "17f6f8a83eace6897021428961f47ae3b06a7b2fa587aa10f9a37acde409e7b0"
+        },
+        {
+          "id": "BF-B23",
+          "line_start": 1792,
+          "line_end": 1831,
+          "omitted_quote_sha256": "bf89bfe6b491397d31bbba9e2396877f15a76ba1da7a971637d3233947511dac"
+        },
+        {
+          "id": "BF-B24",
+          "line_start": 1792,
+          "line_end": 1831,
+          "omitted_quote_sha256": "bf89bfe6b491397d31bbba9e2396877f15a76ba1da7a971637d3233947511dac"
+        },
+        {
+          "id": "BF-B25",
+          "line_start": 1832,
+          "line_end": 1924,
+          "omitted_quote_sha256": "ddaf046254d805116c24c89b098d4afdcc7f24092d411487ec22a390d677fab1"
+        },
+        {
+          "id": "BF-B26",
+          "line_start": 1925,
+          "line_end": 1968,
+          "omitted_quote_sha256": "a5ea592f10aa24a4ac59d351b2de2114a0317bda811096324f232e1740508f9b"
+        },
+        {
+          "id": "BF-B27",
+          "line_start": 1969,
+          "line_end": 2004,
+          "omitted_quote_sha256": "e8f17f20508e328ae6d40d2e381abda318f14fd592a3cb755a05b871d1c265c9"
+        },
+        {
+          "id": "BF-B28",
+          "line_start": 2005,
+          "line_end": 2030,
+          "omitted_quote_sha256": "d5cbb804b4efbc48ee5a61bef61a3a23b6c276d81088b7e99ea16d8fe4282eaa"
+        },
+        {
+          "id": "BF-B29",
+          "line_start": 2031,
+          "line_end": 2068,
+          "omitted_quote_sha256": "e6b343245dce5cd0911ef5e8a109809942ad60dfab9e74de286c5f6392c0093a"
+        },
+        {
+          "id": "BF-B30",
+          "line_start": 2069,
+          "line_end": 2120,
+          "omitted_quote_sha256": "a6bb06bda9367613756896911a53a51e9bd9aaa0f4a2a6d75cc96ba44cc1a170"
+        },
+        {
+          "id": "BF-B31",
+          "line_start": 2121,
+          "line_end": 2151,
+          "omitted_quote_sha256": "62c9f43f842a85e587cfaa899ffdc700dfbe93087e628156d8e970408387eb88"
+        },
+        {
+          "id": "BF-B32",
+          "line_start": 2152,
+          "line_end": 2204,
+          "omitted_quote_sha256": "59f51e0e317b8b6f25f08b7ac3b9085f9d3c274c995946198fe207834cae5637"
+        },
+        {
+          "id": "BF-B33",
+          "line_start": 2205,
+          "line_end": 2226,
+          "omitted_quote_sha256": "d674f447ca150cf33713988926913a5e23362881eb9cc1129f56454da8aa0ac0"
+        },
+        {
+          "id": "BF-B34",
+          "line_start": 2227,
+          "line_end": 2290,
+          "omitted_quote_sha256": "c82583aec0844c5e470417b2bb1ef57603e28fc2c381f84f7a158cf36d0f3383"
+        },
+        {
+          "id": "BF-B35",
+          "line_start": 2291,
+          "line_end": 2327,
+          "omitted_quote_sha256": "4ef282f2e3337ec60b1fa3af2c6a98c05ba8579e049a4fa6c11d7a35731744f9"
+        },
+        {
+          "id": "BF-B36",
+          "line_start": 2328,
+          "line_end": 2399,
+          "omitted_quote_sha256": "3d5e9ae35195f4fd1e3676e9a6c5a7188bcd0a2dc0c83f7bf8ad2a87cbbb509b"
+        },
+        {
+          "id": "BF-B37",
+          "line_start": 2400,
+          "line_end": 2462,
+          "omitted_quote_sha256": "068a2bdbd023c05b170151efa5d7525128b70ad9d5905ec2149300e34f0d26bb"
+        },
+        {
+          "id": "BF-B38",
+          "line_start": 2463,
+          "line_end": 2522,
+          "omitted_quote_sha256": "3f2732c9f4803e634fe45d3e105fe4028c193c0cf1a373a5a40b4ab375dc9fb6"
+        },
+        {
+          "id": "BF-B39",
+          "line_start": 2523,
+          "line_end": 2565,
+          "omitted_quote_sha256": "72e1531eaf01a0dacd9fb68ba21a7134bd3eb8250ad67f6f65def1eb009d933c"
+        },
+        {
+          "id": "BF-B40",
+          "line_start": 2566,
+          "line_end": 2606,
+          "omitted_quote_sha256": "a164ebdd71552d2e1ca068b19520a05b031d45fda6eebdbea0cfec4a03a3f1ea"
+        },
+        {
+          "id": "BF-B41",
+          "line_start": 2607,
+          "line_end": 2620,
+          "omitted_quote_sha256": "10094ee6d8d12c59829b2fca6f6a6db3219aceda27dd0425875d08adeb401028"
+        },
+        {
+          "id": "BF-B42",
+          "line_start": 2621,
+          "line_end": 2632,
+          "omitted_quote_sha256": "3467dc039912ab945972d3e6ea8579df93cd3ae2c8456077edec8e3320ef45b9"
+        },
+        {
+          "id": "BF-B43",
+          "line_start": 2633,
+          "line_end": 2662,
+          "omitted_quote_sha256": "b4065f7fb19aacddf21e548f12a7c8db34003378b12d52b1939a69dc883ff585"
+        },
+        {
+          "id": "BF-B44",
+          "line_start": 2663,
+          "line_end": 2686,
+          "omitted_quote_sha256": "91f7bb94f0899393dca7802a35f910ccc79c9222ac311e183ea3c9ab112f91c5"
+        },
+        {
+          "id": "BF-B45",
+          "line_start": 2687,
+          "line_end": 2700,
+          "omitted_quote_sha256": "2f21befabcd21e577d905526d41b35434f69e9c976567638b6b097bed3c2588d"
+        },
+        {
+          "id": "BF-B46",
+          "line_start": 2701,
+          "line_end": 2730,
+          "omitted_quote_sha256": "11782ff68a487a7ef5d74693c51ab88ed16dc8606d4f8acef50324880adab220"
+        },
+        {
+          "id": "BF-B47",
+          "line_start": 2731,
+          "line_end": 2779,
+          "omitted_quote_sha256": "350a814218af84c30f04b3f6debb7b4b27f10e26ce7aa0d14f1981d419ce4dd4"
+        },
+        {
+          "id": "BF-B48",
+          "line_start": 2780,
+          "line_end": 2798,
+          "omitted_quote_sha256": "e3fbf405b64d4ab45526d53a229ee088ad586b6b2cf9a4d2bcb43ae12df7fc1a"
+        },
+        {
+          "id": "BF-B49",
+          "line_start": 2799,
+          "line_end": 2818,
+          "omitted_quote_sha256": "8b498f275955ab90f8a9400016aa2839a48124018d6224035a9091ebf8e7c820"
+        },
+        {
+          "id": "BF-B50",
+          "line_start": 2819,
+          "line_end": 2830,
+          "omitted_quote_sha256": "e094d4f17466da04dfdacf3fc79613d1617e86b3faf1a6f8817d867f7a6491c2"
+        },
+        {
+          "id": "BF-B51",
+          "line_start": 2831,
+          "line_end": 2868,
+          "omitted_quote_sha256": "af6e029358c3f0f591f087889310d7cb924790a58acfdc2d89236e7cb5c3b748"
+        },
+        {
+          "id": "BF-B52",
+          "line_start": 2869,
+          "line_end": 2876,
+          "omitted_quote_sha256": "6598550b5699e0c2296db6ba34db8d10ed5c0ab0c0b78543f184584ac6762ee7"
+        },
+        {
+          "id": "BF-B53",
+          "line_start": 2877,
+          "line_end": 2902,
+          "omitted_quote_sha256": "1f5ef5033baf94b2e8ffd6f1ca274a7a37b818d542c3a2e7d44a64cb05279548"
+        },
+        {
+          "id": "BF-B54",
+          "line_start": 2903,
+          "line_end": 2934,
+          "omitted_quote_sha256": "6f86807894b8d8c8da4492553a232cb611da1d90eb0833e9ea38725a7efb459f"
+        },
+        {
+          "id": "BF-B55",
+          "line_start": 2935,
+          "line_end": 2973,
+          "omitted_quote_sha256": "905de31e4de022d5798666ca672640d89e3e108b87230490fdbcb376389d8547"
+        },
+        {
+          "id": "BF-B56",
+          "line_start": 2974,
+          "line_end": 3009,
+          "omitted_quote_sha256": "d760dbf3a4a7094c0b0fda700ac90babf36080253e77712f1824dadbc907993e"
+        },
+        {
+          "id": "BF-B57",
+          "line_start": 3010,
+          "line_end": 3077,
+          "omitted_quote_sha256": "92098909d37cb6e642781d3375b43aeca379b3e3654d7b5bd7b76fe769321288"
+        },
+        {
+          "id": "BF-B58",
+          "line_start": 3078,
+          "line_end": 3113,
+          "omitted_quote_sha256": "2b70d21dbe5673d62fea074941f80f4f9311e84ee0621dbd81b41a288c4888e4"
+        },
+        {
+          "id": "BF-B59",
+          "line_start": 3114,
+          "line_end": 3142,
+          "omitted_quote_sha256": "8d5c98470c0f60d1aa2264f0665b88749367aa58d10dc61ba7ffbf53f95cbbfc"
+        },
+        {
+          "id": "BF-B60",
+          "line_start": 3114,
+          "line_end": 3142,
+          "omitted_quote_sha256": "8d5c98470c0f60d1aa2264f0665b88749367aa58d10dc61ba7ffbf53f95cbbfc"
+        },
+        {
+          "id": "BF-B61",
+          "line_start": 3143,
+          "line_end": 3181,
+          "omitted_quote_sha256": "30dc572a2db1ef1c05977e3bb2aa46df9c8c10c8197717d4551e0294fe8384ff"
+        },
+        {
+          "id": "BF-B62",
+          "line_start": 3182,
+          "line_end": 3249,
+          "omitted_quote_sha256": "e1920d1e8e3b6bfda0870f2b6b0a26b422f15b0c8bf05ea1679fcc0081f9c7f0"
+        },
+        {
+          "id": "BF-B63",
+          "line_start": 3250,
+          "line_end": 3275,
+          "omitted_quote_sha256": "3ecb99084fdfcadec8ec15518a3927a05b1a5cb04b413bcfb89360f75034ce30"
+        },
+        {
+          "id": "BF-B64",
+          "line_start": 3276,
+          "line_end": 3297,
+          "omitted_quote_sha256": "5d3c939bebdac9fc16cdc9b8d5bb8c93eda5a5df92fa6c1084710286645d50ce"
+        },
+        {
+          "id": "BF-B65",
+          "line_start": 3298,
+          "line_end": 3311,
+          "omitted_quote_sha256": "503ca01068f0f46ea4be26d3821a4636615655c206dcd2eba03be4cbfb228985"
+        },
+        {
+          "id": "BF-B66",
+          "line_start": 3312,
+          "line_end": 3331,
+          "omitted_quote_sha256": "764f0066ff0e406020c2aae81f648232190bfd3d996d7cf64a7419226bbcfe15"
+        },
+        {
+          "id": "BF-B67",
+          "line_start": 3332,
+          "line_end": 3389,
+          "omitted_quote_sha256": "eb8ac5a1bfd0c63c1dcdb3a047a7dd9b14b438a7770b3116463a347e5f90821d"
+        },
+        {
+          "id": "BF-B68",
+          "line_start": 3390,
+          "line_end": 3423,
+          "omitted_quote_sha256": "53fee2d9f42d548687c5000a30086861ebf0fa800c5edde7445d6b036c4d5e8d"
+        },
+        {
+          "id": "BF-B69",
+          "line_start": 3424,
+          "line_end": 3462,
+          "omitted_quote_sha256": "9bdee5fb1fd28a266349d1b3d27bf2c46762e86a581fa09c428590550dec38ab"
+        },
+        {
+          "id": "BF-B70",
+          "line_start": 3463,
+          "line_end": 3511,
+          "omitted_quote_sha256": "0564e1cf8430c344b11901b2036473941f0355720df4bf5667736a73f5b352c6"
+        },
+        {
+          "id": "BF-B71",
+          "line_start": 3512,
+          "line_end": 3533,
+          "omitted_quote_sha256": "950350335551d93dd9f4e0288844c70dc11302b4d89f216db73ea960995f8523"
+        },
+        {
+          "id": "BF-B72",
+          "line_start": 3534,
+          "line_end": 3568,
+          "omitted_quote_sha256": "b8d2a125a0702ab64e250cd639b476edc8a522bfb94de4f3051bd5a0fe9b6cef"
+        },
+        {
+          "id": "BF-B73",
+          "line_start": 3569,
+          "line_end": 3598,
+          "omitted_quote_sha256": "9c9e7a7db64478fa7b5c8d3538c9c5d122c42a82ebd0689f781183ae6e117cde"
+        },
+        {
+          "id": "BF-B74",
+          "line_start": 3599,
+          "line_end": 3668,
+          "omitted_quote_sha256": "763061c51e6d90db56718a8463d8a6a6ca4fadefef0a2f2fe6629812566e022f"
+        },
+        {
+          "id": "BF-B75",
+          "line_start": 3669,
+          "line_end": 3764,
+          "omitted_quote_sha256": "1672957f53e9f508f9337a3a8eda8fcaaed505aa3c4d77cef280696006e51849"
+        },
+        {
+          "id": "BF-B76",
+          "line_start": 3765,
+          "line_end": 3807,
+          "omitted_quote_sha256": "56f4f29c8bd124d3e52452c3ae40fa51f77fc7e655748feae15183a3bcfe4201"
+        },
+        {
+          "id": "BF-B77",
+          "line_start": 3808,
+          "line_end": 3873,
+          "omitted_quote_sha256": "ea873ba9894973338b2d27485c6d5a1823f35cea04a900cf7fce109bf73aca04"
+        },
+        {
+          "id": "BF-B78",
+          "line_start": 3874,
+          "line_end": 3948,
+          "omitted_quote_sha256": "064c8842645460ab01c588af19639e2a800441d4d7d80f28c0d229ab2070b5a4"
+        },
+        {
+          "id": "BF-B79",
+          "line_start": 3949,
+          "line_end": 4003,
+          "omitted_quote_sha256": "7370836a2343af87f79266b6b827aa7b850c4e69297ea2ad39cda8904a5f48a0"
+        },
+        {
+          "id": "BF-B80",
+          "line_start": 4004,
+          "line_end": 4029,
+          "omitted_quote_sha256": "5f75bad7565b5ac75057f5653f28ee7751c0d3ff101053dc69f44e14e29f830a"
+        },
+        {
+          "id": "BF-B81",
+          "line_start": 4030,
+          "line_end": 4069,
+          "omitted_quote_sha256": "575c774d9fdef9168b8e07c65467ab387ce0ea1c448fe33655097e7c3bba0623"
+        },
+        {
+          "id": "BF-B82",
+          "line_start": 4070,
+          "line_end": 4173,
+          "omitted_quote_sha256": "8e44e4c99c36e5baf3c819105bd273d58fb7039c387c7bf3f49d6eb56d887466"
+        },
+        {
+          "id": "BF-B83",
+          "line_start": 4174,
+          "line_end": 4220,
+          "omitted_quote_sha256": "af602e75547a19e7a2e3f155f3a0d92f406b6b2a6e58760b4aeec85e869a504c"
+        },
+        {
+          "id": "BF-B84",
+          "line_start": 4221,
+          "line_end": 4264,
+          "omitted_quote_sha256": "e6b6e8b6baa17f298161fbde45758bb6565c706302adcf6fa004fbb57bd992f8"
+        },
+        {
+          "id": "BF-B85",
+          "line_start": 4265,
+          "line_end": 4329,
+          "omitted_quote_sha256": "bf32b40be2db9fc22fbe4b8be6c0faf14eec4575a2100a14ac68e3464f8d59be"
+        },
+        {
+          "id": "BF-B86",
+          "line_start": 4330,
+          "line_end": 4357,
+          "omitted_quote_sha256": "26f7cd7c9bed04f3b3c977add223d76a83bf5b1af66c3a6c13752e65c6f3d700"
+        },
+        {
+          "id": "BF-B87",
+          "line_start": 4358,
+          "line_end": 4383,
+          "omitted_quote_sha256": "1f6d72947267679e54843e6f1703d4a1cb125cc9e124e08517992d2d4276b0a9"
+        },
+        {
+          "id": "BF-B88",
+          "line_start": 4384,
+          "line_end": 4409,
+          "omitted_quote_sha256": "70b7327fed0ae8da0d8b6846a8afa4b24a0d15f9418e0f57eb41b8497894d467"
+        },
+        {
+          "id": "BF-B89",
+          "line_start": 4410,
+          "line_end": 4447,
+          "omitted_quote_sha256": "f332b64bfb890d2b412195099b4604ade641f462d093c218c46576415f53d15f"
+        },
+        {
+          "id": "BF-B90",
+          "line_start": 4448,
+          "line_end": 4523,
+          "omitted_quote_sha256": "30bae6993a300cbe1f4068bcfc1da96d65da01011be7b083cd21e52a4e5a7732"
+        },
+        {
+          "id": "BF-B91",
+          "line_start": 4524,
+          "line_end": 4565,
+          "omitted_quote_sha256": "1a5d122a193d77f0a95b321fbfeb05a74e3157a3597fd1232b4d1af862e6e849"
+        },
+        {
+          "id": "BF-B92",
+          "line_start": 4566,
+          "line_end": 4591,
+          "omitted_quote_sha256": "d0d57bf65c4597881f84a7b37c6c39ef13685b93673e582196485d2376d6ea7e"
+        },
+        {
+          "id": "BF-B93",
+          "line_start": 4592,
+          "line_end": 4630,
+          "omitted_quote_sha256": "c7c9a302360daf0ec3f039fae9c64ca813cf22b90d69d2e9a022c48c9812fd3e"
+        },
+        {
+          "id": "BF-B94",
+          "line_start": 4631,
+          "line_end": 4692,
+          "omitted_quote_sha256": "51a1b5e5b5285d17694310df954c8ed60fb9b25cc298e7f2d90b5a494eeea847"
+        },
+        {
+          "id": "BF-B95",
+          "line_start": 4693,
+          "line_end": 4756,
+          "omitted_quote_sha256": "855dc85301d93cc0d7869044a13bd076a387d9134035cdec3437e81d3d71b20f"
+        },
+        {
+          "id": "BF-B96",
+          "line_start": 4757,
+          "line_end": 4790,
+          "omitted_quote_sha256": "3d951090be96d2cc44a3e1f134cd9cf907eea11c777306c63d5b2f51e76583a2"
+        },
+        {
+          "id": "BF-B97",
+          "line_start": 4791,
+          "line_end": 4839,
+          "omitted_quote_sha256": "63c070f35e355eb96be0214cc168ea8110d6ff4b7da237bf4e841ca73aeea6fb"
+        },
+        {
+          "id": "BF-B98",
+          "line_start": 4791,
+          "line_end": 4839,
+          "omitted_quote_sha256": "63c070f35e355eb96be0214cc168ea8110d6ff4b7da237bf4e841ca73aeea6fb"
+        },
+        {
+          "id": "BF-B99",
+          "line_start": 4840,
+          "line_end": 4871,
+          "omitted_quote_sha256": "ce298de1d770ac47787a5dce1c082727ff88eca431bce62615b09e2c8f6ac0a3"
+        },
+        {
+          "id": "BF-B100",
+          "line_start": 4872,
+          "line_end": 4898,
+          "omitted_quote_sha256": "bb8094c02de942dc71ea71f29fd79895ae05c2115297c6b0045fcd5dad38115c"
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "BF02-boundary",
+      "law_number": 2,
+      "name": "首尾相见",
+      "evidence_ids": [
+        "BF-D02"
+      ],
+      "definition": "干支上神分见同旬旬首、旬尾，方向分别注明"
+    },
+    {
+      "id": "BF02-return",
+      "law_number": 2,
+      "name": "回环结构",
+      "evidence_ids": [
+        "BF-D02"
+      ],
+      "definition": "三传各支均见四课上神"
+    },
+    {
+      "id": "BF05-yang",
+      "law_number": 5,
+      "name": "课传全阳",
+      "evidence_ids": [
+        "BF-B06"
+      ],
+      "definition": "四课上神、三传皆阳支"
+    },
+    {
+      "id": "BF06-yin",
+      "law_number": 6,
+      "name": "课传全阴",
+      "evidence_ids": [
+        "BF-B06"
+      ],
+      "definition": "四课上神、三传皆阴支"
+    },
+    {
+      "id": "BF16-empty",
+      "law_number": 16,
+      "name": "空上乘空",
+      "evidence_ids": [
+        "BF-B16"
+      ],
+      "definition": "天空所乘支旬空且见四课上神或三传"
+    },
+    {
+      "id": "BF21-cross",
+      "law_number": 21,
+      "name": "交车六合",
+      "evidence_ids": [
+        "BF-D21",
+        "BF-D22"
+      ],
+      "definition": "干上与支六合、支上与干寄宫六合；干支同宫暂不自动采用"
+    },
+    {
+      "id": "BF22-main",
+      "law_number": 22,
+      "name": "上下皆合主格",
+      "evidence_ids": [
+        "BF-D22"
+      ],
+      "definition": "干支上神六合且干寄宫与日支六合"
+    },
+    {
+      "id": "BF22-vertical",
+      "law_number": 22,
+      "name": "上下俱合格（大全）",
+      "evidence_ids": [
+        "BF-D22"
+      ],
+      "definition": "干寄宫与干上六合且日支与支上六合"
+    },
+    {
+      "id": "BF22-upper",
+      "law_number": 22,
+      "name": "独干支上神六合",
+      "evidence_ids": [
+        "BF-D22"
+      ],
+      "definition": "干支上神六合，仅报告这一层"
+    },
+    {
+      "id": "BF23-to-stem",
+      "law_number": 23,
+      "name": "支传干",
+      "evidence_ids": [
+        "BF-B23"
+      ],
+      "definition": "初传为支上、末传为干上；两上相同不强分方向"
+    },
+    {
+      "id": "BF24-to-branch",
+      "law_number": 24,
+      "name": "干传支",
+      "evidence_ids": [
+        "BF-B23"
+      ],
+      "definition": "初传为干上、末传为支上；两上相同不强分方向"
+    },
+    {
+      "id": "BF26-ding",
+      "law_number": 26,
+      "name": "财乘旬丁",
+      "evidence_ids": [
+        "BF-D26"
+      ],
+      "definition": "日财旬遁丁，且见四课上神或三传"
+    },
+    {
+      "id": "BF26-horse",
+      "law_number": 26,
+      "name": "财乘日驿马",
+      "evidence_ids": [
+        "BF-D26"
+      ],
+      "definition": "日财兼日支驿马，且见四课上神或三传"
+    },
+    {
+      "id": "BF27-drain",
+      "law_number": 27,
+      "name": "三传合局脱干",
+      "evidence_ids": [
+        "BF-D27"
+      ],
+      "definition": "三传三合局且日干生该局；只是传脱分支"
+    },
+    {
+      "id": "BF31-chain",
+      "law_number": 31,
+      "name": "三传递生",
+      "evidence_ids": [
+        "BF-B31",
+        "BF-D31"
+      ],
+      "definition": "初生中生末或末生中生初；另核终点是否生日干"
+    },
+    {
+      "id": "BF32-chain",
+      "law_number": 32,
+      "name": "三传递克",
+      "evidence_ids": [
+        "BF-B32",
+        "BF-D32"
+      ],
+      "definition": "初克中克末或末克中克初；另核终点是否克日干"
+    },
+    {
+      "id": "BF37-assist",
+      "law_number": 37,
+      "name": "末生初",
+      "evidence_ids": [
+        "BF-B37",
+        "BF-D37"
+      ],
+      "definition": "末传生初传；按初对日干关系分等"
+    },
+    {
+      "id": "BF41-luma",
+      "law_number": 41,
+      "name": "干支逢禄马",
+      "evidence_ids": [
+        "BF-D41"
+      ],
+      "definition": "干上为日支驿马且支上为日干禄"
+    },
+    {
+      "id": "BF47-prison",
+      "law_number": 47,
+      "name": "贵临辰戌",
+      "evidence_ids": [
+        "BF-D47"
+      ],
+      "definition": "实际昼夜贵人临地盘辰戌；临身、入宅与普通入狱分列"
+    },
+    {
+      "id": "BF51-gate",
+      "law_number": 51,
+      "name": "魁度天门发用",
+      "evidence_ids": [
+        "BF-D51"
+      ],
+      "definition": "戌加亥且戌为初传"
+    },
+    {
+      "id": "BF52-gate",
+      "law_number": 52,
+      "name": "罡塞鬼户",
+      "evidence_ids": [
+        "BF-D52"
+      ],
+      "definition": "辰加寅，不要求入传"
+    },
+    {
+      "id": "BF61-tomb",
+      "law_number": 61,
+      "name": "墓虎加干",
+      "evidence_ids": [
+        "BF-D61"
+      ],
+      "definition": "白虎乘日五行墓神且临干寄宫；不涉及未给年命的旁格"
+    },
+    {
+      "id": "BF69-hidden",
+      "law_number": 69,
+      "name": "虎乘遁鬼",
+      "evidence_ids": [
+        "BF-D69",
+        "BF-B69"
+      ],
+      "definition": "白虎所乘支旬遁干克日干且见课传"
+    },
+    {
+      "id": "BF69-plain-hidden",
+      "law_number": 69,
+      "name": "干明支暗二鬼",
+      "evidence_ids": [
+        "BF-D69"
+      ],
+      "definition": "干上神克日干、支上旬遁干克日干"
+    },
+    {
+      "id": "BF69-hidden-plain",
+      "law_number": 69,
+      "name": "干暗支明二鬼",
+      "evidence_ids": [
+        "BF-B69"
+      ],
+      "definition": "干上旬遁干克日干、支上神克日干"
+    },
+    {
+      "id": "BF70-two",
+      "law_number": 70,
+      "name": "鬼临三四",
+      "evidence_ids": [
+        "BF-D70"
+      ],
+      "definition": "第三、四课上神均为日鬼"
+    },
+    {
+      "id": "BF77-cross",
+      "law_number": 77,
+      "name": "互生结构",
+      "evidence_ids": [
+        "BF-D77"
+      ],
+      "definition": "干上生日支且支上生日干"
+    },
+    {
+      "id": "BF77-each",
+      "law_number": 77,
+      "name": "俱生结构",
+      "evidence_ids": [
+        "BF-D77"
+      ],
+      "definition": "干上生日干且支上生日支"
+    },
+    {
+      "id": "BF83-call",
+      "law_number": 83,
+      "name": "三六相呼",
+      "evidence_ids": [
+        "BF-B83"
+      ],
+      "definition": "三传三合局且局中神与干上或支上六合"
+    },
+    {
+      "id": "BF85-clamp",
+      "law_number": 85,
+      "name": "初遭夹克",
+      "evidence_ids": [
+        "BF-B85"
+      ],
+      "definition": "初传同时受地盘与所乘天将五行克"
+    },
+    {
+      "id": "BF86-internal",
+      "law_number": 86,
+      "name": "将逢内战",
+      "evidence_ids": [
+        "BF-B86"
+      ],
+      "definition": "地盘克天盘支、天盘支克所乘将，且该支见课传"
+    },
+    {
+      "id": "BF91-tiger",
+      "law_number": 91,
+      "name": "虎乘日鬼",
+      "evidence_ids": [
+        "BF-B91",
+        "BF-D61"
+      ],
+      "definition": "白虎乘日鬼且见课传；临干、发用、入传位置分列"
+    },
+    {
+      "id": "BF01-stem",
+      "law_number": 1,
+      "name": "初末引从干上",
+      "evidence_ids": [
+        "BF-B01",
+        "BF-D01"
+      ],
+      "definition": "初末分居干上神前后一辰",
+      "extended": true,
+      "operation": "bracket",
+      "target": "stem"
+    },
+    {
+      "id": "BF01-branch",
+      "law_number": 1,
+      "name": "初末引从支上",
+      "evidence_ids": [
+        "BF-B01",
+        "BF-D01"
+      ],
+      "definition": "初末分居支上神前后一辰",
+      "extended": true,
+      "operation": "bracket",
+      "target": "branch"
+    },
+    {
+      "id": "BF03-curtain",
+      "law_number": 3,
+      "name": "帘幕贵人临干",
+      "evidence_ids": [
+        "BF-B03",
+        "BF-D03"
+      ],
+      "definition": "本日另一昼夜贵人支临干；另贵查当前已采用贵人表",
+      "extended": true,
+      "operation": "curtain"
+    },
+    {
+      "id": "BF04-usher",
+      "law_number": 4,
+      "name": "催官使者临干",
+      "evidence_ids": [
+        "BF-B04",
+        "BF-D04"
+      ],
+      "definition": "日鬼乘实际白虎临日干；与91、61虎鬼同象去重",
+      "extended": true,
+      "operation": "usher"
+    },
+    {
+      "id": "BF04-warrant",
+      "law_number": 4,
+      "name": "催官符结构",
+      "evidence_ids": [
+        "BF-B04",
+        "BF-D04"
+      ],
+      "definition": "日鬼临干，三传合财局生该鬼；赴任用途另核",
+      "extended": true,
+      "operation": "warrant"
+    },
+    {
+      "id": "BF07-lu",
+      "law_number": 7,
+      "name": "旺禄临干",
+      "evidence_ids": [
+        "BF-B07",
+        "BF-D07"
+      ],
+      "definition": "乙卯、丁午、己午、辛酉、癸子之禄临干；空闭口仍列限制",
+      "extended": true,
+      "operation": "lu-strong"
+    },
+    {
+      "id": "BF08-lu",
+      "law_number": 8,
+      "name": "日禄临支",
+      "evidence_ids": [
+        "BF-B08",
+        "BF-D08"
+      ],
+      "definition": "日干禄临日支；不能由标题断权摄不正",
+      "extended": true,
+      "operation": "lu-branch"
+    },
+    {
+      "id": "BF09-routes",
+      "law_number": 9,
+      "name": "避难逃生取舍核查",
+      "evidence_ids": [
+        "BF-B09",
+        "BF-D09"
+      ],
+      "definition": "比较干上、支上、干寄宫所坐地与三传的生财禄、克墓脱空；需依本问选择可走路径",
+      "extended": true,
+      "operation": "method"
+    },
+    {
+      "id": "BF10-wheel",
+      "law_number": 10,
+      "name": "斫轮基本结构",
+      "evidence_ids": [
+        "BF-B10",
+        "BF-D10"
+      ],
+      "definition": "卯加申发用；再区分卯自空与坐空",
+      "extended": true,
+      "operation": "wheel"
+    },
+    {
+      "id": "BF10-rotten",
+      "law_number": 10,
+      "name": "朽木难雕",
+      "evidence_ids": [
+        "BF-B10",
+        "BF-D10"
+      ],
+      "definition": "卯加申发用且卯旬空；坐空单列不混称朽木",
+      "extended": true,
+      "operation": "rotten"
+    },
+    {
+      "id": "BF11-rescue",
+      "law_number": 11,
+      "name": "课传鬼与子孙制鬼",
+      "evidence_ids": [
+        "BF-B11",
+        "BF-D11"
+      ],
+      "definition": "相关课传有日鬼、子孙能克该鬼；只确认关系不宣布获救",
+      "extended": true,
+      "operation": "rescue"
+    },
+    {
+      "id": "BF11-ghost-parent",
+      "law_number": 11,
+      "name": "传鬼为生",
+      "evidence_ids": [
+        "BF-B11",
+        "BF-D11"
+      ],
+      "definition": "三传合鬼局，干上或支上父母承接局生",
+      "extended": true,
+      "operation": "group-parent"
+    },
+    {
+      "id": "BF12-fox",
+      "law_number": 12,
+      "name": "狐假虎威",
+      "evidence_ids": [
+        "BF-B12",
+        "BF-D12"
+      ],
+      "definition": "干上鬼或脱气，地盘干寄宫克制干上神；离位后的作用由AI判断",
+      "extended": true,
+      "operation": "fox"
+    },
+    {
+      "id": "BF13-season",
+      "law_number": 13,
+      "name": "三传鬼局当四时旺",
+      "evidence_ids": [
+        "BF-B13",
+        "BF-D13"
+      ],
+      "definition": "三传合鬼局且其五行为本季旺气；只确认季令，不承诺不侵",
+      "extended": true,
+      "operation": "ghost-season"
+    },
+    {
+      "id": "BF14-wealth-season",
+      "law_number": 14,
+      "name": "传财当令旺相",
+      "evidence_ids": [
+        "BF-B14",
+        "BF-D14"
+      ],
+      "definition": "三传合财局，按春木夏火秋金冬水之旺相核实；还须比较日主承受能力",
+      "extended": true,
+      "operation": "wealth-season"
+    },
+    {
+      "id": "BF15-double",
+      "law_number": 15,
+      "name": "脱上逢脱",
+      "evidence_ids": [
+        "BF-B15",
+        "BF-D15"
+      ],
+      "definition": "干生日上，日上又生所乘天将",
+      "extended": true,
+      "operation": "double-drain"
+    },
+    {
+      "id": "BF15-thief",
+      "law_number": 15,
+      "name": "脱盗乘玄",
+      "evidence_ids": [
+        "BF-B15",
+        "BF-D15"
+      ],
+      "definition": "干上子孙乘玄武",
+      "extended": true,
+      "operation": "drain-thief"
+    },
+    {
+      "id": "BF17-advance",
+      "law_number": 17,
+      "name": "进茹逢空",
+      "evidence_ids": [
+        "BF-B17",
+        "BF-D17"
+      ],
+      "definition": "三传依次进一辰，至少一传旬空或坐空；是否宜退仍核退路",
+      "extended": true,
+      "operation": "advance-void"
+    },
+    {
+      "id": "BF18-retreat",
+      "law_number": 18,
+      "name": "退茹逢空",
+      "evidence_ids": [
+        "BF-B18",
+        "BF-D18"
+      ],
+      "definition": "三传依次退一辰，至少一传旬空或坐空；全空另列，不混后旬空",
+      "extended": true,
+      "operation": "retreat-void"
+    },
+    {
+      "id": "BF19-stem-fetus",
+      "law_number": 19,
+      "name": "干胎财兼月生气",
+      "evidence_ids": [
+        "BF-B19",
+        "BF-D19"
+      ],
+      "definition": "本段五行胎：木酉火子金卯水午土子午；干胎作财兼月生气且见干支上或三传",
+      "extended": true,
+      "operation": "fetus",
+      "side": "stem",
+      "dead": false
+    },
+    {
+      "id": "BF19-branch-fetus",
+      "law_number": 19,
+      "name": "支胎兼月生气",
+      "evidence_ids": [
+        "BF-B19",
+        "BF-D19"
+      ],
+      "definition": "支五行胎兼月生气，见干支上或三传；不强制日财",
+      "extended": true,
+      "operation": "fetus",
+      "side": "branch",
+      "dead": false
+    },
+    {
+      "id": "BF20-fetus-dead",
+      "law_number": 20,
+      "name": "干胎财兼月死气",
+      "evidence_ids": [
+        "BF-B20",
+        "BF-D20"
+      ],
+      "definition": "干胎作财兼月死气，见干支上或三传；孕产阶段另核",
+      "extended": true,
+      "operation": "fetus",
+      "side": "stem",
+      "dead": true
+    },
+    {
+      "id": "BF25-ding",
+      "law_number": 25,
+      "name": "金日逢旬丁",
+      "evidence_ids": [
+        "BF-B25",
+        "BF-D25"
+      ],
+      "definition": "庚辛日，旬遁丁见干支上或三传；不能由此自动断凶动",
+      "extended": true,
+      "operation": "metal-ding"
+    },
+    {
+      "id": "BF28-real-wealth",
+      "law_number": 28,
+      "name": "鬼局财实鬼空",
+      "evidence_ids": [
+        "BF-B28",
+        "BF-D28"
+      ],
+      "definition": "三传合鬼局，其中两位空陷，唯一不空陷位作日财",
+      "extended": true,
+      "operation": "ghost-wealth"
+    },
+    {
+      "id": "BF29-main",
+      "law_number": 29,
+      "name": "局生一方而脱另一方",
+      "evidence_ids": [
+        "BF-B29",
+        "BF-D29"
+      ],
+      "definition": "三传合局生日干，日支又生该局",
+      "extended": true,
+      "operation": "group-house-drain"
+    },
+    {
+      "id": "BF30-main",
+      "law_number": 30,
+      "name": "局生一方而脱另一方",
+      "evidence_ids": [
+        "BF-B30",
+        "BF-D30"
+      ],
+      "definition": "三传合局生日支，日干又生该局",
+      "extended": true,
+      "operation": "group-stem-drain"
+    },
+    {
+      "id": "BF33-birth-tomb",
+      "law_number": 33,
+      "name": "长生传墓",
+      "evidence_ids": [
+        "BF-B33",
+        "BF-D33"
+      ],
+      "definition": "初为日五行长生，末为日五行墓；不混通用阴干逆行法",
+      "extended": true,
+      "operation": "birth-tomb",
+      "reverse": false
+    },
+    {
+      "id": "BF33-tomb-birth",
+      "law_number": 33,
+      "name": "墓传长生",
+      "evidence_ids": [
+        "BF-B33",
+        "BF-D33"
+      ],
+      "definition": "初日五行墓，末日五行长生",
+      "extended": true,
+      "operation": "birth-tomb",
+      "reverse": true
+    },
+    {
+      "id": "BF34-ghost-child",
+      "law_number": 34,
+      "name": "初鬼末子孙",
+      "evidence_ids": [
+        "BF-B34",
+        "BF-D34"
+      ],
+      "definition": "初传为日鬼、末传为日子孙；兼列末能制初，不自动断先凶后吉",
+      "extended": true,
+      "operation": "ghost-child"
+    },
+    {
+      "id": "BF34-two-edged",
+      "law_number": 34,
+      "name": "两面刀（戊日伏吟）",
+      "evidence_ids": [
+        "BF-B34",
+        "BF-D34"
+      ],
+      "definition": "戊日天地盘伏吟、三传巳申寅；末鬼生初且克干",
+      "extended": true,
+      "operation": "two-edged"
+    },
+    {
+      "id": "BF35-each",
+      "law_number": 35,
+      "name": "各脱",
+      "evidence_ids": [
+        "BF-B35",
+        "BF-D35"
+      ],
+      "definition": "干上对日干、支上对日支分别为脱；五行十二气专项，土随水，不改U通用天干气",
+      "extended": true,
+      "operation": "upper-pair",
+      "relation": "drain",
+      "cross": false
+    },
+    {
+      "id": "BF35-cross",
+      "law_number": 35,
+      "name": "互脱",
+      "evidence_ids": [
+        "BF-B35",
+        "BF-D35"
+      ],
+      "definition": "干上对日支、支上对日干分别为脱；五行十二气专项，土随水，不改U通用天干气",
+      "extended": true,
+      "operation": "upper-pair",
+      "relation": "drain",
+      "cross": true
+    },
+    {
+      "id": "BF36-each",
+      "law_number": 36,
+      "name": "各败",
+      "evidence_ids": [
+        "BF-B36",
+        "BF-D36"
+      ],
+      "definition": "干上对日干、支上对日支分别为败；五行十二气专项，土随水，不改U通用天干气",
+      "extended": true,
+      "operation": "upper-pair",
+      "relation": "bath",
+      "cross": false
+    },
+    {
+      "id": "BF36-cross",
+      "law_number": 36,
+      "name": "互败",
+      "evidence_ids": [
+        "BF-B36",
+        "BF-D36"
+      ],
+      "definition": "干上对日支、支上对日干分别为败；五行十二气专项，土随水，不改U通用天干气",
+      "extended": true,
+      "operation": "upper-pair",
+      "relation": "bath",
+      "cross": true
+    },
+    {
+      "id": "BF63-each",
+      "law_number": 63,
+      "name": "各伤",
+      "evidence_ids": [
+        "BF-B63",
+        "BF-D63"
+      ],
+      "definition": "干上对日干、支上对日支分别为伤；五行十二气专项，土随水，不改U通用天干气",
+      "extended": true,
+      "operation": "upper-pair",
+      "relation": "attack",
+      "cross": false
+    },
+    {
+      "id": "BF78-each",
+      "law_number": 78,
+      "name": "各旺",
+      "evidence_ids": [
+        "BF-B78",
+        "BF-D78"
+      ],
+      "definition": "干上对日干、支上对日支分别为旺；五行十二气专项，土随水，不改U通用天干气",
+      "extended": true,
+      "operation": "upper-pair",
+      "relation": "peak",
+      "cross": false
+    },
+    {
+      "id": "BF78-cross",
+      "law_number": 78,
+      "name": "互旺",
+      "evidence_ids": [
+        "BF-B78",
+        "BF-D78"
+      ],
+      "definition": "干上对日支、支上对日干分别为旺；五行十二气专项，土随水，不改U通用天干气",
+      "extended": true,
+      "operation": "upper-pair",
+      "relation": "peak",
+      "cross": true
+    },
+    {
+      "id": "BF79-each",
+      "law_number": 79,
+      "name": "各绝",
+      "evidence_ids": [
+        "BF-B79",
+        "BF-D79"
+      ],
+      "definition": "干上对日干、支上对日支分别为绝；五行十二气专项，土随水，不改U通用天干气",
+      "extended": true,
+      "operation": "upper-pair",
+      "relation": "end",
+      "cross": false
+    },
+    {
+      "id": "BF79-cross",
+      "law_number": 79,
+      "name": "互绝",
+      "evidence_ids": [
+        "BF-B79",
+        "BF-D79"
+      ],
+      "definition": "干上对日支、支上对日干分别为绝；五行十二气专项，土随水，不改U通用天干气",
+      "extended": true,
+      "operation": "upper-pair",
+      "relation": "end",
+      "cross": true
+    },
+    {
+      "id": "BF80-each",
+      "law_number": 80,
+      "name": "各死",
+      "evidence_ids": [
+        "BF-B80",
+        "BF-D80"
+      ],
+      "definition": "干上对日干、支上对日支分别为死；五行十二气专项，土随水，不改U通用天干气",
+      "extended": true,
+      "operation": "upper-pair",
+      "relation": "death",
+      "cross": false
+    },
+    {
+      "id": "BF80-cross",
+      "law_number": 80,
+      "name": "互死",
+      "evidence_ids": [
+        "BF-B80",
+        "BF-D80"
+      ],
+      "definition": "干上对日支、支上对日干分别为死；五行十二气专项，土随水，不改U通用天干气",
+      "extended": true,
+      "operation": "upper-pair",
+      "relation": "death",
+      "cross": true
+    },
+    {
+      "id": "BF88-each",
+      "law_number": 88,
+      "name": "各墓",
+      "evidence_ids": [
+        "BF-B88",
+        "BF-D88"
+      ],
+      "definition": "干上对日干、支上对日支分别为墓；五行十二气专项，土随水，不改U通用天干气",
+      "extended": true,
+      "operation": "upper-pair",
+      "relation": "tomb",
+      "cross": false
+    },
+    {
+      "id": "BF88-cross",
+      "law_number": 88,
+      "name": "互墓",
+      "evidence_ids": [
+        "BF-B88",
+        "BF-D88"
+      ],
+      "definition": "干上对日支、支上对日干分别为墓；五行十二气专项，土随水，不改U通用天干气",
+      "extended": true,
+      "operation": "upper-pair",
+      "relation": "tomb",
+      "cross": true
+    },
+    {
+      "id": "BF38-tail-head",
+      "law_number": 38,
+      "name": "旬尾加旬首",
+      "evidence_ids": [
+        "BF-B38",
+        "BF-D38"
+      ],
+      "definition": "天盘旬尾临地盘旬首；不强制发用，发用与否另列",
+      "extended": true,
+      "operation": "tail-head"
+    },
+    {
+      "id": "BF38-head-thief",
+      "law_number": 38,
+      "name": "天盘旬首乘玄武（北海）",
+      "evidence_ids": [
+        "BF-B38",
+        "BF-D38"
+      ],
+      "definition": "天盘旬首乘玄武；标明与大全地盘旬首乘玄不同取法",
+      "extended": true,
+      "operation": "head-thief"
+    },
+    {
+      "id": "BF38-ground-head-thief",
+      "law_number": 38,
+      "name": "地盘旬首上乘玄武（大全）",
+      "evidence_ids": [
+        "BF-B38",
+        "BF-D38"
+      ],
+      "definition": "玄武所临地盘为旬首；不混天盘旬首乘玄",
+      "extended": true,
+      "operation": "ground-head-thief"
+    },
+    {
+      "id": "BF38-closed-lu",
+      "law_number": 38,
+      "name": "日禄作旬尾",
+      "evidence_ids": [
+        "BF-B38",
+        "BF-D38"
+      ],
+      "definition": "日禄为本旬旬尾；按大全此旁格可全盘核，不虚填财或其他类神",
+      "extended": true,
+      "operation": "closed-lu"
+    },
+    {
+      "id": "BF38-closed-wealth",
+      "law_number": 38,
+      "name": "课传财作旬尾",
+      "evidence_ids": [
+        "BF-B38",
+        "BF-D38"
+      ],
+      "definition": "旬尾作日财并见干支上或三传；此为旬尾旁义，不宣称标准闭口全具",
+      "extended": true,
+      "operation": "closed-wealth"
+    },
+    {
+      "id": "BF39-sun-thief",
+      "law_number": 39,
+      "name": "玄武与太阳邻接",
+      "evidence_ids": [
+        "BF-B39",
+        "BF-D39"
+      ],
+      "definition": "玄武乘支、所临地、直接阴神见月将分别标记；真实日照条件仍未核实，列候选",
+      "extended": true,
+      "operation": "sun-thief"
+    },
+    {
+      "id": "BF40-queen-match",
+      "law_number": 40,
+      "name": "后合分居干支",
+      "evidence_ids": [
+        "BF-B40",
+        "BF-D40"
+      ],
+      "definition": "干支上分乘实际天后、六合；不推断私情",
+      "extended": true,
+      "operation": "queen-match"
+    },
+    {
+      "id": "BF40-queen-trans",
+      "law_number": 40,
+      "name": "后合同入三传",
+      "evidence_ids": [
+        "BF-B40",
+        "BF-D40"
+      ],
+      "definition": "实际天后与六合同入三传；次序另列，不推断私情",
+      "extended": true,
+      "operation": "queen-trans"
+    },
+    {
+      "id": "BF42-xun",
+      "law_number": 42,
+      "name": "三奇（旬遁）",
+      "evidence_ids": [
+        "BF-B42",
+        "BF-D42"
+      ],
+      "definition": "三传遁干集齐甲戊庚或乙丙丁；两种遁法各自计算，不拼接",
+      "extended": true,
+      "operation": "three-wonders",
+      "mode": "xun"
+    },
+    {
+      "id": "BF42-five-zi",
+      "law_number": 42,
+      "name": "三奇（五子元遁）",
+      "evidence_ids": [
+        "BF-B42",
+        "BF-D42"
+      ],
+      "definition": "三传遁干集齐甲戊庚或乙丙丁；两种遁法各自计算，不拼接",
+      "extended": true,
+      "operation": "three-wonders",
+      "mode": "five-zi"
+    },
+    {
+      "id": "BF43-harm",
+      "law_number": 43,
+      "name": "害干上贵",
+      "evidence_ids": [
+        "BF-B43",
+        "BF-D43"
+      ],
+      "definition": "实际贵人临干，初传与该贵人支六害；不以害另一贵人替代",
+      "extended": true,
+      "operation": "harm-noble"
+    },
+    {
+      "id": "BF44-crowd",
+      "law_number": 44,
+      "name": "遍地贵人基本例",
+      "evidence_ids": [
+        "BF-B44",
+        "BF-D44"
+      ],
+      "definition": "干支上分两贵且初、中又分两贵；按大全丁酉例取严格基本条件",
+      "extended": true,
+      "operation": "crowd-noble"
+    },
+    {
+      "id": "BF45-stack",
+      "law_number": 45,
+      "name": "昼夜贵相加入课传",
+      "evidence_ids": [
+        "BF-B45",
+        "BF-D45"
+      ],
+      "definition": "昼贵支与夜贵支天地相加，且上支见干支上或三传",
+      "extended": true,
+      "operation": "stack-noble"
+    },
+    {
+      "id": "BF45-cover",
+      "law_number": 45,
+      "name": "两贵覆干支",
+      "evidence_ids": [
+        "BF-B45",
+        "BF-D45"
+      ],
+      "definition": "干支上分见同日昼、夜贵支；实际天乙只依本盘昼夜",
+      "extended": true,
+      "operation": "cover-noble"
+    },
+    {
+      "id": "BF46-mismatch",
+      "law_number": 46,
+      "name": "贵人差迭",
+      "evidence_ids": [
+        "BF-B46",
+        "BF-D46"
+      ],
+      "definition": "昼贵支临酉至寅夜方、夜贵支临卯至申昼方；这是方位分类，不代替实际日出入",
+      "extended": true,
+      "operation": "mismatch-noble"
+    },
+    {
+      "id": "BF48-ghost",
+      "law_number": 48,
+      "name": "鬼乘实际天乙",
+      "evidence_ids": [
+        "BF-B48",
+        "BF-D48"
+      ],
+      "definition": "实际贵人所乘支为日鬼，见干支上或三传",
+      "extended": true,
+      "operation": "noble-ghost"
+    },
+    {
+      "id": "BF49-restrained",
+      "law_number": 49,
+      "name": "两贵各受地克",
+      "evidence_ids": [
+        "BF-B49",
+        "BF-D49"
+      ],
+      "definition": "本日昼夜贵支各被自身所临地盘克；原文不要求入传",
+      "extended": true,
+      "operation": "noble-restrained"
+    },
+    {
+      "id": "BF50-empty",
+      "law_number": 50,
+      "name": "二贵皆空陷",
+      "evidence_ids": [
+        "BF-B50",
+        "BF-D50"
+      ],
+      "definition": "昼夜贵支分别自空或坐空，两者均须空陷；一贵空不算二贵皆空",
+      "extended": true,
+      "operation": "noble-void"
+    },
+    {
+      "id": "BF53-snake",
+      "law_number": 53,
+      "name": "两蛇夹墓基本结构",
+      "evidence_ids": [
+        "BF-B53",
+        "BF-D53"
+      ],
+      "definition": "日五行墓神临地盘巳且乘实际螣蛇；临干另列",
+      "extended": true,
+      "operation": "snake-tomb"
+    },
+    {
+      "id": "BF54-tiger",
+      "law_number": 54,
+      "name": "柔日虎视复见虎",
+      "evidence_ids": [
+        "BF-B54",
+        "BF-D54"
+      ],
+      "definition": "柔日昴星，课传再见实际白虎；申寅旁象不混实际白虎",
+      "extended": true,
+      "operation": "tiger-star"
+    },
+    {
+      "id": "BF55-each",
+      "law_number": 55,
+      "name": "各网",
+      "evidence_ids": [
+        "BF-B55",
+        "BF-D55"
+      ],
+      "definition": "干支上分别乘对方/自身前一辰，标明空与可冲解位置",
+      "extended": true,
+      "operation": "net",
+      "cross": false
+    },
+    {
+      "id": "BF55-cross",
+      "law_number": 55,
+      "name": "互网",
+      "evidence_ids": [
+        "BF-B55",
+        "BF-D55"
+      ],
+      "definition": "干支上分别乘对方/自身前一辰，标明空与可冲解位置",
+      "extended": true,
+      "operation": "net",
+      "cross": true
+    },
+    {
+      "id": "BF56-life",
+      "law_number": 56,
+      "name": "本命墓覆干候选",
+      "evidence_ids": [
+        "BF-B56",
+        "BF-D56"
+      ],
+      "definition": "日墓临干，且本人已核本命支为该墓；缺本人身份或本命不判成格",
+      "extended": true,
+      "operation": "life-net"
+    },
+    {
+      "id": "BF57-cost",
+      "law_number": 57,
+      "name": "生空与鬼脱对照",
+      "evidence_ids": [
+        "BF-B57",
+        "BF-D57"
+      ],
+      "definition": "干支上有父母空陷；四课或三传再见鬼/脱（原文明看二四课）；是否实另核，不因古例概括抹掉鬼的坐空",
+      "extended": true,
+      "operation": "cost"
+    },
+    {
+      "id": "BF58-broken",
+      "law_number": 58,
+      "name": "用破且中末无依",
+      "evidence_ids": [
+        "BF-B58",
+        "BF-D58"
+      ],
+      "definition": "初为财禄父母而空陷或受上下夹克，中末各为鬼脱或空陷；仅基本分支",
+      "extended": true,
+      "operation": "broken-use"
+    },
+    {
+      "id": "BF59-canopy",
+      "law_number": 59,
+      "name": "华盖兼日墓临干发用",
+      "evidence_ids": [
+        "BF-B59",
+        "BF-D59"
+      ],
+      "definition": "日支三合华盖为日五行墓，临干且发用；单墓不混华盖",
+      "extended": true,
+      "operation": "canopy"
+    },
+    {
+      "id": "BF60-sun-house",
+      "law_number": 60,
+      "name": "太阳临支",
+      "evidence_ids": [
+        "BF-B60",
+        "BF-D60"
+      ],
+      "definition": "月将临日支；实际照耀与占类用途另核，不直断光辉",
+      "extended": true,
+      "operation": "sun-house"
+    },
+    {
+      "id": "BF62-house",
+      "law_number": 62,
+      "name": "干墓或支墓乘虎临支",
+      "evidence_ids": [
+        "BF-B62",
+        "BF-D62"
+      ],
+      "definition": "日墓或支墓乘实际白虎临日支；克支与月将例外另列",
+      "extended": true,
+      "operation": "house-tomb-tiger"
+    },
+    {
+      "id": "BF64-mutual-attack",
+      "law_number": 64,
+      "name": "交互克（芜淫结构）",
+      "evidence_ids": [
+        "BF-B64",
+        "BF-D64"
+      ],
+      "definition": "干上克支、支上克干；不推断婚外私情",
+      "extended": true,
+      "operation": "mutual-attack"
+    },
+    {
+      "id": "BF64-separation",
+      "law_number": 64,
+      "name": "交互下克上（解离结构）",
+      "evidence_ids": [
+        "BF-B64",
+        "BF-D64"
+      ],
+      "definition": "干克支上、支克干上；事项与阶段另核",
+      "extended": true,
+      "operation": "separation"
+    },
+    {
+      "id": "BF65-gate",
+      "law_number": 65,
+      "name": "干墓兼季关发用",
+      "evidence_ids": [
+        "BF-B65",
+        "BF-D65"
+      ],
+      "definition": "初传为日五行墓并当季关神：春丑夏辰秋未冬戌；列发自哪课",
+      "extended": true,
+      "operation": "season-gate"
+    },
+    {
+      "id": "BF66-wealth-tomb",
+      "law_number": 66,
+      "name": "支墓作日财发用",
+      "evidence_ids": [
+        "BF-B66",
+        "BF-D66"
+      ],
+      "definition": "日支五行墓为日财且发用；不能由此概断行程",
+      "extended": true,
+      "operation": "house-wealth-tomb"
+    },
+    {
+      "id": "BF67-carrier",
+      "law_number": 67,
+      "name": "白虎乘神所克五行",
+      "evidence_ids": [
+        "BF-B67",
+        "BF-D67"
+      ],
+      "definition": "白虎见干支上或三传，计算所乘支克何五行；疾病类仍须人事与其他依据，不自动病证",
+      "extended": true,
+      "operation": "tiger-carrier"
+    },
+    {
+      "id": "BF68-rescue",
+      "law_number": 68,
+      "name": "制鬼位置",
+      "evidence_ids": [
+        "BF-B68",
+        "BF-D68"
+      ],
+      "definition": "干支上或三传有日鬼与制鬼子孙；空实坐地和位置随条目交接，不保证奏效",
+      "extended": true,
+      "operation": "rescue"
+    },
+    {
+      "id": "BF71-illness",
+      "law_number": 71,
+      "name": "岁病符克宅",
+      "evidence_ids": [
+        "BF-B71",
+        "BF-D71"
+      ],
+      "definition": "旧太岁支临日支且克日支；必须有岁支",
+      "extended": true,
+      "operation": "illness"
+    },
+    {
+      "id": "BF72-mourning",
+      "law_number": 72,
+      "name": "丧吊全逢",
+      "evidence_ids": [
+        "BF-B72",
+        "BF-D72"
+      ],
+      "definition": "岁前二丧门、岁后二吊客，同见干支上或三传；不能由标题宣告亲人死亡",
+      "extended": true,
+      "operation": "mourning"
+    },
+    {
+      "id": "BF73-return-clamp",
+      "law_number": 73,
+      "name": "初传克处回归又受克",
+      "evidence_ids": [
+        "BF-B73",
+        "BF-D73"
+      ],
+      "definition": "初传受所临下位克（临干以日干论），回其地盘本宫又被上神克",
+      "extended": true,
+      "operation": "return-clamp"
+    },
+    {
+      "id": "BF74-all-void",
+      "law_number": 74,
+      "name": "三传全空陷",
+      "evidence_ids": [
+        "BF-B74",
+        "BF-D74"
+      ],
+      "definition": "三传每位各自旬空或坐空；保留具体是空还是陷",
+      "extended": true,
+      "operation": "all-void"
+    },
+    {
+      "id": "BF74-sky-void",
+      "law_number": 74,
+      "name": "两空一天空",
+      "evidence_ids": [
+        "BF-B74",
+        "BF-D74"
+      ],
+      "definition": "三传两位空陷，其余一位乘天空；天空仍不改记为旬空",
+      "extended": true,
+      "operation": "sky-void"
+    },
+    {
+      "id": "BF74-lessons-void",
+      "law_number": 74,
+      "name": "四课全空陷",
+      "evidence_ids": [
+        "BF-B74",
+        "BF-D74"
+      ],
+      "definition": "四课上神各自旬空或坐空",
+      "extended": true,
+      "operation": "lessons-void"
+    },
+    {
+      "id": "BF75-two-punish",
+      "law_number": 75,
+      "name": "二字刑（子卯在两上）",
+      "evidence_ids": [
+        "BF-B75",
+        "BF-D75"
+      ],
+      "definition": "干支上分见子卯；不混三传三刑",
+      "extended": true,
+      "operation": "two-punish"
+    },
+    {
+      "id": "BF75-three-punish",
+      "law_number": 75,
+      "name": "三字刑",
+      "evidence_ids": [
+        "BF-B75",
+        "BF-D75"
+      ],
+      "definition": "三传集齐寅巳申或丑戌未；记录实际传序",
+      "extended": true,
+      "operation": "three-punish"
+    },
+    {
+      "id": "BF75-self-punish",
+      "law_number": 75,
+      "name": "四课全逢自刑支",
+      "evidence_ids": [
+        "BF-B75",
+        "BF-D75"
+      ],
+      "definition": "四课上神皆在辰午酉亥范围；这是大全一字刑分支，不必四字各异",
+      "extended": true,
+      "operation": "self-punish"
+    },
+    {
+      "id": "BF76-harm-each",
+      "law_number": 76,
+      "name": "各上下害",
+      "evidence_ids": [
+        "BF-B76",
+        "BF-D76"
+      ],
+      "definition": "按对应位置逐对六害，不把任意全盘两害支凑成格",
+      "extended": true,
+      "operation": "harm",
+      "mode": "each"
+    },
+    {
+      "id": "BF76-harm-upper",
+      "law_number": 76,
+      "name": "两上害",
+      "evidence_ids": [
+        "BF-B76",
+        "BF-D76"
+      ],
+      "definition": "按对应位置逐对六害，不把任意全盘两害支凑成格",
+      "extended": true,
+      "operation": "harm",
+      "mode": "upper"
+    },
+    {
+      "id": "BF76-harm-base-upper",
+      "law_number": 76,
+      "name": "本位与两上皆害",
+      "evidence_ids": [
+        "BF-B76",
+        "BF-D76"
+      ],
+      "definition": "按对应位置逐对六害，不把任意全盘两害支凑成格",
+      "extended": true,
+      "operation": "harm",
+      "mode": "base-upper"
+    },
+    {
+      "id": "BF76-harm-trans",
+      "law_number": 76,
+      "name": "三传相邻六害",
+      "evidence_ids": [
+        "BF-B76",
+        "BF-D76"
+      ],
+      "definition": "按对应位置逐对六害，不把任意全盘两害支凑成格",
+      "extended": true,
+      "operation": "harm",
+      "mode": "trans"
+    },
+    {
+      "id": "BF76-harm-cross",
+      "law_number": 76,
+      "name": "交互六害",
+      "evidence_ids": [
+        "BF-B76",
+        "BF-D76"
+      ],
+      "definition": "按对应位置逐对六害，不把任意全盘两害支凑成格",
+      "extended": true,
+      "operation": "harm",
+      "mode": "cross"
+    },
+    {
+      "id": "BF81-tomb-chain",
+      "law_number": 81,
+      "name": "初传入中墓且末入墓乡",
+      "evidence_ids": [
+        "BF-B81",
+        "BF-D81"
+      ],
+      "definition": "中传为初五行墓，末传所临地盘正为中传墓；按初传类神分憎爱",
+      "extended": true,
+      "operation": "tomb-chain"
+    },
+    {
+      "id": "BF82-stop",
+      "law_number": 82,
+      "name": "初实中末空陷",
+      "evidence_ids": [
+        "BF-B82",
+        "BF-D82"
+      ],
+      "definition": "初传自支与坐地皆不空，中末各空陷；初传以何义使用仍按事类",
+      "extended": true,
+      "operation": "stop"
+    },
+    {
+      "id": "BF84-break-union",
+      "law_number": 84,
+      "name": "合中犯煞",
+      "evidence_ids": [
+        "BF-B84",
+        "BF-D84"
+      ],
+      "definition": "三合局中神与干上或支上发生刑冲害，列明具体关系",
+      "extended": true,
+      "operation": "break-union"
+    },
+    {
+      "id": "BF87-each-seat",
+      "law_number": 87,
+      "name": "各坐墓",
+      "evidence_ids": [
+        "BF-B87",
+        "BF-D87"
+      ],
+      "definition": "天盘干寄宫支、天盘日支分别坐对方/自身五行墓；干之墓用日干五行，不用寄宫五行替换",
+      "extended": true,
+      "operation": "seat-tomb",
+      "cross": false
+    },
+    {
+      "id": "BF87-cross-seat",
+      "law_number": 87,
+      "name": "互坐墓",
+      "evidence_ids": [
+        "BF-B87",
+        "BF-D87"
+      ],
+      "definition": "天盘干寄宫支、天盘日支分别坐对方/自身五行墓；干之墓用日干五行，不用寄宫五行替换",
+      "extended": true,
+      "operation": "seat-tomb",
+      "cross": true
+    },
+    {
+      "id": "BF89-moving",
+      "law_number": 89,
+      "name": "伏吟逢旬丁日马",
+      "evidence_ids": [
+        "BF-B89",
+        "BF-D89"
+      ],
+      "definition": "天地盘伏吟，干支上或三传见旬丁或日驿马；月天马另按正式S04核查",
+      "extended": true,
+      "operation": "moving"
+    },
+    {
+      "id": "BF90-empty-return",
+      "law_number": 90,
+      "name": "返吟三传空陷",
+      "evidence_ids": [
+        "BF-B90",
+        "BF-D90"
+      ],
+      "definition": "天地盘对冲，三传每位旬空或坐空；并非凡返吟皆不动",
+      "extended": true,
+      "operation": "empty-return"
+    },
+    {
+      "id": "BF92-dragon",
+      "law_number": 92,
+      "name": "龙乘生日之神",
+      "evidence_ids": [
+        "BF-B92",
+        "BF-D92"
+      ],
+      "definition": "青龙所乘支生日干且见干支上或三传；是否兼月生气单独标记，不混大全正格",
+      "extended": true,
+      "operation": "dragon",
+      "strict": false
+    },
+    {
+      "id": "BF92-dragon-month",
+      "law_number": 92,
+      "name": "龙乘父母兼月生气（大全正格）",
+      "evidence_ids": [
+        "BF-B92",
+        "BF-D92"
+      ],
+      "definition": "上述龙乘生干之神再兼月内生气；不直接断吉迟迟",
+      "extended": true,
+      "operation": "dragon",
+      "strict": true
+    },
+    {
+      "id": "BF93-origin",
+      "law_number": 93,
+      "name": "可信程序盘起例核查",
+      "evidence_ids": [
+        "BF-B93",
+        "BF-D93"
+      ],
+      "definition": "核三传来源和采用起法；不按趋避需要改三传，保留北海对古例另起法的批评",
+      "extended": true,
+      "operation": "method"
+    },
+    {
+      "id": "BF94-void-action",
+      "law_number": 94,
+      "name": "空陷与作用核查",
+      "evidence_ids": [
+        "BF-B94",
+        "BF-D94"
+      ],
+      "definition": "分别看见生/克/财/救/盗的真实作用条件；空亡、受克、恋生及直接临身分层，沿用U08",
+      "extended": true,
+      "operation": "method"
+    },
+    {
+      "id": "BF95-kin-group",
+      "law_number": 95,
+      "name": "三传六亲合局",
+      "evidence_ids": [
+        "BF-B95",
+        "BF-D95"
+      ],
+      "definition": "三传三合成局，列局相对于日干之六亲、两上受克与承接通关；不直接宣告某亲属遭灾",
+      "extended": true,
+      "operation": "kin-group"
+    },
+    {
+      "id": "BF96-void-kins",
+      "law_number": 96,
+      "name": "本旬两空逐类映射",
+      "evidence_ids": [
+        "BF-B96",
+        "BF-D96"
+      ],
+      "definition": "本旬两空分别映射六亲、将、禄及所在位置；不将“空”固定翻译成没有",
+      "extended": true,
+      "operation": "method"
+    },
+    {
+      "id": "BF97-absent-kind",
+      "law_number": 97,
+      "name": "所筮不入按类补查",
+      "evidence_ids": [
+        "BF-B97",
+        "BF-D97"
+      ],
+      "definition": "主类神取准后检查干支上、三传、已核年命；不现时按占类补天地盘，不一律否决",
+      "extended": true,
+      "operation": "method"
+    },
+    {
+      "id": "BF98-scope",
+      "law_number": 98,
+      "name": "非占现类问项约束",
+      "evidence_ids": [
+        "BF-B98",
+        "BF-D98"
+      ],
+      "definition": "仅解释与原问和主线相关之象；不凭无关格名扩写疾病、外遇、死亡等事实",
+      "extended": true,
+      "operation": "method"
+    },
+    {
+      "id": "BF99-context",
+      "law_number": 99,
+      "name": "因人因事因时取义",
+      "evidence_ids": [
+        "BF-B99",
+        "BF-D99"
+      ],
+      "definition": "结合真实职业角色、目标、进退阶段取义；不把古代身份贵贱判辞直接套今人",
+      "extended": true,
+      "operation": "method"
+    },
+    {
+      "id": "BF100-stage",
+      "law_number": 100,
+      "name": "已灾与未灾阶段核查",
+      "evidence_ids": [
+        "BF-B100",
+        "BF-D100"
+      ],
+      "definition": "灾已发不能保证后续无灾；北海明确反驳大全概括，暂不采用灾已发即免灾自动规则",
+      "extended": true,
+      "operation": "method"
+    },
+    {
+      "id": "BF100-finish",
+      "law_number": 100,
+      "name": "干上绝神作鬼或财",
+      "evidence_ids": [
+        "BF-B100",
+        "BF-D100"
+      ],
+      "definition": "干上为日五行绝神且作鬼或财；是否适合了结须核实际问事",
+      "extended": true,
+      "operation": "finish"
+    },
+    {
+      "id": "BF100-earth-conflict",
+      "law_number": 100,
+      "name": "初末土鬼互冲",
+      "evidence_ids": [
+        "BF-B100",
+        "BF-D100"
+      ],
+      "definition": "壬癸日初末皆土鬼且辰戌或丑未相冲；只是以凶制凶基本关系，官职目标可反不利",
+      "extended": true,
+      "operation": "earth-conflict"
+    }
+  ],
+  "deferred": [
+    "原引擎未经核实的其他旁格标签",
+    "四时返本煞两书季表差异，暂停自动采用",
+    "第79法土绝亥为古文寄寅支法，本版五行土随水取巳，不混算法",
+    "大全第100法已灾即免灾概括与北海反驳，暂停概括判辞，采用明确结构与阶段核查",
+    "未核天文日出日落，太阳照武只交邻接候选",
+    "年命必须有本人可绑定资料；不能使用任一参与者本命代替本人"
+  ],
+  "policy": "按实际昼夜独立重算；matches仅条件全真，conditional_candidates保留未知项，method_checks为推理义务，不是几何成格或成败判辞；所有条目按位置去重。",
+  "nobleman_tables": {
+    "甲戊庚牛羊": {
+      "昼贵": [
+        "丑",
+        "子",
+        "亥",
+        "亥",
+        "丑",
+        "子",
+        "丑",
+        "午",
+        "巳",
+        "巳"
+      ],
+      "夜贵": [
+        "未",
+        "申",
+        "酉",
+        "酉",
+        "未",
+        "申",
+        "未",
+        "寅",
+        "卯",
+        "卯"
+      ]
+    },
+    "甲羊戊庚牛": {
+      "昼贵": [
+        "未",
+        "申",
+        "酉",
+        "亥",
+        "丑",
+        "子",
+        "丑",
+        "寅",
+        "卯",
+        "巳"
+      ],
+      "夜贵": [
+        "丑",
+        "子",
+        "亥",
+        "酉",
+        "未",
+        "申",
+        "未",
+        "午",
+        "巳",
+        "卯"
+      ]
+    }
+  },
+  "law_review": [
+    {
+      "law_number": 1,
+      "previously_42": false,
+      "title": "第一法　前后引从升迁吉",
+      "rule_ids": [
+        "BF01-stem",
+        "BF01-branch"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 2,
+      "previously_42": true,
+      "title": "第二法　首尾相见始终宜",
+      "rule_ids": [
+        "BF02-boundary",
+        "BF02-return"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 3,
+      "previously_42": false,
+      "title": "第三法　帘幕贵人高甲第",
+      "rule_ids": [
+        "BF03-curtain"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 4,
+      "previously_42": false,
+      "title": "第四法　催官使者赴官期",
+      "rule_ids": [
+        "BF04-usher",
+        "BF04-warrant"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 5,
+      "previously_42": true,
+      "title": "第五法、第六法　六阳数足须公用／六阴相继尽昏迷",
+      "rule_ids": [
+        "BF05-yang"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 6,
+      "previously_42": true,
+      "title": "第五法、第六法　六阳数足须公用／六阴相继尽昏迷",
+      "rule_ids": [
+        "BF06-yin"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 7,
+      "previously_42": false,
+      "title": "第七法　旺禄临身徒妄作",
+      "rule_ids": [
+        "BF07-lu"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 8,
+      "previously_42": false,
+      "title": "第八法　权摄不正禄临支",
+      "rule_ids": [
+        "BF08-lu"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 9,
+      "previously_42": false,
+      "title": "第九法　避难逃生须弃旧",
+      "rule_ids": [
+        "BF09-routes"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 10,
+      "previously_42": false,
+      "title": "第十法　朽木难雕别作为",
+      "rule_ids": [
+        "BF10-wheel",
+        "BF10-rotten"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 11,
+      "previously_42": false,
+      "title": "第十一法　众鬼虽彰全不畏",
+      "rule_ids": [
+        "BF11-rescue",
+        "BF11-ghost-parent"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 12,
+      "previously_42": false,
+      "title": "第十二法　虽忧狐假虎威仪",
+      "rule_ids": [
+        "BF12-fox"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 13,
+      "previously_42": false,
+      "title": "第十三法　鬼贼当时无畏忌",
+      "rule_ids": [
+        "BF13-season"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 14,
+      "previously_42": false,
+      "title": "第十四法　传财太旺返财亏",
+      "rule_ids": [
+        "BF14-wealth-season"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 15,
+      "previously_42": false,
+      "title": "第十五法　脱上逢脱防虚诈",
+      "rule_ids": [
+        "BF15-double",
+        "BF15-thief"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 16,
+      "previously_42": true,
+      "title": "第十六法　空上乘空事莫追",
+      "rule_ids": [
+        "BF16-empty"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 17,
+      "previously_42": false,
+      "title": "第十七法　进茹空亡宜退步",
+      "rule_ids": [
+        "BF17-advance"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 18,
+      "previously_42": false,
+      "title": "第十八法　踏脚空亡进用宜",
+      "rule_ids": [
+        "BF18-retreat"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 19,
+      "previously_42": false,
+      "title": "第十九法　胎财生气妻怀孕",
+      "rule_ids": [
+        "BF19-stem-fetus",
+        "BF19-branch-fetus"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 20,
+      "previously_42": false,
+      "title": "第二十法　胎财死气损胎推",
+      "rule_ids": [
+        "BF20-fetus-dead"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 21,
+      "previously_42": true,
+      "title": "第二十一法　交车相合交关利",
+      "rule_ids": [
+        "BF21-cross"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 22,
+      "previously_42": true,
+      "title": "第二十二法　上下皆合两心齐",
+      "rule_ids": [
+        "BF22-main",
+        "BF22-vertical",
+        "BF22-upper"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 23,
+      "previously_42": true,
+      "title": "第二十三法、第二十四法　彼求我事支传干／我求彼事干传支",
+      "rule_ids": [
+        "BF23-to-stem"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 24,
+      "previously_42": true,
+      "title": "第二十三法、第二十四法　彼求我事支传干／我求彼事干传支",
+      "rule_ids": [
+        "BF24-to-branch"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 25,
+      "previously_42": false,
+      "title": "第二十五法　金日逢丁凶祸动",
+      "rule_ids": [
+        "BF25-ding"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 26,
+      "previously_42": true,
+      "title": "第二十六法　水日逢丁财动之",
+      "rule_ids": [
+        "BF26-ding",
+        "BF26-horse"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 27,
+      "previously_42": true,
+      "title": "第二十七法　传财化鬼财休觅",
+      "rule_ids": [
+        "BF27-drain"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 28,
+      "previously_42": false,
+      "title": "第二十八法　传鬼化财财险危",
+      "rule_ids": [
+        "BF28-real-wealth"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 29,
+      "previously_42": false,
+      "title": "第二十九法　眷属丰盈居狭宅",
+      "rule_ids": [
+        "BF29-main"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 30,
+      "previously_42": false,
+      "title": "第三十法　屋宅宽广致人衰",
+      "rule_ids": [
+        "BF30-main"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 31,
+      "previously_42": true,
+      "title": "第三十一法　三传递生人举荐",
+      "rule_ids": [
+        "BF31-chain"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 32,
+      "previously_42": true,
+      "title": "第三十二法　三传互克众人欺",
+      "rule_ids": [
+        "BF32-chain"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 33,
+      "previously_42": false,
+      "title": "第三十三法　有始无终难变易",
+      "rule_ids": [
+        "BF33-birth-tomb",
+        "BF33-tomb-birth"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 34,
+      "previously_42": false,
+      "title": "第三十四法　苦去甘来乐里悲",
+      "rule_ids": [
+        "BF34-ghost-child",
+        "BF34-two-edged"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 35,
+      "previously_42": false,
+      "title": "第三十五法　人宅受脱俱招盗",
+      "rule_ids": [
+        "BF35-each",
+        "BF35-cross"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 36,
+      "previously_42": false,
+      "title": "第三十六法　干支皆败势倾颓",
+      "rule_ids": [
+        "BF36-each",
+        "BF36-cross"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 37,
+      "previously_42": true,
+      "title": "第三十七法　末助初兮三等论",
+      "rule_ids": [
+        "BF37-assist"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 38,
+      "previously_42": false,
+      "title": "第三十八法　闭口卦体两般推",
+      "rule_ids": [
+        "BF38-tail-head",
+        "BF38-head-thief",
+        "BF38-ground-head-thief",
+        "BF38-closed-lu",
+        "BF38-closed-wealth"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 39,
+      "previously_42": false,
+      "title": "第三十九法　太阳照武宜擒贼",
+      "rule_ids": [
+        "BF39-sun-thief"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 40,
+      "previously_42": false,
+      "title": "第四十法　后合占婚岂用媒",
+      "rule_ids": [
+        "BF40-queen-match",
+        "BF40-queen-trans"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 41,
+      "previously_42": true,
+      "title": "第四十一法　富贵干支逢禄马",
+      "rule_ids": [
+        "BF41-luma"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 42,
+      "previously_42": false,
+      "title": "第四十二法　尊崇传内遇三奇",
+      "rule_ids": [
+        "BF42-xun",
+        "BF42-five-zi"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 43,
+      "previously_42": false,
+      "title": "第四十三法　害贵讼直作曲断",
+      "rule_ids": [
+        "BF43-harm"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 44,
+      "previously_42": false,
+      "title": "第四十四法　课传俱贵转无依",
+      "rule_ids": [
+        "BF44-crowd"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 45,
+      "previously_42": false,
+      "title": "第四十五法　昼夜贵加求两贵",
+      "rule_ids": [
+        "BF45-stack",
+        "BF45-cover"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 46,
+      "previously_42": false,
+      "title": "第四十六法　贵人差迭事参差",
+      "rule_ids": [
+        "BF46-mismatch"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 47,
+      "previously_42": true,
+      "title": "第四十七法　贵虽在狱宜临干",
+      "rule_ids": [
+        "BF47-prison"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 48,
+      "previously_42": false,
+      "title": "第四十八法　鬼乘天乙乃神祇",
+      "rule_ids": [
+        "BF48-ghost"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 49,
+      "previously_42": false,
+      "title": "第四十九法　两贵受克难干贵",
+      "rule_ids": [
+        "BF49-restrained"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 50,
+      "previously_42": false,
+      "title": "第五十法　二贵皆空虚喜期",
+      "rule_ids": [
+        "BF50-empty"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 51,
+      "previously_42": true,
+      "title": "第五十一法　魁度天门关隔定",
+      "rule_ids": [
+        "BF51-gate"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 52,
+      "previously_42": true,
+      "title": "第五十二法　罡塞鬼户任谋为",
+      "rule_ids": [
+        "BF52-gate"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 53,
+      "previously_42": false,
+      "title": "第五十三法　两蛇夹墓凶难免",
+      "rule_ids": [
+        "BF53-snake"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 54,
+      "previously_42": false,
+      "title": "第五十四法　虎视逢虎力难施",
+      "rule_ids": [
+        "BF54-tiger"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 55,
+      "previously_42": false,
+      "title": "第五十五法　所谋多拙逢网罗",
+      "rule_ids": [
+        "BF55-each",
+        "BF55-cross"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 56,
+      "previously_42": false,
+      "title": "第五十六法　天网自裹己招非",
+      "rule_ids": [
+        "BF56-life"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 57,
+      "previously_42": false,
+      "title": "第五十七法　费有余而得不足",
+      "rule_ids": [
+        "BF57-cost"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 58,
+      "previously_42": false,
+      "title": "第五十八法　用破身心无所归",
+      "rule_ids": [
+        "BF58-broken"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 59,
+      "previously_42": false,
+      "title": "第五十九法、第六十法　华盖覆日人昏晦／太阳射宅屋光辉",
+      "rule_ids": [
+        "BF59-canopy"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 60,
+      "previously_42": false,
+      "title": "第五十九法、第六十法　华盖覆日人昏晦／太阳射宅屋光辉",
+      "rule_ids": [
+        "BF60-sun-house"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 61,
+      "previously_42": true,
+      "title": "第六十一法　干乘墓虎无占病",
+      "rule_ids": [
+        "BF61-tomb"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 62,
+      "previously_42": false,
+      "title": "第六十二法　支乘墓虎有伏尸",
+      "rule_ids": [
+        "BF62-house"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 63,
+      "previously_42": false,
+      "title": "第六十三法　彼此全伤防两损",
+      "rule_ids": [
+        "BF63-each"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 64,
+      "previously_42": false,
+      "title": "第六十四法　夫妇芜淫各有私",
+      "rule_ids": [
+        "BF64-mutual-attack",
+        "BF64-separation"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 65,
+      "previously_42": false,
+      "title": "第六十五法　干墓并关人宅废",
+      "rule_ids": [
+        "BF65-gate"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 66,
+      "previously_42": false,
+      "title": "第六十六法　支坟财并旅程稽",
+      "rule_ids": [
+        "BF66-wealth-tomb"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 67,
+      "previously_42": false,
+      "title": "第六十七法　受虎克神为病症",
+      "rule_ids": [
+        "BF67-carrier"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 68,
+      "previously_42": false,
+      "title": "第六十八法　制鬼之位乃良医",
+      "rule_ids": [
+        "BF68-rescue"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 69,
+      "previously_42": true,
+      "title": "第六十九法　虎乘遁鬼殃非浅",
+      "rule_ids": [
+        "BF69-hidden",
+        "BF69-plain-hidden",
+        "BF69-hidden-plain"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 70,
+      "previously_42": true,
+      "title": "第七十法　鬼临三四讼灾随",
+      "rule_ids": [
+        "BF70-two"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 71,
+      "previously_42": false,
+      "title": "第七十一法　病符克宅全家患",
+      "rule_ids": [
+        "BF71-illness"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 72,
+      "previously_42": false,
+      "title": "第七十二法　丧吊全逢挂缟衣",
+      "rule_ids": [
+        "BF72-mourning"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 73,
+      "previously_42": false,
+      "title": "第七十三法　前后逼迫难进退",
+      "rule_ids": [
+        "BF73-return-clamp"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 74,
+      "previously_42": false,
+      "title": "第七十四法　空空如也事休追",
+      "rule_ids": [
+        "BF74-all-void",
+        "BF74-sky-void",
+        "BF74-lessons-void"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 75,
+      "previously_42": false,
+      "title": "第七十五法　宾主不投刑在上",
+      "rule_ids": [
+        "BF75-two-punish",
+        "BF75-three-punish",
+        "BF75-self-punish"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 76,
+      "previously_42": false,
+      "title": "第七十六法　彼此猜忌害相随",
+      "rule_ids": [
+        "BF76-harm-each",
+        "BF76-harm-upper",
+        "BF76-harm-base-upper",
+        "BF76-harm-trans",
+        "BF76-harm-cross"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 77,
+      "previously_42": true,
+      "title": "第七十七法　互生俱生凡事益",
+      "rule_ids": [
+        "BF77-cross",
+        "BF77-each"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 78,
+      "previously_42": false,
+      "title": "第七十八法　互旺皆旺坐谋宜",
+      "rule_ids": [
+        "BF78-each",
+        "BF78-cross"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 79,
+      "previously_42": false,
+      "title": "第七十九法　干支值绝凡谋决",
+      "rule_ids": [
+        "BF79-each",
+        "BF79-cross"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 80,
+      "previously_42": false,
+      "title": "第八十法　人宅皆死各衰羸",
+      "rule_ids": [
+        "BF80-each",
+        "BF80-cross"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 81,
+      "previously_42": false,
+      "title": "第八十一法　传墓入墓分憎爱",
+      "rule_ids": [
+        "BF81-tomb-chain"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 82,
+      "previously_42": false,
+      "title": "第八十二法　不行传者考初时",
+      "rule_ids": [
+        "BF82-stop"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 83,
+      "previously_42": true,
+      "title": "第八十三法　万事喜忻三六合",
+      "rule_ids": [
+        "BF83-call"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 84,
+      "previously_42": false,
+      "title": "第八十四法　合中犯煞蜜中砒",
+      "rule_ids": [
+        "BF84-break-union"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 85,
+      "previously_42": true,
+      "title": "第八十五法　初遭夹克不由己",
+      "rule_ids": [
+        "BF85-clamp"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 86,
+      "previously_42": true,
+      "title": "第八十六法　将逢内战所谋危",
+      "rule_ids": [
+        "BF86-internal"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 87,
+      "previously_42": false,
+      "title": "第八十七法　人宅坐墓甘招晦",
+      "rule_ids": [
+        "BF87-each-seat",
+        "BF87-cross-seat"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 88,
+      "previously_42": false,
+      "title": "第八十八法　干支乘墓各昏迷",
+      "rule_ids": [
+        "BF88-each",
+        "BF88-cross"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 89,
+      "previously_42": false,
+      "title": "第八十九法　任信丁马须言动",
+      "rule_ids": [
+        "BF89-moving"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 90,
+      "previously_42": false,
+      "title": "第九十法　来去俱空岂动宜",
+      "rule_ids": [
+        "BF90-empty-return"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 91,
+      "previously_42": true,
+      "title": "第九十一法　虎临干鬼凶速速",
+      "rule_ids": [
+        "BF91-tiger"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 92,
+      "previously_42": false,
+      "title": "第九十二法　龙加生气吉迟迟",
+      "rule_ids": [
+        "BF92-dragon",
+        "BF92-dragon-month"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 93,
+      "previously_42": false,
+      "title": "第九十三法　妄用三传灾福异",
+      "rule_ids": [
+        "BF93-origin"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 94,
+      "previously_42": false,
+      "title": "第九十四法　喜惧空亡乃妙机",
+      "rule_ids": [
+        "BF94-void-action"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 95,
+      "previously_42": false,
+      "title": "第九十五法　六爻现卦防其克",
+      "rule_ids": [
+        "BF95-kin-group"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 96,
+      "previously_42": false,
+      "title": "第九十六法　旬内空亡逐类推",
+      "rule_ids": [
+        "BF96-void-kins"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 97,
+      "previously_42": false,
+      "title": "第九十七法、第九十八法　所筮不入仍凭类／非占现类勿言之",
+      "rule_ids": [
+        "BF97-absent-kind"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 98,
+      "previously_42": false,
+      "title": "第九十七法、第九十八法　所筮不入仍凭类／非占现类勿言之",
+      "rule_ids": [
+        "BF98-scope"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 99,
+      "previously_42": false,
+      "title": "第九十九法　常占不应逢吉象",
+      "rule_ids": [
+        "BF99-context"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    },
+    {
+      "law_number": 100,
+      "previously_42": false,
+      "title": "第一百法　已灾凶逃反无疑",
+      "rule_ids": [
+        "BF100-stage",
+        "BF100-finish",
+        "BF100-earth-conflict"
+      ],
+      "basic_reviewed": true,
+      "all_variants_complete": false
+    }
+  ]
+}

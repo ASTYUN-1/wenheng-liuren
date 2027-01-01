@@ -1,0 +1,330 @@
+{
+  "schema": "liuren-bounded-source-study-v1",
+  "date": "2026-11-05",
+  "scope": "仅本轮所列连续选段；非全书审查；未接入活动规则",
+  "independent_predictive_validation_count": 0,
+  "evidence": [
+    {
+      "id": "E01",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8",
+      "line_start": 2125,
+      "line_end": 2150,
+      "omitted_quote_sha256": "52316d7792f425c96e9a1b1a0d7ca05d96d4c6360336cb2fc59e76ac658e95eb",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "source_identity": "北海《理法简易》正文，内引《壬归》另辨",
+      "topic": "察天、察地、看人",
+      "lf_locator": [
+        1063,
+        1075
+      ]
+    },
+    {
+      "id": "E02",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8",
+      "line_start": 705,
+      "line_end": 718,
+      "omitted_quote_sha256": "e2bcec07983a250c0d3c8bf19584abc2a5604b75aafcc9385da4916b3ac5d9ca",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "source_identity": "北海《理法简易》正文",
+      "topic": "关系、十二长生及参照对象",
+      "lf_locator": [
+        353,
+        359
+      ]
+    },
+    {
+      "id": "E03",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8",
+      "line_start": 779,
+      "line_end": 820,
+      "omitted_quote_sha256": "c4db2b07717551a870a6ddc09e2dc94d911b8d49a75d5a6cf40f0ce3a0754dea",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "source_identity": "北海《理法简易》正文",
+      "topic": "空、墓、合、生扶与贪生贪合",
+      "lf_locator": [
+        390,
+        410
+      ]
+    },
+    {
+      "id": "E04",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8",
+      "line_start": 821,
+      "line_end": 850,
+      "omitted_quote_sha256": "7ad1655ad44ad4b768616535be83219a2cb5db8644b872480362571fd0b9f72d",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "source_identity": "北海《理法简易》正文",
+      "topic": "衰旺、生克并存、刑冲与令星",
+      "lf_locator": [
+        411,
+        425
+      ]
+    },
+    {
+      "id": "E05",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8",
+      "line_start": 865,
+      "line_end": 898,
+      "omitted_quote_sha256": "affb78ccd85f070d501f8cfed6c655d86fd13f254b05154090768e3b7def3c4d",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "source_identity": "北海《理法简易》正文，内引《毕法》",
+      "topic": "制鬼位置、受制与生鬼",
+      "lf_locator": [
+        433,
+        449
+      ]
+    },
+    {
+      "id": "E06",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8",
+      "line_start": 905,
+      "line_end": 918,
+      "omitted_quote_sha256": "92f0f3f86fe937fa78a64d1750d65e0d45c2e207a12e2fd85410c921e1894c76",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "source_identity": "北海《理法简易》正文",
+      "topic": "递生、扶鬼与财旺身弱",
+      "lf_locator": [
+        453,
+        459
+      ]
+    },
+    {
+      "id": "E07",
+      "path": "书籍库/北海闲人/理法简易.txt",
+      "encoding": "utf-8",
+      "line_start": 4901,
+      "line_end": 4926,
+      "omitted_quote_sha256": "ba7f4d39ac5c2edcc9b4cc60e8b8c8f6668fd713e5f36a4ae01513628a6821c5",
+      "sha256": "afd2707315061e9423d8d444e00c3e9cce497c304449be8c37bcdb0d5aa19279",
+      "source_identity": "北海正文与所引《壬归》交错，须逐段辨别",
+      "topic": "出行占：鬼禁日、凶类并聚与仕庶",
+      "lf_locator": [
+        2451,
+        2463
+      ]
+    },
+    {
+      "id": "E08",
+      "path": "书籍库/经典古籍/佚名/壬归.txt",
+      "encoding": "utf-8",
+      "line_start": 106,
+      "line_end": 128,
+      "omitted_quote_sha256": "989b716b0965a4babae23da370a5eef9758946a9d936caa521ef02308e42e7e0",
+      "sha256": "8d73a7545db29361db47fc65887f8238a4634c4449f52028ee35cabc093d3335",
+      "source_identity": "《壬归》本地文本，作者依目录为佚名",
+      "topic": "作用对象、五气、所临之地与鬼受制",
+      "lf_locator": [
+        106,
+        128
+      ]
+    },
+    {
+      "id": "E09",
+      "path": "书籍库/经典古籍/佚名/壬归.txt",
+      "encoding": "utf-8",
+      "line_start": 138,
+      "line_end": 146,
+      "omitted_quote_sha256": "7f1fef7624105a4dd6b8e24c8afa60aea72c351a947cd97f89bcf1318876ec12",
+      "sha256": "8d73a7545db29361db47fc65887f8238a4634c4449f52028ee35cabc093d3335",
+      "source_identity": "《壬归》本地文本",
+      "topic": "神将关系、夹克夹生与末制凶用",
+      "lf_locator": [
+        138,
+        146
+      ]
+    },
+    {
+      "id": "E10",
+      "path": "书籍库/经典古籍/佚名/壬归.txt",
+      "encoding": "utf-8",
+      "line_start": 218,
+      "line_end": 230,
+      "omitted_quote_sha256": "817070603cec8f36c7ce58c99a59a54ff7af5d531fb0e8550f10c873662c785c",
+      "sha256": "8d73a7545db29361db47fc65887f8238a4634c4449f52028ee35cabc093d3335",
+      "source_identity": "《壬归》本地文本",
+      "topic": "墓冲、三传始终与制救",
+      "lf_locator": [
+        218,
+        230
+      ]
+    },
+    {
+      "id": "E11",
+      "path": "书籍库/经典古籍/佚名/壬归.txt",
+      "encoding": "utf-8",
+      "line_start": 277,
+      "line_end": 277,
+      "omitted_quote_sha256": "3c8425534d6b9e6735f118ec4b12ef22ebe03906c60a8ff22554e739963a14e3",
+      "sha256": "8d73a7545db29361db47fc65887f8238a4634c4449f52028ee35cabc093d3335",
+      "source_identity": "《壬归》本地文本",
+      "topic": "天五气、地十二气及身类参照",
+      "lf_locator": [
+        277,
+        277
+      ]
+    },
+    {
+      "id": "E12",
+      "path": "书籍库/经典古籍/佚名/壬归.txt",
+      "encoding": "utf-8",
+      "line_start": 285,
+      "line_end": 295,
+      "omitted_quote_sha256": "23deda46e297dc81c37e08ecc53cf81ad93987780e695c8863106b7a2e387c2a",
+      "sha256": "8d73a7545db29361db47fc65887f8238a4634c4449f52028ee35cabc093d3335",
+      "source_identity": "《壬归》求财章",
+      "topic": "类将类神、内外战、十二气、阴神",
+      "lf_locator": [
+        285,
+        295
+      ]
+    },
+    {
+      "id": "E13",
+      "path": "书籍库/经典古籍/佚名/壬归.txt",
+      "encoding": "utf-8",
+      "line_start": 299,
+      "line_end": 323,
+      "omitted_quote_sha256": "38211ddc7e1c4ef01d5b4aec274ddbd3e42baea0063e77a00edddf6bb8e27acf",
+      "sha256": "8d73a7545db29361db47fc65887f8238a4634c4449f52028ee35cabc093d3335",
+      "source_identity": "《壬归》求财章",
+      "topic": "身财比较、身强定义、取与受伤",
+      "lf_locator": [
+        299,
+        323
+      ]
+    },
+    {
+      "id": "E14",
+      "path": "书籍库/经典古籍/佚名/壬归.txt",
+      "encoding": "utf-8",
+      "line_start": 405,
+      "line_end": 413,
+      "omitted_quote_sha256": "605b3410334b2df4a64c903eea38a6e5b1331cc3223adb212ea5f8e2f17f82a7",
+      "sha256": "8d73a7545db29361db47fc65887f8238a4634c4449f52028ee35cabc093d3335",
+      "source_identity": "《壬归》干人章",
+      "topic": "彼我、生助者自身受制",
+      "lf_locator": [
+        405,
+        413
+      ]
+    },
+    {
+      "id": "E15",
+      "path": "书籍库/经典古籍/佚名/壬归.txt",
+      "encoding": "utf-8",
+      "line_start": 759,
+      "line_end": 765,
+      "omitted_quote_sha256": "c2c4bec278a80299d86a8f155cea6c1365194acf332438700ac1c9de8a5da58c",
+      "sha256": "8d73a7545db29361db47fc65887f8238a4634c4449f52028ee35cabc093d3335",
+      "source_identity": "《壬归》出行章",
+      "topic": "制鬼须有力、旺鬼禁日及仕宦例外",
+      "lf_locator": [
+        759,
+        765
+      ]
+    },
+    {
+      "id": "E16",
+      "path": "书籍库/现代著作/献给六壬天一群的六壬笔记-2023年.txt",
+      "encoding": "utf-8",
+      "line_start": 139,
+      "line_end": 163,
+      "omitted_quote_sha256": "30f2c66dac0885c55468686d6445cdd65372af7e9af23ca2d239cfc2cc313baa",
+      "sha256": "ad936a9da5bd32a803e911b341c1c350ead8ac7f0be2eaa28a3f45722541dc4d",
+      "source_identity": "《献给六壬天一群的六壬笔记》正文",
+      "topic": "月令五气与权柄，四纲为本书方法",
+      "lf_locator": [
+        139,
+        163
+      ]
+    },
+    {
+      "id": "E17",
+      "path": "书籍库/现代著作/献给六壬天一群的六壬笔记-2023年.txt",
+      "encoding": "utf-8",
+      "line_start": 191,
+      "line_end": 209,
+      "omitted_quote_sha256": "969dad7309280571d1c32e51da18910014bbe3b7afb4384275f410d72b30da41",
+      "sha256": "ad936a9da5bd32a803e911b341c1c350ead8ac7f0be2eaa28a3f45722541dc4d",
+      "source_identity": "《献给六壬天一群的六壬笔记》正文",
+      "topic": "五气、死火克不动旺金",
+      "lf_locator": [
+        191,
+        209
+      ]
+    },
+    {
+      "id": "E18",
+      "path": "书籍库/现代著作/献给六壬天一群的六壬笔记-2023年.txt",
+      "encoding": "utf-8",
+      "line_start": 381,
+      "line_end": 389,
+      "omitted_quote_sha256": "cef9b673e78a738bcbb64a52b901a719f99659b1dde4fc8caaebd16bfd57f129",
+      "sha256": "ad936a9da5bd32a803e911b341c1c350ead8ac7f0be2eaa28a3f45722541dc4d",
+      "source_identity": "《献给六壬天一群的六壬笔记》正文",
+      "topic": "十二长生以日干为准的口径",
+      "lf_locator": [
+        381,
+        389
+      ]
+    },
+    {
+      "id": "E19",
+      "path": "书籍库/现代著作/献给六壬天一群的六壬笔记-2023年.txt",
+      "encoding": "utf-8",
+      "line_start": 455,
+      "line_end": 465,
+      "omitted_quote_sha256": "ebe3ee2737a3b5903a6e40c4f0880f3fa01b62b61703702f2310bbab7b8842c5",
+      "sha256": "ad936a9da5bd32a803e911b341c1c350ead8ac7f0be2eaa28a3f45722541dc4d",
+      "source_identity": "《献给六壬天一群的六壬笔记》正文",
+      "topic": "刑冲破害、四纲强语、弱者受冲",
+      "lf_locator": [
+        455,
+        465
+      ]
+    },
+    {
+      "id": "E20",
+      "path": "书籍库/经典古籍/明代/六壬指南注解-明-陈公献.txt",
+      "encoding": "utf-8",
+      "line_start": 973,
+      "line_end": 990,
+      "omitted_quote_sha256": "e0ca5981b04ffee8eb5bacddd91337427dc8b15ef7bb1122a43e64cdd6e6ad8e",
+      "sha256": "ca985cd0bbbe354e2ebff036bcd004878377c57343dd0d5d77291cfc5d518774",
+      "source_identity": "《六壬指南注解》本地文本，赋文与注解分辨；注者身份未另核",
+      "topic": "旺鬼贪荣与相刑例外",
+      "lf_locator": [
+        487,
+        495
+      ]
+    },
+    {
+      "id": "E21",
+      "path": "书籍库/北海闲人/毕法赋全解-正式整理本.md",
+      "encoding": "utf-8",
+      "line_start": 1233,
+      "line_end": 1245,
+      "omitted_quote_sha256": "824a11be9c7f17940fb0cad12369f12c7b2ede5ab134229c2e983364610146d2",
+      "sha256": "bbf276518dedf76bf282129b9a6521a98d7b664b86d64ea28538e47a72211bd6",
+      "source_identity": "北海《毕法赋全解》本地正式整理本，非扫描原件",
+      "topic": "第十三法鬼贼当时无畏忌"
+    },
+    {
+      "id": "E22",
+      "path": "书籍库/北海闲人/六壬金针_修正版.md",
+      "encoding": "utf-8",
+      "line_start": 2689,
+      "line_end": 2695,
+      "omitted_quote_sha256": "21a3b2e1406722044b6252ea3252d80108e2ac0430f5cfee87d694297c6718fc",
+      "sha256": "8b6fd57f39d24c3b99bb86660363a8870c75bcb3dbe5cc292ffd7c76713db168",
+      "source_identity": "北海《六壬金针》本地修正版，有OCR残损，例证现实化解释属作者",
+      "topic": "占讼：制鬼、化官、旺败"
+    }
+  ]
+}

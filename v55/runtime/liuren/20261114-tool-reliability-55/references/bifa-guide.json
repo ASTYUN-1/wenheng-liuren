@@ -1,0 +1,2372 @@
+{
+  "schema": "liuren-bifa-reading-guide-v1",
+  "release": "20261111-bifa-use-45",
+  "purpose": "北海《毕法赋全解》百法按号阅读辅助；提取关系、分析方法与倾向，不作盘式定论表。",
+  "use": "先依原问取用，再筛本盘格局相关性；允许无关而不用。描述不裁结果，转回原有旺衰、有效作用、制救和阶段分析。",
+  "source": {
+    "path": "书籍库/北海闲人/毕法赋全解-正式整理本.md",
+    "sha256": "bbf276518dedf76bf282129b9a6521a98d7b664b86d64ea28538e47a72211bd6",
+    "role": "北海讲解整理本",
+    "line_mode": "universal-newlines; CRLF and remaining CR each become LF"
+  },
+  "source_registry_sha256": "dbe39e69368f447b90aa8dc12ddddff47dbb8cc47b3bc8cde26b2948c413c4b7",
+  "reading_scope": "逐法核所列连续摘录与应用提示；未声明193178字的全部连续章节均已精读，完整章节按BF-B/D法号另查。",
+  "cards": [
+    {
+      "number": 1,
+      "title": "前后引从升迁吉",
+      "understanding": "前后推引、扶持或促动，须分引干、引支以及被引对象。",
+      "inquiry": "先定位本问的人、事项或处所，再看推引所向及关键类神；不由引从直接推定升迁、搬家。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "6e31f77ea28f3341bd6276abaaa374fbb23773d101874e51a7918884aea27567",
+          "line_start": 186,
+          "line_end": 186
+        },
+        {
+          "omitted_quote_sha256": "c0a0a32cc14bdc7ab75ca9961dc265a03b61b9d44fd775a15f764bc8ebbe4a7e",
+          "line_start": 190,
+          "line_end": 190
+        }
+      ],
+      "originals": [
+        "BF-B01",
+        "BF-D01"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "首尾相见始终宜",
+      "understanding": "首尾联结或往复回环，可表现为延续、聚合，也可表现为牵缠。",
+      "inquiry": "区分一旬周遍与回环；所求是成合还是解散会改变取义，循环本身不保证成功。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "3e9073dbe0410afeeeb3a9184387779612068db94b00eefc7e790bfed6347528",
+          "line_start": 370,
+          "line_end": 370
+        },
+        {
+          "omitted_quote_sha256": "2c4809033b3c11fdaf16907ef22c8706fa03b2a73d7d513c553ef23ec38a27c1",
+          "line_start": 433,
+          "line_end": 433
+        }
+      ],
+      "originals": [
+        "BF-B02",
+        "BF-D02"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "帘幕贵人高甲第",
+      "understanding": "帘幕贵人提供考官、评审或选拔支持的取类线索。",
+      "inquiry": "先分选拔与考核，再核其是否对应本问评审角色及实际作用；不能把有考官之象当录取结果。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "121de1b67be2e6fbcb0e7322c205d203840f268553c8b641445fa17876ce0c25",
+          "line_start": 455,
+          "line_end": 455
+        },
+        {
+          "omitted_quote_sha256": "4375a78a6e93fb31654b13bdc70f340c038adfac4d5f99e1b9430fc001b005ac",
+          "line_start": 459,
+          "line_end": 459
+        }
+      ],
+      "originals": [
+        "BF-B03",
+        "BF-D03"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "催官使者赴官期",
+      "understanding": "催促、动得急、气势较大；赴任只是其中一种用途。",
+      "inquiry": "以真实目标分赴任、行人及其他事，结合虎鬼状态和空实；催动不等于办成。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "47f009c1ed7e0d435e40be5bb55549eeb21494900970b5d4e2105955213fdcc3",
+          "line_start": 616,
+          "line_end": 616
+        },
+        {
+          "omitted_quote_sha256": "9b92d834fbb9f8f98442242d29d67d6a6f46fb8ad47a567c6faf3ece6bd03d43",
+          "line_start": 620,
+          "line_end": 620
+        }
+      ],
+      "originals": [
+        "BF-B04",
+        "BF-D04"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "六阳数足须公用",
+      "understanding": "全阳描述显露、向外的课传气态，不能替代具体类象。",
+      "inquiry": "看本问是否涉及公开行事、公务或外向活动；本问类神与过程照原方法分析。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "08fb54813e6f2ed5d2c074163ea3e6f6d1bd06a9544b232457d40331d9524051",
+          "line_start": 678,
+          "line_end": 678
+        },
+        {
+          "omitted_quote_sha256": "516ddacc9d105dcd4c79eebbc2a164f9e947d97bbde175f84ce6c65034af4041",
+          "line_start": 692,
+          "line_end": 692
+        }
+      ],
+      "originals": [
+        "BF-B05",
+        "BF-D05"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "六阴相继尽昏迷",
+      "understanding": "全阴描述隐伏、内向、迟滞等气态，不能据此断败。",
+      "inquiry": "看隐蔽、安静是否反而适合本问；不把阴支直接说成蒙骗、疾病或失败。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "08fb54813e6f2ed5d2c074163ea3e6f6d1bd06a9544b232457d40331d9524051",
+          "line_start": 678,
+          "line_end": 678
+        },
+        {
+          "omitted_quote_sha256": "516ddacc9d105dcd4c79eebbc2a164f9e947d97bbde175f84ce6c65034af4041",
+          "line_start": 692,
+          "line_end": 692
+        }
+      ],
+      "originals": [
+        "BF-B06",
+        "BF-D06"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "旺禄临身徒妄作",
+      "understanding": "旺禄临身提示现有资源、位置可用以及守成的比较价值。",
+      "inquiry": "比较现处与拟去之处的实际条件；守成是待比较的策略，不由格名禁止一切变化。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "fe13a67306c640fcc846ccf895eb4a207e414e9687a9397ccb14e9eefbcb44d0",
+          "line_start": 784,
+          "line_end": 784
+        },
+        {
+          "omitted_quote_sha256": "9bdf296a020b3e06c049c69c934b520e7b46c8025b9c713e88f90135e3c3e17d",
+          "line_start": 798,
+          "line_end": 798
+        }
+      ],
+      "originals": [
+        "BF-B07",
+        "BF-D07"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "权摄不正禄临支",
+      "understanding": "日禄临支，利益或资源落在支所代表的对象上。",
+      "inquiry": "先定支是他人、家、现单位还是所求对象；归我之支与归他之支不能同断，也可能与本问无关。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "bfbdb8608b0eae12e216eeb92885b894e7f519d04036cbbbcbfee82f3eafd90f",
+          "line_start": 856,
+          "line_end": 856
+        },
+        {
+          "omitted_quote_sha256": "dc2bd827cefc11b8bc443ae616d565af0c2ce05d1e63e633cc7bcfdabdca850c",
+          "line_start": 892,
+          "line_end": 892
+        }
+      ],
+      "originals": [
+        "BF-B08",
+        "BF-D08"
+      ]
+    },
+    {
+      "number": 9,
+      "title": "避难逃生须弃旧",
+      "understanding": "比较可依之处，避开克墓脱空而寻可用的生财禄旺。",
+      "inquiry": "把趋避建议与结果预测分开；先确认有无真实可选路径，再用现有方法比较，不因须弃旧就预言必换环境。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "081c989fa47f0c7728ede644eaf66a059e4db4ec97d568ab05bf03d58fc507fa",
+          "line_start": 932,
+          "line_end": 932
+        },
+        {
+          "omitted_quote_sha256": "f65c1ab66a359e653a7cf8741d16d92fb31c0855b904eb142de82962e3360ad0",
+          "line_start": 936,
+          "line_end": 936
+        }
+      ],
+      "originals": [
+        "BF-B09",
+        "BF-D09"
+      ]
+    },
+    {
+      "number": 10,
+      "title": "朽木难雕别作为",
+      "understanding": "斫轮取加工成材之意，朽木另有卯自空的条件。",
+      "inquiry": "区分斫轮、卯自空与坐空；看本问是否需要加工、磨炼及其对象是否可用，不能一见申克卯便断败。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "f4d3288458f2766e1706761381bc281855fe4a75be6fc0d2ee6f5ea767a1dab9",
+          "line_start": 1016,
+          "line_end": 1016
+        },
+        {
+          "omitted_quote_sha256": "4630fc735f26520f3736bc28909609bd277d57c3481841adc0da3b890e2da8e9",
+          "line_start": 1026,
+          "line_end": 1026
+        }
+      ],
+      "originals": [
+        "BF-B10",
+        "BF-D10"
+      ]
+    },
+    {
+      "number": 11,
+      "title": "众鬼虽彰全不畏",
+      "understanding": "鬼虽多，仍须考察制约与转生关系。",
+      "inquiry": "先确定鬼在本问代表什么，再核救神位置、气态、可达性与时序；有子孙不等于已经解救。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "c60a2e236795187aa2307a2c8d35f915cb6332550d8b396c31353411e35628f5",
+          "line_start": 1082,
+          "line_end": 1082
+        },
+        {
+          "omitted_quote_sha256": "632ee5f3ad27a897e948b7953b5b2146ffd541417cdab3eb16efe3664296e00f",
+          "line_start": 1086,
+          "line_end": 1086
+        }
+      ],
+      "originals": [
+        "BF-B11",
+        "BF-D11"
+      ]
+    },
+    {
+      "number": 12,
+      "title": "虽忧狐假虎威仪",
+      "understanding": "依托所在位置或外力，使不利作用受牵制。",
+      "inquiry": "分清日干与寄宫；比较留在依托处和离位后的作用，不把受庇护等同自身力量已经增强。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "7916167f8712b1822990c55ad15a9c7b15680f240bbb655cc3dee7f6241bf049",
+          "line_start": 1171,
+          "line_end": 1171
+        },
+        {
+          "omitted_quote_sha256": "ef2bc8703484af4b1b9a073e1ae47add8e5956ca8e106d48ffe8c030e13122a3",
+          "line_start": 1179,
+          "line_end": 1179
+        }
+      ],
+      "originals": [
+        "BF-B12",
+        "BF-D12"
+      ]
+    },
+    {
+      "number": 13,
+      "title": "鬼贼当时无畏忌",
+      "understanding": "鬼当令有贪荣旺的解释，并有时限。",
+      "inquiry": "区分当前作用与后来衰退时的变化，按既定U02、U03核制救；不能泛化为旺鬼永远无害。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "80e85c8c8ccba2b515a8ec093ceb08bfb91edf52ee6def6c3f2991fd0efacf76",
+          "line_start": 1235,
+          "line_end": 1235
+        },
+        {
+          "omitted_quote_sha256": "6148506ee5b1185eed5b29934d12a40d84809128b2d9bd836abacd6216f36f05",
+          "line_start": 1237,
+          "line_end": 1237
+        }
+      ],
+      "originals": [
+        "BF-B13",
+        "BF-D13"
+      ]
+    },
+    {
+      "number": 14,
+      "title": "传财太旺返财亏",
+      "understanding": "所求资源旺而取得能力不足，或财自贪生旺。",
+      "inquiry": "比较财、求者及提供者的能力和取得通路；财旺不是财亏的充分理由，更不能把所有旺财都判为不得。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "aeee776815d56b7fd37dd2bef3766f8ee51ad4ca3d178c80d703870a3f47425d",
+          "line_start": 1261,
+          "line_end": 1261
+        },
+        {
+          "omitted_quote_sha256": "63b77b1a7c52af725263bf9de085e22959c93f10427ed750dc33987abe9d046c",
+          "line_start": 1265,
+          "line_end": 1265
+        }
+      ],
+      "originals": [
+        "BF-B14",
+        "BF-D14"
+      ]
+    },
+    {
+      "number": 15,
+      "title": "脱上逢脱防虚诈",
+      "understanding": "脱上再脱，着重连续耗损及虚浮倾向。",
+      "inquiry": "沿真实作用链分辨耗谁、耗什么；核是否关联本问资源，不因虚诈之名认定有人诈骗。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "821bd04e0fef332a41fa22d5ab9bbf67586c2e785e736bee3d5b94f38b3e40e4",
+          "line_start": 1313,
+          "line_end": 1313
+        },
+        {
+          "omitted_quote_sha256": "74857aa700276a7a8d2ce2e60e4f26ec489f4187e9e5a61ef2f74979561eebfc",
+          "line_start": 1315,
+          "line_end": 1315
+        }
+      ],
+      "originals": [
+        "BF-B15",
+        "BF-D15"
+      ]
+    },
+    {
+      "number": 16,
+      "title": "空上乘空事莫追",
+      "understanding": "旬空与天空叠见，提示虚浮、欠落实或难着手。",
+      "inquiry": "先看空的对象是不是本问所求及落在哪个环节；不能用空空格名一概取消其他实有类象。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "22b2770948981dc78134543eb329116021e5541b58253f85ee504928b3c3c8b5",
+          "line_start": 1355,
+          "line_end": 1355
+        },
+        {
+          "omitted_quote_sha256": "093728eefce3911bba2c8b14f700c02e82ecc792a413decb4b97e0276d44a21d",
+          "line_start": 1357,
+          "line_end": 1357
+        }
+      ],
+      "originals": [
+        "BF-B16",
+        "BF-D16"
+      ]
+    },
+    {
+      "number": 17,
+      "title": "进茹空亡宜退步",
+      "understanding": "前进路径遇空，提示审视退守或另择路径。",
+      "inquiry": "检查前进与退守各自所遇的类神、年命及空实；宜退是条件性策略，不是进茹逢空必败。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "883572b7d25737e7011be34af6f57446178d090ea777e8a7c968e165898c052d",
+          "line_start": 1387,
+          "line_end": 1387
+        },
+        {
+          "omitted_quote_sha256": "130cf03d8700c6e4479f507f6f414a010fcf3c744c103675f134b7e0f4009833",
+          "line_start": 1399,
+          "line_end": 1399
+        }
+      ],
+      "originals": [
+        "BF-B17",
+        "BF-D17"
+      ]
+    },
+    {
+      "number": 18,
+      "title": "踏脚空亡进用宜",
+      "understanding": "退行路径遇空，提示比较向前是否有可用之处。",
+      "inquiry": "同第17法联看；干上与三传谁旺谁脱、鬼空还是生空会改变选择，不能机械逢退空就进。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "58116bf3152d1be10464636ef62ce12d3465b6e9601d210d968110dbd64d24c2",
+          "line_start": 1421,
+          "line_end": 1421
+        },
+        {
+          "omitted_quote_sha256": "170c0c8948709cc60db01bed1d76909517337332391b422677b240e0235bca0c",
+          "line_start": 1423,
+          "line_end": 1423
+        }
+      ],
+      "originals": [
+        "BF-B18",
+        "BF-D18"
+      ]
+    },
+    {
+      "number": 19,
+      "title": "胎财生气妻怀孕",
+      "understanding": "胎、生气、财等同位，属于胎孕专项取类线索。",
+      "inquiry": "分清问有孕与问生产的对象和方法；非相关问题可以不采用，不能只凭格名确认怀孕。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "94fb37930dc4f2fe0d30323d359f570a083a60e41f7ff90b5bf78fd8655c7f2b",
+          "line_start": 1449,
+          "line_end": 1449
+        },
+        {
+          "omitted_quote_sha256": "cd5d6eafda618ff9a8ee761c775b501b169b6c546386307985bc9a4da84fc61b",
+          "line_start": 1451,
+          "line_end": 1451
+        },
+        {
+          "omitted_quote_sha256": "1a141b7f335e5084413e3b1f3075ceda8f3cc4640a9ce1f319d703113c8084bd",
+          "line_start": 1463,
+          "line_end": 1463
+        }
+      ],
+      "originals": [
+        "BF-B19",
+        "BF-D19"
+      ]
+    },
+    {
+      "number": 20,
+      "title": "胎财死气损胎推",
+      "understanding": "胎与月死气并见，提供孕育受阻的专项观察方向。",
+      "inquiry": "分胎与产及实际阶段，核胎神、母体、动神与其他依据；不得由条名直接宣告流产或胎死。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "0b4486873f84068d064c3ae557aa98b024e67997de1fd421e53a700a16d7d324",
+          "line_start": 1630,
+          "line_end": 1630
+        },
+        {
+          "omitted_quote_sha256": "f3e30769c3c0078dc48bdb25c28dd05eb023f287554ed769f8be2f6868b87301",
+          "line_start": 1662,
+          "line_end": 1662
+        }
+      ],
+      "originals": [
+        "BF-B20",
+        "BF-D20"
+      ]
+    },
+    {
+      "number": 21,
+      "title": "交车相合交关利",
+      "understanding": "交车是双方交叉作用；生合可描述沟通、互助或接近。",
+      "inquiry": "先定双方和作用方向，结合各自状态与本问目标；关系和合不等于交易、婚姻或合作必成。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "06ca5285fcfe91085664bf09d7751890b7b67bee40cb2d93430507e5cf1fec0a",
+          "line_start": 1674,
+          "line_end": 1674
+        },
+        {
+          "omitted_quote_sha256": "57182059baba844f76a225a6760aea2ada8071173f1e56d97205068e8da17995",
+          "line_start": 1678,
+          "line_end": 1678
+        }
+      ],
+      "originals": [
+        "BF-B21",
+        "BF-D21"
+      ]
+    },
+    {
+      "number": 22,
+      "title": "上下皆合两心齐",
+      "understanding": "上下、内外关系可有一致与不一致的层次。",
+      "inquiry": "成格依用户已定《大全》；分上神相合、上下各合与其他组合，不把一层合补成两心全齐。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "96ccc7dbba0bcc8e72aa17957d6a3f31424d5e8098f541e09f44b11ac2494b21",
+          "line_start": 1756,
+          "line_end": 1756
+        },
+        {
+          "omitted_quote_sha256": "def0dbe497d62b1f25c54262cadd0451b80a66cd462c128323341137c379b4c4",
+          "line_start": 1778,
+          "line_end": 1778
+        }
+      ],
+      "originals": [
+        "BF-B22",
+        "BF-D22"
+      ],
+      "adoption_note": "成格定义沿用用户已定《大全》。北海摘录用于理解关系层次，不据此改匹配算法。"
+    },
+    {
+      "number": 23,
+      "title": "彼求我事支传干",
+      "understanding": "支传干描述由支端向干端的发展方向。",
+      "inquiry": "先定双方、内外或去来身份，再解释谁向谁；不能固定翻译为别人求我，也不因流向推定办成。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "0e119e3e5ef9495eccf6d60779a01a32b4c2179af7d9ae70bceb9e26d8683671",
+          "line_start": 1807,
+          "line_end": 1807
+        },
+        {
+          "omitted_quote_sha256": "a4578761114abc162d702447ea6e78db294a595f33e9fc97b1ecf9737d5a2bfa",
+          "line_start": 1826,
+          "line_end": 1826
+        }
+      ],
+      "originals": [
+        "BF-B23",
+        "BF-D23"
+      ]
+    },
+    {
+      "number": 24,
+      "title": "我求彼事干传支",
+      "understanding": "干传支描述由干端向支端的发展方向。",
+      "inquiry": "先定双方及来归区别，再解释主动、归内或赴彼；同一流向可随问事角色改变含义。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "0e119e3e5ef9495eccf6d60779a01a32b4c2179af7d9ae70bceb9e26d8683671",
+          "line_start": 1807,
+          "line_end": 1807
+        },
+        {
+          "omitted_quote_sha256": "a4578761114abc162d702447ea6e78db294a595f33e9fc97b1ecf9737d5a2bfa",
+          "line_start": 1826,
+          "line_end": 1826
+        }
+      ],
+      "originals": [
+        "BF-B24",
+        "BF-D24"
+      ]
+    },
+    {
+      "number": 25,
+      "title": "金日逢丁凶祸动",
+      "understanding": "金日逢丁突出突然发动及暗中作用线索。",
+      "inquiry": "结合旬丁支神、角色与占类；仕途可能取催动，其他事另核，不能因标题直接认定凶祸。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "d78a542fae787af8bf5755e0d4d522bf15e12f030eee26aebbd16516d0df87fd",
+          "line_start": 1838,
+          "line_end": 1838
+        },
+        {
+          "omitted_quote_sha256": "d01b14718d3fde5fda4895d51c4df9888a9dbb44e4917d943d32a6495fbe1eba",
+          "line_start": 1840,
+          "line_end": 1840
+        }
+      ],
+      "originals": [
+        "BF-B25",
+        "BF-D25"
+      ]
+    },
+    {
+      "number": 26,
+      "title": "水日逢丁财动之",
+      "understanding": "财与丁、马关联，描述财物或相关关系的变动。",
+      "inquiry": "先辨水日财动与财乘丁马等分支；动进、动出、聚合、分离均须另核，不把动财当得财。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "7ce738036927f43295b140b0941fa2b31bd743a12a8c032e686cb5522f0b8445",
+          "line_start": 1933,
+          "line_end": 1933
+        },
+        {
+          "omitted_quote_sha256": "8104155269d316a91c80807ed4190166003d5a0d4ba6952eafe25e22bd7477b0",
+          "line_start": 1955,
+          "line_end": 1955
+        }
+      ],
+      "originals": [
+        "BF-B26",
+        "BF-D26"
+      ]
+    },
+    {
+      "number": 27,
+      "title": "传财化鬼财休觅",
+      "understanding": "财生鬼或传脱等子格，须分别沿作用链解释。",
+      "inquiry": "看财究竟扶谁及鬼在本问的职责，核空实与制救；只匹配传脱时不能补称已成财化鬼。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "05d5aadd7043d19141e57336187dd3eb4c5bbbecdd95194e5acf219d33c8ac69",
+          "line_start": 1975,
+          "line_end": 1975
+        },
+        {
+          "omitted_quote_sha256": "3eced5d34fffea867ae19ab4ef97e1e1e521a96419128dedc9cb0f4d8c04aa92",
+          "line_start": 2001,
+          "line_end": 2001
+        }
+      ],
+      "originals": [
+        "BF-B27",
+        "BF-D27"
+      ]
+    },
+    {
+      "number": 28,
+      "title": "传鬼化财财险危",
+      "understanding": "鬼局中鬼空而财实，提示风险与可用资源并存。",
+      "inquiry": "分别考察实财、空鬼与取得代价；不因标题说危险，也不因财实保证可得。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "d08bf38a75e505d9fbb9ae662298205c8cd3977427af3de3c7dfed25733c6682",
+          "line_start": 2009,
+          "line_end": 2009
+        },
+        {
+          "omitted_quote_sha256": "3f011ee82ecdaa935ad16578c649ec9d78ae0b559524f7a1fcbcacbfc1c86b43",
+          "line_start": 2013,
+          "line_end": 2013
+        }
+      ],
+      "originals": [
+        "BF-B28",
+        "BF-D28"
+      ]
+    },
+    {
+      "number": 29,
+      "title": "眷属丰盈居狭宅",
+      "understanding": "同一三传局生干而脱支，描述两端承受不同。",
+      "inquiry": "先定干支所指，解释资源偏向与消耗分配；家宅问才考虑人宅，不直接据此断人口多、房屋小。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "b2b298b4d1550b9d23ee8ae52129b23697441de5a8e760debd7570259df06225",
+          "line_start": 2035,
+          "line_end": 2035
+        },
+        {
+          "omitted_quote_sha256": "4362ed308fbb11c23f07ee02e52cbd8b3bb45858d0ab6a9e2e8a3c023f820632",
+          "line_start": 2053,
+          "line_end": 2053
+        }
+      ],
+      "originals": [
+        "BF-B29",
+        "BF-D29"
+      ]
+    },
+    {
+      "number": 30,
+      "title": "屋宅宽广致人衰",
+      "understanding": "同一三传局生支而脱干，描述投入一端、耗另一端。",
+      "inquiry": "可依所问分析人事规模与承受能力是否相称；屋宽只是宅占取义，非实测面积或一概失败。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "db1d48256adf6e9cb6c181ae3904a28d19f25df492effaf2579245fcf7eb6754",
+          "line_start": 2073,
+          "line_end": 2073
+        },
+        {
+          "omitted_quote_sha256": "b03f851872b24807d3a95f6722595beae3342147eacc4dbd43af28f33ac68f94",
+          "line_start": 2079,
+          "line_end": 2079
+        }
+      ],
+      "originals": [
+        "BF-B30",
+        "BF-D30"
+      ]
+    },
+    {
+      "number": 31,
+      "title": "三传递生人举荐",
+      "understanding": "递生是层层传递、支持，受益落点很重要。",
+      "inquiry": "沿初中末辨方向与最终受生者；是助人、助事还是助鬼另核，不必一律生到干才有传递之象。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "8c445ed3d613cea8214d0011e380e5968b03dcfe422f6ca387b6e490eecd242e",
+          "line_start": 2127,
+          "line_end": 2127
+        },
+        {
+          "omitted_quote_sha256": "91530ca1823da2be8924303f323c394ea2b75098c9d3210f65c305d5781b171c",
+          "line_start": 2148,
+          "line_end": 2148
+        }
+      ],
+      "originals": [
+        "BF-B31",
+        "BF-D31"
+      ]
+    },
+    {
+      "number": 32,
+      "title": "三传互克众人欺",
+      "understanding": "递克描述连续牵制、冲突或压力传导。",
+      "inquiry": "核克链方向和最终受者；具体被欺、被检举等需要本问定位与其他依据，不能由标题直接认定。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "5eadd2805fb867f1b287f52a687672dff6b0ab9a9c8ade79740ec0a7c18aafca",
+          "line_start": 2156,
+          "line_end": 2156
+        },
+        {
+          "omitted_quote_sha256": "be1f59f81b5f69a4d5207f893ac9394721d2daa1952c4a9ed2287142353dd21c",
+          "line_start": 2158,
+          "line_end": 2158
+        },
+        {
+          "omitted_quote_sha256": "9af80567ee2bb15397161d163d000780041db4889d6fcbef71deb62ea27b656e",
+          "line_start": 2162,
+          "line_end": 2162
+        }
+      ],
+      "originals": [
+        "BF-B32",
+        "BF-D32"
+      ]
+    },
+    {
+      "number": 33,
+      "title": "有始无终难变易",
+      "understanding": "生传墓与墓传生代表不同的发展走向。",
+      "inquiry": "先看真实匹配分支，再将生、墓落实到本问阶段和对象；不可共用有始无终一句断语。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "590c0181af0f4f533c344c3450dd87cac3f44425cb0197a9da5ab33c84ec7468",
+          "line_start": 2209,
+          "line_end": 2209
+        },
+        {
+          "omitted_quote_sha256": "9f6c6483d1864450de3965af51639fdac96b6defc878a977b69064a0f8995c6d",
+          "line_start": 2211,
+          "line_end": 2211
+        }
+      ],
+      "originals": [
+        "BF-B33",
+        "BF-D33"
+      ]
+    },
+    {
+      "number": 34,
+      "title": "苦去甘来乐里悲",
+      "understanding": "初末作用变化，可有先阻后缓，也可喜忧交织。",
+      "inquiry": "分初鬼末子与两面刀等结构，核制救时序和类神；不能把末生初、末克干合成固定吉凶结论。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "2dde8494fb16696e59e2600af0451c52459db2a94e22b1392814f49df5036ecc",
+          "line_start": 2233,
+          "line_end": 2233
+        },
+        {
+          "omitted_quote_sha256": "c6a1610648f716b11bdbc6a3aae577c3ce3d9b11269dd9a99a2330791191bd38",
+          "line_start": 2237,
+          "line_end": 2237
+        },
+        {
+          "omitted_quote_sha256": "88b785eded9b8c3db1d4a59bfbd275ef071d98aa9b1f25cc3ef0c36ce6aab863",
+          "line_start": 2239,
+          "line_end": 2239
+        }
+      ],
+      "originals": [
+        "BF-B34",
+        "BF-D34"
+      ]
+    },
+    {
+      "number": 35,
+      "title": "人宅受脱俱招盗",
+      "understanding": "各脱是双方各有耗损，互脱是双方相互耗损。",
+      "inquiry": "先定位双方，再看耗损涉及资源、精力还是其他环节；若谈失脱须另核相应子格，不能据俱招盗认定失窃。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "265486283a812fe3f354bc6560a24ccde42913c79d22e9f34d7bd95ccc81d3d2",
+          "line_start": 2295,
+          "line_end": 2295
+        },
+        {
+          "omitted_quote_sha256": "9d39d9b6e83079cf155c1b5c038443c0296df6ef77fdd54fb04996362ac9dc50",
+          "line_start": 2297,
+          "line_end": 2297
+        }
+      ],
+      "originals": [
+        "BF-B35",
+        "BF-D35"
+      ]
+    },
+    {
+      "number": 36,
+      "title": "干支皆败势倾颓",
+      "understanding": "败气提供衰败、破旧、意气不足等取象方向。",
+      "inquiry": "分各败与互败，结合所问对象、气态及作用；不把败气直接落实成品德、情欲或具体失败事实。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "54e1123569f7ad0d5ff4c3f640952df89c76bdc19a78afe054270e69a8178d1f",
+          "line_start": 2332,
+          "line_end": 2332
+        },
+        {
+          "omitted_quote_sha256": "cf21a6b4bb0d0bc4bc1b409e9de4b93fdecc476d21ec50a23b8df5120f8a26ec",
+          "line_start": 2334,
+          "line_end": 2334
+        }
+      ],
+      "originals": [
+        "BF-B36",
+        "BF-D36"
+      ]
+    },
+    {
+      "number": 37,
+      "title": "末助初兮三等论",
+      "understanding": "末助初须分所助为财、鬼、父母等不同对象。",
+      "inquiry": "顺着末传如何支持初传分析，并核初传空实与职责；同为相生不能共用人举荐或吉利结论。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "cf382c53862c0366b148696c5063ab23b487c6b04ac7b9e269ca956bcfba2b8c",
+          "line_start": 2406,
+          "line_end": 2406
+        },
+        {
+          "omitted_quote_sha256": "91eb5d4ff020e70909dc02860e7da26d89c82e0c454ef48922e51e65b28d1caa",
+          "line_start": 2420,
+          "line_end": 2421
+        }
+      ],
+      "originals": [
+        "BF-B37",
+        "BF-D37"
+      ]
+    },
+    {
+      "number": 38,
+      "title": "闭口卦体两般推",
+      "understanding": "闭口可理解为堵塞、隐匿、不说或难通达。",
+      "inquiry": "严格区分旬尾加首、旬首乘玄、地盘旬首乘玄及禄财旬尾；只对本问相关通道取义，不由格名断具体病症。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "da63d9ee5d722eb769690ddeb2e71ad9c2a9f81c332ba595c1d607afdfc78d26",
+          "line_start": 2467,
+          "line_end": 2468
+        },
+        {
+          "omitted_quote_sha256": "d892fc98dd0d5f50008c023b165d05afcbe8b6eabe975204d13056126a74ca84",
+          "line_start": 2470,
+          "line_end": 2470
+        },
+        {
+          "omitted_quote_sha256": "1e403264d9ec620df36a434d79cd7bd933da86da4b557abdfcc9a51f2df8beb4",
+          "line_start": 2472,
+          "line_end": 2472
+        }
+      ],
+      "originals": [
+        "BF-B38",
+        "BF-D38"
+      ],
+      "adoption_note": "天盘旬首乘玄与地盘旬首上乘玄分别保留来源，不相互替代。旬尾旁义不能补成完整闭口。"
+    },
+    {
+      "number": 39,
+      "title": "太阳照武宜擒贼",
+      "understanding": "太阳与玄武关联，可描述隐事受到照察、暴露。",
+      "inquiry": "先核实际日照及本盘对应关系，再看谁需要隐藏或揭露；昼贵不等于太阳已照，不能直接保证捕获。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "92c6b261ceb65bd81b5420328f22eeb076bbff4b7488e918ec11e502288e0630",
+          "line_start": 2527,
+          "line_end": 2527
+        },
+        {
+          "omitted_quote_sha256": "70e19dac329d6497f197e7e5241fb285fc697b767ff88632d38f4e4ab72603c5",
+          "line_start": 2529,
+          "line_end": 2529
+        }
+      ],
+      "originals": [
+        "BF-B39",
+        "BF-D39"
+      ],
+      "adoption_note": "当前未核真实日照的结构仅为候选，不在正式成格清单；不能以本条查阅结果补称已成格。"
+    },
+    {
+      "number": 40,
+      "title": "后合占婚岂用媒",
+      "understanding": "后合提供亲密、结合、媒介关系的取类线索。",
+      "inquiry": "先看本问是否涉及婚配关系及后合实际所指；占别事不能凭后合扩写私情，婚配也不由格名断成。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "81f140af8d734731bffe4cc4d1f4aaae2adf9414c4d96d8bdefb731f62a7ff90",
+          "line_start": 2584,
+          "line_end": 2584
+        },
+        {
+          "omitted_quote_sha256": "3254d5ed0af0d6d8e964816f05a1d291c8e9c8e3509069c760e1f20c121d8692",
+          "line_start": 2605,
+          "line_end": 2605
+        }
+      ],
+      "originals": [
+        "BF-B40",
+        "BF-D40"
+      ]
+    },
+    {
+      "number": 41,
+      "title": "富贵干支逢禄马",
+      "understanding": "禄与马同涉干支，可提供行动与利益相联的观察方向。",
+      "inquiry": "看目标是否需要移动、职责或收入变化；并核禄的归属与马的作用，不直接保证富贵升职。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "fd94a59a3e0f751f8d9fc7e027e858e2b5831efcdf820d9147815587efa8a76b",
+          "line_start": 2611,
+          "line_end": 2611
+        },
+        {
+          "omitted_quote_sha256": "fc99f77c4ae42ebe34c02d1f0baf960c46dc86ee84b08a9e7d85ea2337c8e66a",
+          "line_start": 2613,
+          "line_end": 2613
+        }
+      ],
+      "originals": [
+        "BF-B41",
+        "BF-D41"
+      ]
+    },
+    {
+      "number": 42,
+      "title": "尊崇传内遇三奇",
+      "understanding": "三奇是附加的尊崇、整齐气势线索。",
+      "inquiry": "不同遁法分开核实，不拼凑；按北海作为锦上添花参照，不用来补救关键类神的实际缺陷。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "c98a255aeb8ed46e40ce103006c600ea513d1053b8e6097598818d6973591d2f",
+          "line_start": 2625,
+          "line_end": 2625
+        },
+        {
+          "omitted_quote_sha256": "58d608dc20527647e915262322a2cd32b6f68df63a8f440df0fc503f36c891fc",
+          "line_start": 2629,
+          "line_end": 2629
+        }
+      ],
+      "originals": [
+        "BF-B42",
+        "BF-D42"
+      ]
+    },
+    {
+      "number": 43,
+      "title": "害贵讼直作曲断",
+      "understanding": "发用害干上贵，提示与裁断或帮助者关系不协调。",
+      "inquiry": "官讼时可查审理环节，其他问事重新定位贵人；不能凭害贵直接断司法不公或胜负。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "dccb896740f9ad5294b9305965fb66dded1d670629deaba51b31ae373b43e25b",
+          "line_start": 2639,
+          "line_end": 2639
+        },
+        {
+          "omitted_quote_sha256": "7b8478190b4c4f43ef377b182338eba3bd654519f5e4b47e8187b846c17aca54",
+          "line_start": 2653,
+          "line_end": 2653
+        }
+      ],
+      "originals": [
+        "BF-B43",
+        "BF-D43"
+      ]
+    },
+    {
+      "number": 44,
+      "title": "课传俱贵转无依",
+      "understanding": "贵人遍见，可表现为多头事务、意见不一或托付分散。",
+      "inquiry": "先核哪些贵人实际主事及本问是否需其帮助；贵人多不等于助力多，也不等于一定无人可依。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "fae73e157eab914da03be6739c9413a2099f4f585269748d79b6b46335e0ef8d",
+          "line_start": 2669,
+          "line_end": 2669
+        },
+        {
+          "omitted_quote_sha256": "eed1b25ac27325acf55a315d9c177b311a97db3ab8cf375cf998d6304e9deb82",
+          "line_start": 2671,
+          "line_end": 2671
+        },
+        {
+          "omitted_quote_sha256": "a758d7ceb584060211fb3cf6fc4c94fb881a2e4bb77bf0ecb0b65cf8cf67d0b6",
+          "line_start": 2673,
+          "line_end": 2673
+        },
+        {
+          "omitted_quote_sha256": "da65bcc44d7c10069968492c3cde03700500edd87aae9744213430f3cfaffd6e",
+          "line_start": 2675,
+          "line_end": 2675
+        }
+      ],
+      "originals": [
+        "BF-B44",
+        "BF-D44"
+      ]
+    },
+    {
+      "number": 45,
+      "title": "昼夜贵加求两贵",
+      "understanding": "两贵相加或分覆干支，可描述转托、多方联系。",
+      "inquiry": "辨求两贵、贵人相会、兼任等可能义，依真实角色选择；不能固定断要找两个人才能成功。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "33b0ca04192cb6199817b33414667bf23bc4eefbc60eead5b6f48382bb95e195",
+          "line_start": 2691,
+          "line_end": 2692
+        },
+        {
+          "omitted_quote_sha256": "d7ef1d31b44ba5b67c14e1b4c3b5ec45e18d254011aa4c94d280db2304c06bbb",
+          "line_start": 2694,
+          "line_end": 2695
+        }
+      ],
+      "originals": [
+        "BF-B45",
+        "BF-D45"
+      ]
+    },
+    {
+      "number": 46,
+      "title": "贵人差迭事参差",
+      "understanding": "贵人与所在方位不协调，提示职责或时机参差。",
+      "inquiry": "分实际昼夜起将与昼夜方位分类，结合贵人气地和职责；不能由差迭直接判人品不正。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "6b4ecff071d4d2c9f950de9bdc1e9f864f204c9e36bc16b1b548b751341eace9",
+          "line_start": 2709,
+          "line_end": 2709
+        },
+        {
+          "omitted_quote_sha256": "eec8607c541b8c0191a79045f68e6d6e4dc5d56b74d73f113103346e141728d0",
+          "line_start": 2711,
+          "line_end": 2711
+        }
+      ],
+      "originals": [
+        "BF-B46",
+        "BF-D46"
+      ]
+    },
+    {
+      "number": 47,
+      "title": "贵虽在狱宜临干",
+      "understanding": "贵临辰戌与临身的情境不同，须看例外。",
+      "inquiry": "乙寄辰、辛寄戌时，不把贵临干误说入狱；相关权力、帮助是否受阻仍按本问检验。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "5e338e3b3c520db579fb589c4e537f693074380b0cb695292a5dd7bdd5b5dd9c",
+          "line_start": 2735,
+          "line_end": 2736
+        },
+        {
+          "omitted_quote_sha256": "f9e19abf0bb4e4582497b21798370e38978d96ee3aa501f59388dbaba6e47e2c",
+          "line_start": 2744,
+          "line_end": 2744
+        }
+      ],
+      "originals": [
+        "BF-B47",
+        "BF-D47"
+      ]
+    },
+    {
+      "number": 48,
+      "title": "鬼乘天乙乃神祗",
+      "understanding": "天乙与日鬼并见，同一组合在不同占类有不同角色。",
+      "inquiry": "工作可取权力职责等方向，其他事按类定位；神祇属原书传统解释，不能由成格宣布现实病因或超自然事实。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "5663ba0ac66e658779de91e7ea69226856b2050b5d6dac0d0ddf9a05ed8dd17c",
+          "line_start": 2788,
+          "line_end": 2788
+        },
+        {
+          "omitted_quote_sha256": "71b091e9b2d9b2f96b9c59bbe4a09dc86cded5f0163e0262af1dd250f114ec71",
+          "line_start": 2790,
+          "line_end": 2790
+        }
+      ],
+      "originals": [
+        "BF-B48",
+        "BF-D48"
+      ],
+      "adoption_note": "神祇等为原书传统解释身份，非程序事实或现实病因。"
+    },
+    {
+      "number": 49,
+      "title": "两贵受克难干贵",
+      "understanding": "两贵受地克，描述可求助者自身受制。",
+      "inquiry": "看本问是否依赖这些帮助，再核是否有别的通路；白虎递牒等专用可异，不用难干贵否决所有事。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "34553c0accdb05a4b6e1c6fbda492d454f26184509606930501db14805b655b9",
+          "line_start": 2803,
+          "line_end": 2803
+        },
+        {
+          "omitted_quote_sha256": "0a4050db0b9b002dd354f183d7d9837bb13c995a6c8d3ef8a015a145ab55b5fd",
+          "line_start": 2809,
+          "line_end": 2809
+        }
+      ],
+      "originals": [
+        "BF-B49",
+        "BF-D49"
+      ]
+    },
+    {
+      "number": 50,
+      "title": "二贵皆空虚喜期",
+      "understanding": "两贵空陷，描述所期待助力与兑现之间可能落差。",
+      "inquiry": "区分未见、见而空、承诺与落实；按现行空亡方法查具体作用，不直接将所有求助判为无效。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "d7875e7a966db268fa192e560699f822c7db39f8bb071071bd84b989f3fea985",
+          "line_start": 2823,
+          "line_end": 2823
+        },
+        {
+          "omitted_quote_sha256": "ba85be5f9aba89eba3b07835d3362284ef94757a88bc0b6dd99ffe66facd790f",
+          "line_start": 2825,
+          "line_end": 2825
+        }
+      ],
+      "originals": [
+        "BF-B50",
+        "BF-D50"
+      ]
+    },
+    {
+      "number": 51,
+      "title": "魁度天门关隔定",
+      "understanding": "魁度天门描述关隔，也有择时用途。",
+      "inquiry": "先分择时、趋避与已经起课的判断；是否阻碍本问通道须另核，不把戌加亥当全局失败开关。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "125bfa236170ef26c27e9c9ebefabf13156526835cf423fe23a043b6a9b8f022",
+          "line_start": 2835,
+          "line_end": 2835
+        },
+        {
+          "omitted_quote_sha256": "93de40f75a47c683b8dd134e9d4bfd6abef792e08985b573579c63045fa26e25",
+          "line_start": 2861,
+          "line_end": 2861
+        }
+      ],
+      "originals": [
+        "BF-B51",
+        "BF-D51"
+      ]
+    },
+    {
+      "number": 52,
+      "title": "罡塞鬼户任谋为",
+      "understanding": "罡塞鬼户取遮护、避难等特定适宜方向。",
+      "inquiry": "按本问是否需要隐蔽、避害取义；任谋为不是百事可成，更不能把择时适宜当结果保证。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "72f39e7e413d204a23ca0fb2dc839925b71319193028b5762b04b8f37a61e6b3",
+          "line_start": 2873,
+          "line_end": 2873
+        },
+        {
+          "omitted_quote_sha256": "586094a1d9a73176e235bd48b3ca91b04468d92bca894607b4d01ca0218baf96",
+          "line_start": 2875,
+          "line_end": 2875
+        }
+      ],
+      "originals": [
+        "BF-B52",
+        "BF-D52"
+      ]
+    },
+    {
+      "number": 53,
+      "title": "两蛇夹墓凶难免",
+      "understanding": "蛇与墓叠见，提供缠绕、蒙昧、难解的情况线索。",
+      "inquiry": "核谁受墓、冲解是否可用及其位置空实；不能只凭凶难免断不可救或具体死亡。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "41ad10eaf416a9270106ba6685e45fa6a6656f1d1ad78f34cfec29e1f00c3643",
+          "line_start": 2881,
+          "line_end": 2881
+        },
+        {
+          "omitted_quote_sha256": "10c850e29e2a8a358a375f6b65166c6f61026dfb98518705b90482b6d1efd43b",
+          "line_start": 2885,
+          "line_end": 2885
+        }
+      ],
+      "originals": [
+        "BF-B53",
+        "BF-D53"
+      ]
+    },
+    {
+      "number": 54,
+      "title": "虎视逢虎力难施",
+      "understanding": "虎视再逢虎，描述受压、惊危与难施力。",
+      "inquiry": "先辨柔日昴星与实际白虎，申寅旁象另核；紧迫气氛与事情结果分开看。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "86b94c531801a3c3c4a8e757a2e59583c8c4268bc467de634883aeeaaf945285",
+          "line_start": 2909,
+          "line_end": 2909
+        },
+        {
+          "omitted_quote_sha256": "6af90a25d6d55f454bdbf3e0a240d5262575b1b556d3696bff60ca655fcc6372",
+          "line_start": 2915,
+          "line_end": 2915
+        }
+      ],
+      "originals": [
+        "BF-B54",
+        "BF-D54"
+      ]
+    },
+    {
+      "number": 55,
+      "title": "所谋多拙逢网罗",
+      "understanding": "罗网描述受约束、行动不畅；捕盗等用途可异。",
+      "inquiry": "核网罩谁、所问是否需要移动、冲解能否发挥；不因成格一概劝静守或断事情不成。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "8ab58a3741874fb0fa3e74cd460d5214ed3fe9bef2b93d2074f14e45de375525",
+          "line_start": 2939,
+          "line_end": 2939
+        },
+        {
+          "omitted_quote_sha256": "3fdffbe052e7bb6901c86d36c90e9e3ad6f02e5e58231b39c83dab56da0b8e4b",
+          "line_start": 2941,
+          "line_end": 2941
+        }
+      ],
+      "originals": [
+        "BF-B55",
+        "BF-D55"
+      ]
+    },
+    {
+      "number": 56,
+      "title": "天网自裹己招非",
+      "understanding": "墓与本人年命相连，提供切身牵绊、自陷的线索。",
+      "inquiry": "身份须已核，不能把他人年命套本人；当前自动分支只核已确认本命条件，行年等书中旁义另核。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "423550b7df4f432fead3d42bf6ef6632d716099a6d78b2bda0ac3ce997ed123c",
+          "line_start": 2978,
+          "line_end": 2978
+        },
+        {
+          "omitted_quote_sha256": "116061e95419418e36ec59a6ee79221756afdc6c1ab0d8aec5df4e0d0dc9ada3",
+          "line_start": 2994,
+          "line_end": 2994
+        }
+      ],
+      "originals": [
+        "BF-B56",
+        "BF-D56"
+      ],
+      "adoption_note": "北海兼论行年、本命；当前BF56-life基本匹配只确认已核本人本命。"
+    },
+    {
+      "number": 57,
+      "title": "费有余而得不足",
+      "understanding": "所费与所得不对称，关键在实际可用的得失。",
+      "inquiry": "分别列生、财、官与鬼、脱等对象的空实，不把所有鬼都当费用；所问不同，得与费的意义也不同。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "6b921ece29683b7aeafb89f97b94ed137188d45caef574c7d45be526b0f16c02",
+          "line_start": 3014,
+          "line_end": 3014
+        },
+        {
+          "omitted_quote_sha256": "67ba850f921e8d2b9b4b90eae42256d360c6a415f2db329a7c16042b169bdf3f",
+          "line_start": 3050,
+          "line_end": 3050
+        }
+      ],
+      "originals": [
+        "BF-B57",
+        "BF-D57"
+      ]
+    },
+    {
+      "number": 58,
+      "title": "用破身心无所归",
+      "understanding": "起点所依破损，而后续缺乏承接。",
+      "inquiry": "先看用破的是哪种所求，是否另有实有类神或救助；走投无路是描述方向，不能代替完整判断。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "344fa4648bb58b025aedd6649e42847d36b0d6e040315eebc3fe358cfe477133",
+          "line_start": 3110,
+          "line_end": 3110
+        },
+        {
+          "omitted_quote_sha256": "12a76851c8050c2a3a99d3e5bee7769419aca0c85c55767bb182055760a1b4c8",
+          "line_start": 3112,
+          "line_end": 3112
+        }
+      ],
+      "originals": [
+        "BF-B58",
+        "BF-D58"
+      ]
+    },
+    {
+      "number": 59,
+      "title": "华盖覆日人昏晦",
+      "understanding": "华盖与墓覆临，可描述遮蔽、不明或停滞。",
+      "inquiry": "须分华盖、普通墓和月将兼墓等层次；核本问需要保存还是开展，不把墓一概作失败。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "e82c5a252ce2e3c3274bab8ab66dbf048b0aadd392a28ac63a6c30ff2bf3dea3",
+          "line_start": 3119,
+          "line_end": 3119
+        },
+        {
+          "omitted_quote_sha256": "040a0de34c92474fd2eafa53ba36004dfd2b2a5294369d808b45d22c78c90cc7",
+          "line_start": 3127,
+          "line_end": 3127
+        }
+      ],
+      "originals": [
+        "BF-B59",
+        "BF-D59"
+      ]
+    },
+    {
+      "number": 60,
+      "title": "太阳射宅屋光辉",
+      "understanding": "太阳临支可提供明朗、照察或得到显现的取象。",
+      "inquiry": "先看支代表何物及实际日照条件；不能直接把屋光辉解释成房屋采光测量或全事转吉。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "e82c5a252ce2e3c3274bab8ab66dbf048b0aadd392a28ac63a6c30ff2bf3dea3",
+          "line_start": 3119,
+          "line_end": 3119
+        },
+        {
+          "omitted_quote_sha256": "040a0de34c92474fd2eafa53ba36004dfd2b2a5294369d808b45d22c78c90cc7",
+          "line_start": 3127,
+          "line_end": 3127
+        }
+      ],
+      "originals": [
+        "BF-B60",
+        "BF-D60"
+      ]
+    },
+    {
+      "number": 61,
+      "title": "干乘墓虎无占病",
+      "understanding": "墓与虎同临身，描述蒙晦、受压与急迫风险的并见。",
+      "inquiry": "按相关对象查墓、虎、空及救解，不从疾病标题宣告生死；原书内部空墓措辞不同仍沿现行口径。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "be83ba00ed9c81fce40a5a95bfd03047505dc3be18331fcacb71bdb46424b984",
+          "line_start": 3147,
+          "line_end": 3147
+        },
+        {
+          "omitted_quote_sha256": "1b0e090e23406bbf750dbb9f489fef18074ead6704a88efa77ab4cff15688efb",
+          "line_start": 3151,
+          "line_end": 3151
+        }
+      ],
+      "originals": [
+        "BF-B61",
+        "BF-D61"
+      ],
+      "adoption_note": "本章讨论的空墓措辞差别保留原文；不另设空墓必凶或必救规则，仍按现行空亡专项及U口径。"
+    },
+    {
+      "number": 62,
+      "title": "支乘墓虎有伏尸",
+      "understanding": "虎墓临支，属于宅与藏埋等传统取类的组合线索。",
+      "inquiry": "先核支的角色、是否克支及月将等例外；有伏尸是古代断语，不能由标签宣布现场存在尸骨。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "b27aa39febfa2a14eae2632af2a4acc52e0539a79ec1d36b4632d8a99b1e1b8e",
+          "line_start": 3188,
+          "line_end": 3188
+        },
+        {
+          "omitted_quote_sha256": "838e8a13e70351ee9d7173fa2c9ad0ed2765a9ccf3869d001c0deddb52181c12",
+          "line_start": 3224,
+          "line_end": 3224
+        }
+      ],
+      "originals": [
+        "BF-B62",
+        "BF-D62"
+      ]
+    },
+    {
+      "number": 63,
+      "title": "彼此全伤防两损",
+      "understanding": "各伤是双方各自受到克制。",
+      "inquiry": "先辨受克者身份与承受能力，检查双方是否都影响本问目标；可描述共同压力，不直接断双方必败。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "bd4f5b233258c82492dc267fd07a5fd7a236fdfff70b25a76e75a7fe850cdb2c",
+          "line_start": 3256,
+          "line_end": 3256
+        },
+        {
+          "omitted_quote_sha256": "fa46dcc15cc5a5ca3a1ff28ca6d836365d20f98668a19c1a0eb34b834b88852b",
+          "line_start": 3258,
+          "line_end": 3258
+        }
+      ],
+      "originals": [
+        "BF-B63",
+        "BF-D63"
+      ]
+    },
+    {
+      "number": 64,
+      "title": "夫妇芜淫各有私",
+      "understanding": "交互受克与交互下克上，是不同的对待关系。",
+      "inquiry": "分别分析相互损害与观念行为不合；不由芜淫认定出轨，也不由解离格名直接断分手。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "3a5b2095fc373e96f98ce16521d40ea3084e62ed217860652777c81b2e5dd22d",
+          "line_start": 3280,
+          "line_end": 3280
+        },
+        {
+          "omitted_quote_sha256": "ceb9cef6772597f03ef6f3eb3a6de7d7b8426f21cb9b4b2f014f5da9f427d64a",
+          "line_start": 3286,
+          "line_end": 3286
+        }
+      ],
+      "originals": [
+        "BF-B64",
+        "BF-D64"
+      ]
+    },
+    {
+      "number": 65,
+      "title": "干墓并关人宅废",
+      "understanding": "墓兼季关，提供关隔、敛藏与停滞的线索。",
+      "inquiry": "定位发自哪课以及作用对象，按S33查冲解与掌管仓库等用途；同表寡宿不重复算证。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "3b44eba0d64f1ec62fc93f62fbdc1aea6f563337bd6c73632501667108cd3def",
+          "line_start": 3302,
+          "line_end": 3302
+        },
+        {
+          "omitted_quote_sha256": "eb6bfebf37397d471ba07549fe45b9b64112aa1c262481d62aad12cfc0d69aaf",
+          "line_start": 3304,
+          "line_end": 3304
+        }
+      ],
+      "originals": [
+        "BF-B65",
+        "BF-D65"
+      ]
+    },
+    {
+      "number": 66,
+      "title": "支坟财并旅程稽",
+      "understanding": "支墓作财，涉及目的地、资源与停滞的关系。",
+      "inquiry": "在出行经商等相关问事中查取得路径；若本问无行程，不把旅程稽硬说成地理移动受阻。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "a7b00376a18881e8345f34e3134495ed94cfc158aab7887f3a7b34e9e04de9b0",
+          "line_start": 3316,
+          "line_end": 3316
+        },
+        {
+          "omitted_quote_sha256": "0289f10bc392259faabb96cf70205ebd15781d55f68c6083fba660914324cff8",
+          "line_start": 3318,
+          "line_end": 3318
+        }
+      ],
+      "originals": [
+        "BF-B66",
+        "BF-D66"
+      ]
+    },
+    {
+      "number": 67,
+      "title": "受虎克神为病症",
+      "understanding": "由白虎作用到的对象寻找病症等传统取类线索。",
+      "inquiry": "先确认疾病问项及受克对象，分病因、症状、治疗与结果；这些传统对应不能代替现实医学诊断或处置。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "52f63e922a83ae564612dcd20629b825db4a6d57ceb737d8ad9df791c0323f44",
+          "line_start": 3338,
+          "line_end": 3338
+        },
+        {
+          "omitted_quote_sha256": "2fcdc771738af15b5838ac4403ad83b050bdc36400ab3132adb419720526e695",
+          "line_start": 3342,
+          "line_end": 3342
+        }
+      ],
+      "originals": [
+        "BF-B67",
+        "BF-D67"
+      ]
+    },
+    {
+      "number": 68,
+      "title": "制鬼之位乃良医",
+      "understanding": "能制约关键烦忧者可作为援助方向。",
+      "inquiry": "依问定位病、盗、讼等及相应救助者，再核制救位置、气态、通路；良医是角色线索，不保证解决。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "6670c348847f98b63ef708ca2f57a6ca3de60e392d3eef19622df77eec3c94ca",
+          "line_start": 3394,
+          "line_end": 3394
+        },
+        {
+          "omitted_quote_sha256": "96033ad1089662693f5dd456f4a9c2b9635c086175ecd10ce7f69756b57c78a2",
+          "line_start": 3396,
+          "line_end": 3396
+        }
+      ],
+      "originals": [
+        "BF-B68",
+        "BF-D68"
+      ]
+    },
+    {
+      "number": 69,
+      "title": "虎乘遁鬼殃非浅",
+      "understanding": "白虎与旬遁鬼叠见，描述迅急及隐伏压力。",
+      "inquiry": "明鬼、遁鬼与虎的条件分开核，检查实际受者、空实与救解；并见不作吉凶票数，也不直接宣布灾祸。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "1fb4104fbd19e76c075c9577de3b45e8e68398e8dc090b9b23cccc4b10cd742d",
+          "line_start": 3441,
+          "line_end": 3441
+        }
+      ],
+      "originals": [
+        "BF-B69",
+        "BF-D69"
+      ],
+      "adoption_note": "原书纵空不能解等强语须连同具体组合理解，不覆盖现行U08的分对象、位置、制救处理。"
+    },
+    {
+      "number": 70,
+      "title": "鬼临三四讼灾随",
+      "understanding": "支二课同见鬼，提示同一范围内反复出现某种作用。",
+      "inquiry": "先定支为环境、对方还是其他对象，再解鬼的职责；可借此理解同类聚集，不自动推出官司疾病。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "48b162d5406adac9d316e6d364bf74601a46892fa662f6ece44d00e2f4b32552",
+          "line_start": 3467,
+          "line_end": 3467
+        },
+        {
+          "omitted_quote_sha256": "1d033d328546165381107b2445d9cb636ae2b58cdb608467b975bc3aba9c02f6",
+          "line_start": 3494,
+          "line_end": 3494
+        }
+      ],
+      "originals": [
+        "BF-B70",
+        "BF-D70"
+      ]
+    },
+    {
+      "number": 71,
+      "title": "病符克宅全家患",
+      "understanding": "病符还可表示旧事、过时之物，关键在作用方向。",
+      "inquiry": "分病符克宅与生宅、生干等用法；只在切题时取病或旧事，不将病符存在当全家患病。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "6ca7c67a0b21050e1f740477f717a6d4fcd8790bcfac7560bef9ad444f9a1f72",
+          "line_start": 3520,
+          "line_end": 3520
+        },
+        {
+          "omitted_quote_sha256": "d8c65c08e7675cfae26c3f26cfe6616adb7754b82ddfabbfa19b494d4a773b9e",
+          "line_start": 3532,
+          "line_end": 3532
+        }
+      ],
+      "originals": [
+        "BF-B71",
+        "BF-D71"
+      ]
+    },
+    {
+      "number": 72,
+      "title": "丧吊全逢挂缟衣",
+      "understanding": "丧门吊客齐见，是丧吊专项的传统象义线索。",
+      "inquiry": "核全逢条件及本问是否相关，结合实际所问与其他依据；不由名目补出亲人去世的事实或预告。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "c9a7451c26cf98b0b9144bfe06b2add8a8374170fa47651acc9679fce79d4612",
+          "line_start": 3538,
+          "line_end": 3538
+        },
+        {
+          "omitted_quote_sha256": "0cd04d7a22f6235da05c57c311c41db02043da5754276d203cc96ddc160627b6",
+          "line_start": 3542,
+          "line_end": 3542
+        }
+      ],
+      "originals": [
+        "BF-B72",
+        "BF-D72"
+      ]
+    },
+    {
+      "number": 73,
+      "title": "前后逼迫难进退",
+      "understanding": "前后受制描述进退空间受限。",
+      "inquiry": "把初传现处、回本位后的受制与其他可依之处比较；无路只是需核的状况，不是自动失败或终身论命。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "dc6943239569950c20848ae956696d706110a38c3de0537f1d2e5f4f24862960",
+          "line_start": 3573,
+          "line_end": 3573
+        },
+        {
+          "omitted_quote_sha256": "d2309eb2bd0995bad4e249b41e331e92f6d6de2403a84c2b67ae565fbcda79ca",
+          "line_start": 3577,
+          "line_end": 3577
+        }
+      ],
+      "originals": [
+        "BF-B73",
+        "BF-D73"
+      ]
+    },
+    {
+      "number": 74,
+      "title": "空空如也事休追",
+      "understanding": "多处空陷提示落实、承接不足，须分谁空。",
+      "inquiry": "分三传空、两空一天空与四课空；鬼空、生空、财空意义不同，不把事休追当一律无事。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "ec814024aa62cc60311b398dbf65716d357ec06f1f2af79afe6b5fd4b50f28e8",
+          "line_start": 3603,
+          "line_end": 3603
+        },
+        {
+          "omitted_quote_sha256": "008da8f1d5cfb220792e0eef8c11d0279c23690d3e2448fdc7d0c22c2b1063f3",
+          "line_start": 3617,
+          "line_end": 3617
+        }
+      ],
+      "originals": [
+        "BF-B74",
+        "BF-D74"
+      ]
+    },
+    {
+      "number": 75,
+      "title": "宾主不投刑在上",
+      "understanding": "刑提供不投机、牵制或内在纠结的关系线索。",
+      "inquiry": "分一字、二字、三字及具体位置，兼看生克与气态；不能从无礼刑推出现代人的品德或固定伤亡。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "06a6a84419f151e00f8e9a923253078eb408f7f927c222ee0808f752609cff19",
+          "line_start": 3673,
+          "line_end": 3673
+        },
+        {
+          "omitted_quote_sha256": "5faebdd3fc76c137879538aa69ac770697245dbc63477562b65011c4dbbc7844",
+          "line_start": 3677,
+          "line_end": 3678
+        }
+      ],
+      "originals": [
+        "BF-B75",
+        "BF-D75"
+      ]
+    },
+    {
+      "number": 76,
+      "title": "彼此猜忌害相随",
+      "understanding": "害可提示猜疑、不协调与关系中的隐性阻碍。",
+      "inquiry": "按各害、互害、两上害及传害分对象，不任意凑全盘；不能凭猜忌象断他人已有某种心理事实。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "9ac4f29f9dc6dd3f336202d170ce958ff33152bba20e19a83e486ab0ee33309d",
+          "line_start": 3769,
+          "line_end": 3769
+        },
+        {
+          "omitted_quote_sha256": "00ff963f97c14cc619e3bcec7da1026a6a4ff1c31321967441bcb6d02e8297cf",
+          "line_start": 3800,
+          "line_end": 3800
+        }
+      ],
+      "originals": [
+        "BF-B76",
+        "BF-D76"
+      ]
+    },
+    {
+      "number": 77,
+      "title": "互生俱生凡事益",
+      "understanding": "俱生是双方各得支持，互生是彼此提供支持。",
+      "inquiry": "先定位双方和所受之生，核能否落实及是否反助不利作用；凡事益不能代替目标结果。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "b65f136668b129bd13cbada03a6bd1514b626c88a23c3c796209875364b533d9",
+          "line_start": 3814,
+          "line_end": 3814
+        },
+        {
+          "omitted_quote_sha256": "bc37c9144042f072adce2e353d306da7e2b63da2287f161953909e8c9428b693",
+          "line_start": 3846,
+          "line_end": 3846
+        }
+      ],
+      "originals": [
+        "BF-B77",
+        "BF-D77"
+      ]
+    },
+    {
+      "number": 78,
+      "title": "互旺皆旺坐谋宜",
+      "understanding": "俱旺、互旺描述双方力量或关系较充足的状态。",
+      "inquiry": "与同处罗网等结构同时理解，依目标看守成或行动；旺不等于既成，坐谋宜也不是固定策略。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "9f65085a903bf88e8d6d9f0e444d04f71f178287135b3e467173bc106c5c48dc",
+          "line_start": 3878,
+          "line_end": 3878
+        },
+        {
+          "omitted_quote_sha256": "5394b749d925b2df7933ea37cc6c8f76ae39dbf24202a89e475b3f1701d6dcdc",
+          "line_start": 3884,
+          "line_end": 3884
+        }
+      ],
+      "originals": [
+        "BF-B78",
+        "BF-D78"
+      ]
+    },
+    {
+      "number": 79,
+      "title": "干支值绝凡谋决",
+      "understanding": "绝既可指断续、失望，也可指解决、了结。",
+      "inquiry": "先问目标是持续还是结束，再分各绝与互绝；不能仅凭绝把所有事情判凶或认定分离已发生。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "7c91947fee966c659b3dca9d96b425cdcb23a45adda15d289a13bf46cd091596",
+          "line_start": 3953,
+          "line_end": 3953
+        },
+        {
+          "omitted_quote_sha256": "71c68d4bf9d7db83884c87e677ab1cc4a2fb9e510b636126b05e8249bca051a3",
+          "line_start": 3957,
+          "line_end": 3957
+        }
+      ],
+      "originals": [
+        "BF-B79",
+        "BF-D79"
+      ]
+    },
+    {
+      "number": 80,
+      "title": "人宅皆死各衰羸",
+      "understanding": "死气描述活力、意愿或延续不足，可有结束之意。",
+      "inquiry": "分各死、互死及本问对象，不混月死气；不能将十二气死直接翻译为现实死亡或必然离婚。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "4ed88fdce121c26f94b6ed224dfdb734529557eb46d77a7027f818657a4f1f13",
+          "line_start": 4010,
+          "line_end": 4010
+        },
+        {
+          "omitted_quote_sha256": "9fd4f073766d40f0a43b9271a9597b2960c1480605683a3943f189a2b419ba93",
+          "line_start": 4016,
+          "line_end": 4016
+        }
+      ],
+      "originals": [
+        "BF-B80",
+        "BF-D80"
+      ]
+    },
+    {
+      "number": 81,
+      "title": "传墓入墓分憎爱",
+      "understanding": "传墓入墓的含义取决于被收束的对象是否为所欲。",
+      "inquiry": "核初传是什么、怎样入墓；所求受限与烦忧受限不能同断，再看冲启、空实及阶段。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "1f120882bb25a29e768168373cdf6ef908471cc7a44c32160fac72ff8c90e798",
+          "line_start": 4034,
+          "line_end": 4034
+        },
+        {
+          "omitted_quote_sha256": "48fd9bd8d7087ae3d14c1e0c3d0b5d13f95e62bf72c59d913bc9d9b83f7f6551",
+          "line_start": 4036,
+          "line_end": 4036
+        }
+      ],
+      "originals": [
+        "BF-B81",
+        "BF-D81"
+      ]
+    },
+    {
+      "number": 82,
+      "title": "不行传者考初时",
+      "understanding": "初实中末空时，应分别考察实有起点与后续承接。",
+      "inquiry": "不把空的后续照常推成必然经历，也不只看初传；同一初鬼在不同目标下意义可异。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "b39f6196a6cda048f8a37e8cc81dce343c91dbac2c10746633eacf060c96bdbf",
+          "line_start": 4074,
+          "line_end": 4074
+        },
+        {
+          "omitted_quote_sha256": "145110fd770fdfb325ca1df54ea27e77d5ddd6533d455792535ee2741e0ab318",
+          "line_start": 4078,
+          "line_end": 4078
+        },
+        {
+          "omitted_quote_sha256": "927c15bf44ae45400a5eb62334381bdd7cb905a9fda73a194b4e6e77fbf9bc9f",
+          "line_start": 4172,
+          "line_end": 4172
+        }
+      ],
+      "originals": [
+        "BF-B82",
+        "BF-D82"
+      ]
+    },
+    {
+      "number": 83,
+      "title": "万事喜忻三六合",
+      "understanding": "三合与六合关联，可描述联结、人多或牵连。",
+      "inquiry": "看合的对象、所合之局和本问需要聚还是散；不由万事喜忻断一概有利，也不假定已经合化。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "d7fdce5a87c0325cd62bab5db470e011ea576394b7426af2cb491b64fef4b56c",
+          "line_start": 4182,
+          "line_end": 4182
+        },
+        {
+          "omitted_quote_sha256": "84f2a837fc45843ff7b087c601a871b416f865a452d9b1b4f1e807fb92aee6b8",
+          "line_start": 4186,
+          "line_end": 4187
+        }
+      ],
+      "originals": [
+        "BF-B83",
+        "BF-D83"
+      ]
+    },
+    {
+      "number": 84,
+      "title": "合中犯煞蜜中砒",
+      "understanding": "合中仍有刑冲害等关系，描述合作中的不协调。",
+      "inquiry": "指出具体哪个对象受什么影响，核是否影响关键环节；蜜中砒是比喻，不能直接认定欺诈或结局转坏。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "23a63e111b985cb3e3f94db0d85db0d276560e5338efd55d3ae6e475505c2c52",
+          "line_start": 4235,
+          "line_end": 4235
+        },
+        {
+          "omitted_quote_sha256": "dd68691e1c3a5f9ff6bee4b9402480e2dd51be64e85f70090b37e9cf4e222b09",
+          "line_start": 4237,
+          "line_end": 4237
+        }
+      ],
+      "originals": [
+        "BF-B84",
+        "BF-D84"
+      ]
+    },
+    {
+      "number": 85,
+      "title": "初遭夹克不由己",
+      "understanding": "发用受上下夹克，描述起点受多方制约。",
+      "inquiry": "先确定发用承担的角色及所受限制，核实际能力与承接；不由不由己推出具体控制者或必败。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "7f5c4dc43aea38c7519b4270a540351bb96021e6e859e84a3db24b56e5ff42b6",
+          "line_start": 4269,
+          "line_end": 4269
+        },
+        {
+          "omitted_quote_sha256": "975be8b87ed13e62bd5901d31e4543eec8bdd1dbae0d7255af2c7826f11e3e60",
+          "line_start": 4271,
+          "line_end": 4271
+        }
+      ],
+      "originals": [
+        "BF-B85",
+        "BF-D85"
+      ]
+    },
+    {
+      "number": 86,
+      "title": "将逢内战所谋危",
+      "understanding": "内战可描述问题起于内部，未必决定事情方向。",
+      "inquiry": "先看受战神将的本问职责，再查内部不协调是否影响目标；合作类象仍可能有用，不因内战自动判凶。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "c617bdd2124b44b046a399f9682b1d04d52a9eff7592027b973a9de75985a86b",
+          "line_start": 4336,
+          "line_end": 4336
+        },
+        {
+          "omitted_quote_sha256": "288c6b0f29af739c094eaa98911de93c400df6fdf96663a264235144c66a1800",
+          "line_start": 4338,
+          "line_end": 4338
+        }
+      ],
+      "originals": [
+        "BF-B86",
+        "BF-D86"
+      ]
+    },
+    {
+      "number": 87,
+      "title": "人宅坐墓甘招晦",
+      "understanding": "人宅坐墓着重所处环境的敛藏、蒙晦或受限。",
+      "inquiry": "坐墓与乘墓坐标分开，分各坐与互坐；不由甘招晦责备当事人或认定已遭欺骗。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "f6e41267815cbd85dca68c1159b60317892c4659202d686f152c876ac5eb70d2",
+          "line_start": 4362,
+          "line_end": 4362
+        },
+        {
+          "omitted_quote_sha256": "e3e29707f4a7713fd4d9afc142934b8553e8e81c965ad7e4d0686a804c053980",
+          "line_start": 4364,
+          "line_end": 4364
+        }
+      ],
+      "originals": [
+        "BF-B87",
+        "BF-D87"
+      ]
+    },
+    {
+      "number": 88,
+      "title": "干支乘墓各昏迷",
+      "understanding": "干支乘墓可表现为昏晦、痴迷、收藏或停顿。",
+      "inquiry": "按人事物所问与上神取义，结合月将等复合角色；墓不固定等于入狱、低智或死亡。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "c1e181cf823df4ca47a17dd591c097611190e8f78cdb87de9aa6703e2b3ef27f",
+          "line_start": 4390,
+          "line_end": 4390
+        },
+        {
+          "omitted_quote_sha256": "c7c2002eb14986563ce85da22e70eb583189893405e5dd1718cf75d62f294a47",
+          "line_start": 4392,
+          "line_end": 4392
+        },
+        {
+          "omitted_quote_sha256": "60f06124c3398a96fcca337743bc2426e90b3bc03e0d91a67ebe2e86bdf4b3ed",
+          "line_start": 4396,
+          "line_end": 4396
+        }
+      ],
+      "originals": [
+        "BF-B88",
+        "BF-D88"
+      ]
+    },
+    {
+      "number": 89,
+      "title": "任信丁马须言动",
+      "understanding": "伏吟的静态中，丁马可提供突然行动的线索。",
+      "inquiry": "查动的是谁、为何动，及合绊墓空；可用于行动、调动等，不能把有马固定推成出远门或办成。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "42c5d1e0df62118c6fc1ed5efc135f304c80877d626e998e778be642321c6d2f",
+          "line_start": 4416,
+          "line_end": 4416
+        },
+        {
+          "omitted_quote_sha256": "454e4da808750ab9256cc0b3bcc04d6a8ddc2aa2bfc1bdc2b9bbfe58bff331c6",
+          "line_start": 4420,
+          "line_end": 4420
+        }
+      ],
+      "originals": [
+        "BF-B89",
+        "BF-D89"
+      ]
+    },
+    {
+      "number": 90,
+      "title": "来去俱空岂动宜",
+      "understanding": "返吟动荡而来去空，描述折返、虚动或落实困难。",
+      "inquiry": "实际类神可能仍实有可用，不能因三传空取消它；区分想动、行动、到达和达成目标。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "592702f16de69a4382c4a6faefa878aeead49418f72fa848b85d51caecf79293",
+          "line_start": 4452,
+          "line_end": 4452
+        },
+        {
+          "omitted_quote_sha256": "2911519637c842c7eb1152c079d554c59fd1ad5b774a6c2652e2efd61e20e223",
+          "line_start": 4454,
+          "line_end": 4454
+        }
+      ],
+      "originals": [
+        "BF-B90",
+        "BF-D90"
+      ]
+    },
+    {
+      "number": 91,
+      "title": "虎临干鬼凶速速",
+      "understanding": "虎鬼突出迅猛、紧迫或气势大，随问事角色取义。",
+      "inquiry": "分临干发用与入中末，并核空、地克、恋生、阴神制等；赴任可取催动，不由凶速速定灾祸。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "9481b1b68d957c70cfe886844dbc66afd9be2ade26881a045bc04d48919bae6e",
+          "line_start": 4536,
+          "line_end": 4536
+        },
+        {
+          "omitted_quote_sha256": "b53d38504d24339eb0ce6fca29887e584e9838e7d5d5362e18a1d9c55f5e189f",
+          "line_start": 4538,
+          "line_end": 4538
+        },
+        {
+          "omitted_quote_sha256": "e9c059cf449084709f8988e36b527bb7c14352e9ff06de1c5d4eb9c2ced56ad0",
+          "line_start": 4548,
+          "line_end": 4548
+        },
+        {
+          "omitted_quote_sha256": "f14b96cc11ad6e68c951589987e3c9b8cbaa174ccd20e8025803c896b0afbc85",
+          "line_start": 4550,
+          "line_end": 4550
+        }
+      ],
+      "originals": [
+        "BF-B91",
+        "BF-D91"
+      ]
+    },
+    {
+      "number": 92,
+      "title": "龙加生气吉迟迟",
+      "understanding": "龙乘生气提供缓慢扶助、渐进与持续受益的线索。",
+      "inquiry": "区分父母之生与月生气煞，核助谁及何时可用；不由吉迟迟保证成功或自行给出日期。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "1e44bbf6136c755ed15eccd50c7135cbeefd7faaedc5a84b7d4f72e65c912d8f",
+          "line_start": 4570,
+          "line_end": 4570
+        },
+        {
+          "omitted_quote_sha256": "36b0d8ed7b10415c52b6a61119704cd7fbf84610a0afe6175672b7960a6035bc",
+          "line_start": 4576,
+          "line_end": 4576
+        }
+      ],
+      "originals": [
+        "BF-B92",
+        "BF-D92"
+      ]
+    },
+    {
+      "number": 93,
+      "title": "妄用三传灾福异",
+      "understanding": "正确取三传是解释前提，不按喜好改起例。",
+      "inquiry": "沿用可信程序盘与固定起法；读古例要分原作者另起法与现行起法，不能为了趋吉改盘。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "55ad682fed3e3ca0a0abb1788b9dd0d624d6748d79e1e982e8e1519e69eeff5d",
+          "line_start": 4596,
+          "line_end": 4596
+        },
+        {
+          "omitted_quote_sha256": "4d6a210f3cb15fa174b1cbfb8393d2bdf31ba718c1edf0ceda5a9bcd739ef745",
+          "line_start": 4611,
+          "line_end": 4611
+        }
+      ],
+      "originals": [
+        "BF-B93",
+        "BF-D93"
+      ]
+    },
+    {
+      "number": 94,
+      "title": "喜惧空亡乃妙机",
+      "understanding": "空亡的意义取决于所欲所忌及作用对象。",
+      "inquiry": "分见生、克、财、救、盗的条件；以现行U08及相关细则处理，不能用宜空忌空表自动裁结果。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "9c96c09a528740ee339e8864e9bd7f334e74acaf6aabde3918f064253cc874a7",
+          "line_start": 4635,
+          "line_end": 4635
+        },
+        {
+          "omitted_quote_sha256": "ad830b73c832d229f084caa2bc2006de7b6d557ed27f53435ce0cb264f7c6e4b",
+          "line_start": 4647,
+          "line_end": 4647
+        }
+      ],
+      "originals": [
+        "BF-B94",
+        "BF-D94"
+      ],
+      "adoption_note": "不把天将天空在坐标上改记为旬空；空亡效应依本问逐类核，既定U口径优先。"
+    },
+    {
+      "number": 95,
+      "title": "六爻现卦防其克",
+      "understanding": "同一六亲合局在不同占类，需按相关类神受生克解释。",
+      "inquiry": "定位受影响者及通关制救；不能由局克某五行便扩写该亲属有灾，尤其不把无关六亲引入原问。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "0cad17a7c5839a327b463a63be072abf9182bdc2c64458eaeabcf556244c69c6",
+          "line_start": 4717,
+          "line_end": 4717
+        },
+        {
+          "omitted_quote_sha256": "545b9e427b0e271f0a71b604d99031b6d40fb122a3f0000217e72e6056f58b90",
+          "line_start": 4745,
+          "line_end": 4745
+        }
+      ],
+      "originals": [
+        "BF-B95",
+        "BF-D95"
+      ]
+    },
+    {
+      "number": 96,
+      "title": "旬内空亡逐类推",
+      "understanding": "旬空须逐日、逐六亲、逐位置解释，空也可能为不充分。",
+      "inquiry": "列谁空、空在哪、承担何事，再用现行空亡方法；若数量需修正，另查quantity-strength并实际计算。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "e7155fff49fa7ec8ac656bada47de271fca4bc16fdd7f95fee97687617d7332a",
+          "line_start": 4761,
+          "line_end": 4761
+        },
+        {
+          "omitted_quote_sha256": "7dd2e802572ad8bdde26eaddb742ffb6258edd000047243134efafe19570e52b",
+          "line_start": 4771,
+          "line_end": 4771
+        }
+      ],
+      "originals": [
+        "BF-B96",
+        "BF-D96"
+      ]
+    },
+    {
+      "number": 97,
+      "title": "所筮不入仍凭类",
+      "understanding": "所问类神不在课传时，仍须依占类寻找与判断。",
+      "inquiry": "分成败问与具体情况问，依本问专项及天地盘、已核年命取类；不把不现一概等同没有或失败。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "c11d4a57b03057491f030640f04a24f486755ed95992a8d7b49e79d15d6f8c74",
+          "line_start": 4796,
+          "line_end": 4796
+        },
+        {
+          "omitted_quote_sha256": "bbd7bf4cd854da60e8fcc9e2f8c09a0de3cfd82e4b98ca2601fdd15ef399124a",
+          "line_start": 4806,
+          "line_end": 4806
+        }
+      ],
+      "originals": [
+        "BF-B97",
+        "BF-D97"
+      ],
+      "adoption_note": "原文不现无成等概括不覆盖现行类不现仍寻类、依专项分析的采用口径。"
+    },
+    {
+      "number": 98,
+      "title": "非占现类勿言之",
+      "understanding": "盘中出现的其他类象，不当然成为本问的事件。",
+      "inquiry": "先判是否与原问或关键通路有关系；无关可不采用，旁象不得无据扩成官司、外遇、疾病等具体事实。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "c11d4a57b03057491f030640f04a24f486755ed95992a8d7b49e79d15d6f8c74",
+          "line_start": 4796,
+          "line_end": 4796
+        },
+        {
+          "omitted_quote_sha256": "6c6dbf27167a49f9d4f0597b5e800c9f0f4c9ac3134169fe86c6164cf2769cdf",
+          "line_start": 4798,
+          "line_end": 4798
+        }
+      ],
+      "originals": [
+        "BF-B98",
+        "BF-D98"
+      ]
+    },
+    {
+      "number": 99,
+      "title": "常占不应逢吉象",
+      "understanding": "同一结构的意义随人、事、时、地与目标改变。",
+      "inquiry": "把古代身份差异还原为实际职责和处境，依所求选择相关含义，不沿用贵贱道德评价或大吉课必反凶。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "75aa4ce530f204cb8cd256f7a3e44c0a9202ab90242dab27dc6ff8f6a33e6385",
+          "line_start": 4848,
+          "line_end": 4848
+        },
+        {
+          "omitted_quote_sha256": "041423b4ec19232a9a2d2f78121edee2fa37f32776f044bf795d8dc300da0679",
+          "line_start": 4850,
+          "line_end": 4850
+        }
+      ],
+      "originals": [
+        "BF-B99",
+        "BF-D99"
+      ],
+      "adoption_note": "不采用古代身份等级作为人的道德或现代事件结果判定。"
+    },
+    {
+      "number": 100,
+      "title": "已灾凶逃反无疑",
+      "understanding": "已发生灾事不保证后续无事；了结与凶制凶另有条件。",
+      "inquiry": "分已发、进行、未发阶段及结束目标；已灾免灾概括仍暂停，不能拿本法给安全保证。",
+      "note_identity": "本轮阅读归纳与应用提示；不是原书引文或固定断语",
+      "source_extracts": [
+        {
+          "omitted_quote_sha256": "6f3470b696b97dee40f02123e43a44445e5685f1dc4f9697efb813733c0b8a65",
+          "line_start": 4876,
+          "line_end": 4876
+        },
+        {
+          "omitted_quote_sha256": "87a174dc0704b9bbd673c4f83b2b5fc06f93947dd95267a8fb56b57624659e23",
+          "line_start": 4880,
+          "line_end": 4881
+        }
+      ],
+      "originals": [
+        "BF-B100",
+        "BF-D100"
+      ],
+      "adoption_note": "保留现行暂停已灾即可免后灾概括的处理；不由本轮摘录另开规则。"
+    }
+  ]
+}

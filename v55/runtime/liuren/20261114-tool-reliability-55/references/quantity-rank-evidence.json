@@ -1,0 +1,69 @@
+{
+  "schema": "liuren-quantity-rank-evidence-v1",
+  "scope": "连续原文；原载方法/注解/反馈，不是本轮独立预测验证",
+  "evidence": [
+    {
+      "id": "QR01",
+      "path": "书籍库/排盘引擎内置资料/大六壬说约卷末.txt",
+      "sha256": "0ed4ff2f23ac4a6486338f59b38923abd06910b6d24ce4c050265df7fe79b0ac",
+      "line_mode": "Python read_text universal newlines, then splitlines; one-based",
+      "line_start": 617,
+      "line_end": 633,
+      "omitted_quote_sha256": "14caa459ffd1ea48b075545f605a8abd997dbe24e087da7fb4492e2b371bac9f"
+    },
+    {
+      "id": "QR02",
+      "path": "书籍库/经典古籍/清代/六壬粹言-清-刘赤江.txt",
+      "sha256": "af0b11cc713bf323d7534cce8fdde912d3f93ddb78531b47b1bcb7b136c063f1",
+      "line_mode": "Python read_text universal newlines, then splitlines; one-based",
+      "line_start": 2015,
+      "line_end": 2027,
+      "omitted_quote_sha256": "a2d08026c08326e4c0bc92a4b9165bf08bb6f9da30bb534281bcfb5380b62edf"
+    },
+    {
+      "id": "QR03",
+      "path": "书籍库/排盘引擎内置资料/壬窍.txt",
+      "sha256": "95357114f3a7dd9a20154e62129b87873956d9fb0ab83c9c7002ec4a4a278eeb",
+      "line_mode": "Python read_text universal newlines, then splitlines; one-based",
+      "line_start": 1438,
+      "line_end": 1454,
+      "omitted_quote_sha256": "07febef9d0985de2852b2be170bf2f61eb5f6cc1c17ce53eaf3cd0900ed76d42"
+    },
+    {
+      "id": "QR04",
+      "path": "书籍库/经典古籍/明代/六壬指南注解-明-陈公献.txt",
+      "sha256": "ca985cd0bbbe354e2ebff036bcd004878377c57343dd0d5d77291cfc5d518774",
+      "line_mode": "Python read_text universal newlines, then splitlines; one-based",
+      "line_start": 2613,
+      "line_end": 2627,
+      "omitted_quote_sha256": "557a94a6d6185813db264c22aac010c5c71459ba6559917390cebc46a8a0fba6"
+    },
+    {
+      "id": "QR05",
+      "path": "书籍库/北海闲人/毕法赋全解-正式整理本.md",
+      "sha256": "bbf276518dedf76bf282129b9a6521a98d7b664b86d64ea28538e47a72211bd6",
+      "line_mode": "Python read_text universal newlines, then splitlines; one-based",
+      "line_start": 568,
+      "line_end": 578,
+      "omitted_quote_sha256": "cc057bf6af52b51ff4a36081e5a5fcc559c7ade0523e8cc4c5c68f0aa30ce4cd"
+    },
+    {
+      "id": "QR06",
+      "path": "书籍库/现代著作/献给六壬天一群的六壬笔记-2023年.txt",
+      "sha256": "ad936a9da5bd32a803e911b341c1c350ead8ac7f0be2eaa28a3f45722541dc4d",
+      "line_mode": "Python read_text universal newlines, then splitlines; one-based",
+      "line_start": 1095,
+      "line_end": 1115,
+      "omitted_quote_sha256": "8e6b01066b6144aeec56aea67179517e162b1dc8c164857d9f695f7a35c14127"
+    },
+    {
+      "id": "QR07",
+      "path": "书籍库/经典古籍/清代/六壬经纬-清-京江铁瓮子.txt",
+      "sha256": "70fc85f758488214d33a760027dd911394501c5e0c2dcfc386530ae2d3e92391",
+      "line_mode": "Python read_text universal newlines, then splitlines; one-based",
+      "line_start": 929,
+      "line_end": 951,
+      "omitted_quote_sha256": "c3c420e33d58a302ade2b2dd778c196f47cfb6ec159d2d185ffb053194b27539"
+    }
+  ]
+}
